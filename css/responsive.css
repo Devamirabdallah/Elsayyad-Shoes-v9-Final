@@ -1,0 +1,437 @@
+/* التصميم المتجاوب لموقع الصياد للأحذية الرياضية */
+
+/* الشاشات الكبيرة (أجهزة الكمبيوتر المكتبية) */
+@media (max-width: 1200px) {
+    .container {
+        max-width: 960px;
+    }
+    
+    .hero-content h1 {
+        font-size: 3rem;
+    }
+    
+    .product-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    
+    .features-container {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+    }
+    
+    .testimonials-slider {
+        max-width: 90%;
+    }
+    
+    .footer-container {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 20px;
+    }
+}
+
+/* الشاشات المتوسطة (التابلت) */
+@media (max-width: 992px) {
+    body {
+        padding-top: 110px; /* تقليل المسافة للتابلت */
+    }
+    
+    .container {
+        max-width: 720px;
+    }
+    
+    .hero-content h1 {
+        font-size: 2.5rem;
+    }
+    
+    .hero-content p {
+        font-size: 1rem;
+    }
+    
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+    
+    .features-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+    }
+    
+    .testimonials-slider {
+        max-width: 100%;
+    }
+    
+    .footer-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+    }
+    
+    .about-story-container,
+    .about-vision-container,
+    .about-workshop-container,
+    .about-team-container {
+        flex-direction: column;
+    }
+    
+    .about-story-image,
+    .about-story-content,
+    .about-vision-image,
+    .about-vision-content,
+    .about-workshop-content,
+    .about-workshop-gallery {
+        width: 100%;
+    }
+    
+    .about-story-image,
+    .about-vision-image {
+        margin-bottom: 30px;
+    }
+    
+    .about-team-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .try-steps-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+    }
+    
+    .try-form-container {
+        flex-direction: column;
+    }
+    
+    .try-form-image,
+    .try-form {
+        width: 100%;
+    }
+    
+    .try-form-image {
+        margin-bottom: 30px;
+    }
+    
+    .influencers-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+    
+    .ugc-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    
+    .tiktok-videos-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .cart-container {
+        flex-direction: column;
+    }
+    
+    .cart-items,
+    .cart-summary {
+        width: 100%;
+    }
+    
+    .cart-summary {
+        margin-top: 30px;
+    }
+    
+    .checkout-container {
+        flex-direction: column;
+    }
+    
+    .checkout-form,
+    .checkout-summary {
+        width: 100%;
+    }
+    
+    .checkout-summary {
+        margin-top: 30px;
+    }
+    
+    .contact-container {
+        flex-direction: column;
+    }
+    
+    .contact-form,
+    .contact-info {
+        width: 100%;
+    }
+    
+    .contact-info {
+        margin-top: 30px;
+    }
+}
+
+/* الشاشات الصغيرة (الهواتف الذكية) */
+@media (max-width: 768px) {
+    body {
+        padding-top: 100px; /* تقليل المسافة للهواتف */
+    }
+    
+    .container {
+        max-width: 540px;
+        padding: 0 15px;
+    }
+    
+    .nav-links {
+        display: none;
+        position: fixed;
+        top: 70px;
+        right: 0;
+        width: 100%;
+        background-color: white;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        flex-direction: column;
+        padding: 20px 0;
+        z-index: 999;
+    }
+    
+    .nav-links.active {
+        display: flex;
+    }
+    
+    .nav-links li {
+        margin: 10px 0;
+    }
+    
+    .mobile-menu {
+        display: block;
+    }
+    
+    .hero-container {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .hero-content,
+    .hero-image {
+        width: 100%;
+    }
+    
+    .hero-content {
+        margin-bottom: 30px;
+    }
+    
+    .hero-content h1 {
+        font-size: 2rem;
+    }
+    
+    .hero-content p {
+        font-size: 0.9rem;
+    }
+    
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .features-container {
+        grid-template-columns: 1fr;
+    }
+    
+    .cta-container {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .cta-content,
+    .cta-image {
+        width: 100%;
+    }
+    
+    .cta-content {
+        margin-bottom: 30px;
+    }
+    
+    .footer-container {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+    
+    .about-team-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .try-steps-container {
+        grid-template-columns: 1fr;
+    }
+    
+    .faq-item-header {
+        font-size: 1rem;
+    }
+    
+    .influencers-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .ugc-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .tiktok-videos-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .cart-item {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .cart-item-image {
+        margin-bottom: 15px;
+    }
+    
+    .cart-item-details {
+        margin-bottom: 15px;
+    }
+    
+    .cart-item-quantity {
+        margin-bottom: 15px;
+    }
+    
+    .cart-item-price {
+        margin-bottom: 15px;
+    }
+    
+    .cart-item-remove {
+        position: absolute;
+        top: 10px;
+        left: 10px;
+    }
+    
+    .checkout-steps {
+        flex-direction: column;
+    }
+    
+    .checkout-step {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+    
+    .tracking-container {
+        padding: 20px 15px;
+    }
+    
+    .info-row {
+        flex-direction: column;
+    }
+    
+    .info-label {
+        width: 100%;
+        margin-bottom: 5px;
+    }
+}
+
+/* الشاشات الصغيرة جدًا */
+@media (max-width: 576px) {
+    body {
+        padding-top: 90px; /* تقليل المسافة للشاشات الصغيرة جداً */
+    }
+    
+    .container {
+        padding: 0 10px;
+    }
+    
+    .logo {
+        font-size: 1.2rem;
+    }
+    
+    .logo img {
+        width: 30px;
+    }
+    
+    .hero-content h1 {
+        font-size: 1.8rem;
+    }
+    
+    .section-title {
+        font-size: 1.5rem;
+    }
+    
+    .product-card-title {
+        font-size: 1rem;
+    }
+    
+    .feature-title {
+        font-size: 1.2rem;
+    }
+    
+    .testimonial-text {
+        font-size: 0.9rem;
+    }
+    
+    .cta-content h2 {
+        font-size: 1.5rem;
+    }
+    
+    .footer-title {
+        font-size: 1.2rem;
+    }
+    
+    .about-story-title,
+    .about-vision-title,
+    .about-workshop-title,
+    .about-team-title {
+        font-size: 1.5rem;
+    }
+    
+    .try-step-title {
+        font-size: 1.2rem;
+    }
+    
+    .try-form-title {
+        font-size: 1.5rem;
+    }
+    
+    .faq-title {
+        font-size: 1.5rem;
+    }
+    
+    .influencer-name {
+        font-size: 1.1rem;
+    }
+    
+    .ugc-title {
+        font-size: 1.5rem;
+    }
+    
+    .tiktok-title {
+        font-size: 1.5rem;
+    }
+    
+    .join-title {
+        font-size: 1.5rem;
+    }
+    
+    .cart-title {
+        font-size: 1.5rem;
+    }
+    
+    .checkout-title {
+        font-size: 1.5rem;
+    }
+    
+    .contact-title {
+        font-size: 1.5rem;
+    }
+    
+    .tracking-title {
+        font-size: 1.5rem;
+    }
+    
+    .ugc-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .filter-container {
+        flex-direction: column;
+    }
+    
+    .filter-group {
+        width: 100%;
+        margin-bottom: 15px;
+    }
+    
+    .product-view-options {
+        margin-top: 15px;
+    }
+}

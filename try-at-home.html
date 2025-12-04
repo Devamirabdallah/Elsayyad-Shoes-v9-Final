@@ -1,0 +1,1841 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="جرّب أحذية الصياد في منزلك قبل الشراء. خدمة مجانية بدون مخاطر، 16 منتج متنوع، توصيل سريع خلال 24-48 ساعة، إرجاع مجاني 100%. متاح في المنصورة، القاهرة والإسكندرية.">
+    <meta name="keywords" content="الصياد, أحذية رياضية, جرب قبل الشراء, توصيل مجاني, تجربة منزلية, خدمة العملاء">
+    <meta name="author" content="الصياد للأحذية الرياضية">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="جرّب قبل الشراء مجاناً | خدمة فريدة من الصياد">
+    <meta property="og:description" content="جرّب أحذية الصياد في منزلك قبل الشراء. خدمة مجانية، توصيل سريع خلال 48 ساعة، إرجاع مجاني">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.alsayad-shoes.com/try-at-home.html">
+    <meta property="og:image" content="https://www.alsayad-shoes.com/images/products/Stealth Black.jpeg">
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="جرّب بنفسك - الصياد للأحذية الرياضية">
+    <meta name="twitter:description" content="جرّب أحذية الصياد في منزلك قبل الشراء. خدمة مجانية، توصيل سريع خلال 48 ساعة">
+    <meta name="twitter:image" content="https://www.alsayad-shoes.com/images/products/Stealth Black.jpeg">
+    
+    <title>جرّب قبل الشراء مجاناً | خدمة التجربة المنزلية - الصياد</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="images/logos/logo.png">
+    <link rel="canonical" href="https://www.alsayad-shoes.com/try-at-home.html">
+    
+    <!-- Preconnect for performance -->
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/header-footer.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <style>
+        /* ========================================
+           تنسيقات خاصة بصفحة جرب بنفسك
+           Try At Home Page Styles
+           
+           Table of Contents:
+           1. Header Section
+           2. How It Works Section
+           3. Form Section
+           4. Testimonials Section
+           5. FAQ Section
+           6. Success Modal
+           7. Scroll to Top Button
+           8. Responsive Design
+           ======================================== */
+        
+        /* --- Header Section --- */
+        .try-at-home-header {
+            background: linear-gradient(135deg, rgba(51, 51, 51, 0.85), rgba(255, 100, 0, 0.6)), url('images/hero/main hero.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            padding: 100px 0;
+            text-align: center;
+            color: white;
+            margin-top: 0;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .try-at-home-header::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255, 100, 0, 0.1) 0%, transparent 70%);
+            animation: pulse 15s infinite;
+        }
+        
+        @keyframes pulse {
+            0%, 100% { transform: scale(1) rotate(0deg); }
+            50% { transform: scale(1.1) rotate(180deg); }
+        }
+        
+        .try-at-home-title {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            font-weight: 800;
+            position: relative;
+            z-index: 1;
+            text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.3);
+            animation: fadeInDown 1s ease;
+        }
+        
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .try-at-home-description {
+            max-width: 700px;
+            margin: 0 auto;
+            font-size: 1.2rem;
+            line-height: 1.8;
+            position: relative;
+            z-index: 1;
+            animation: fadeInUp 1s ease 0.3s backwards;
+        }
+        
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        /* --- Features Section --- */
+        .features-section {
+            padding: 50px 0;
+            background: #1a1a1a;
+        }
+        
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            text-align: center;
+        }
+        
+        .feature-card {
+            padding: 30px;
+            border-radius: 10px;
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.05), rgba(255, 255, 255, 0.03));
+            transition: transform 0.3s, box-shadow 0.3s;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+        }
+        
+        .feature-icon {
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, var(--accent-color), #e06000);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 15px;
+            transition: transform 0.3s;
+        }
+        
+        .feature-card:hover .feature-icon {
+            transform: rotate(360deg) scale(1.1);
+        }
+        
+        .feature-icon i {
+            font-size: 1.8rem;
+            color: white;
+        }
+        
+        .feature-title {
+            font-size: 1.2rem;
+            color: rgba(255, 255, 255, 0.95);
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+        
+        .feature-description {
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 0.95rem;
+            line-height: 1.5;
+        }
+        
+        /* --- How It Works Section --- */
+        .how-it-works {
+            padding: 80px 0;
+            background: linear-gradient(135deg, #0f0f0f 0%, #1a1a1a 100%);
+            position: relative;
+        }
+        
+        .how-it-works::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: 
+                radial-gradient(circle at 20% 50%, rgba(255, 100, 0, 0.03) 0%, transparent 50%),
+                radial-gradient(circle at 80% 80%, rgba(255, 100, 0, 0.03) 0%, transparent 50%);
+            pointer-events: none;
+        }
+        
+        .steps-container {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 50px;
+        }
+        
+        .step {
+            flex: 1;
+            text-align: center;
+            padding: 0 20px;
+            position: relative;
+            transition: transform 0.3s;
+        }
+        
+        .step:hover {
+            transform: translateY(-10px);
+        }
+        
+        .step:not(:last-child):after {
+            content: '';
+            position: absolute;
+            top: 40px;
+            right: -30px;
+            width: 60px;
+            height: 2px;
+            background-color: var(--accent-color);
+        }
+        
+        .step-number {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, var(--accent-color), #e06000);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            font-weight: bold;
+            margin: 0 auto 20px;
+            box-shadow: 0 5px 20px rgba(255, 100, 0, 0.3);
+            transition: transform 0.3s, box-shadow 0.3s;
+            will-change: transform;
+        }
+        
+        .step:hover .step-number {
+            transform: scale(1.1) rotate(360deg);
+            box-shadow: 0 8px 30px rgba(255, 100, 0, 0.5);
+        }
+        
+        .step-title {
+            font-size: 1.3rem;
+            margin-bottom: 15px;
+            color: rgba(255, 255, 255, 0.95);
+        }
+        
+        .step-description {
+            font-size: 1rem;
+            line-height: 1.6;
+            color: rgba(255, 255, 255, 0.7);
+        }
+        
+        /* --- Form Section --- */
+        .form-section {
+            padding: 80px 0;
+            background: #121212;
+        }
+        
+        .form-container {
+            display: flex;
+            gap: 50px;
+            align-items: center;
+        }
+        
+        .form-image {
+            flex: 1;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+            position: relative;
+        }
+        
+        .form-image::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, rgba(255, 100, 0, 0.1), transparent);
+            z-index: 1;
+            transition: opacity 0.3s;
+        }
+        
+        .form-image:hover::before {
+            opacity: 0;
+        }
+        
+        .form-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+            transition: transform 0.5s;
+        }
+        
+        .form-image:hover img {
+            transform: scale(1.05);
+        }
+        
+        .form-content {
+            flex: 1;
+        }
+        
+        .form-title {
+            font-size: 2rem;
+            margin-bottom: 20px;
+            color: rgba(255, 255, 255, 0.95);
+        }
+        
+        .form-description {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            margin-bottom: 30px;
+            color: rgba(255, 255, 255, 0.7);
+        }
+        
+        .try-at-home-form {
+            background-color: rgba(255, 255, 255, 0.05);
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .form-group {
+            margin-bottom: 20px;
+        }
+        
+        .form-label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: rgba(255, 255, 255, 0.9);
+        }
+        
+        .form-input {
+            width: 100%;
+            padding: 12px 15px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 5px;
+            font-size: 1rem;
+            transition: border-color 0.3s;
+            background: rgba(255, 255, 255, 0.05);
+            color: rgba(255, 255, 255, 0.9);
+        }
+        
+        .form-input:focus {
+            border-color: var(--accent-color);
+            outline: none;
+            box-shadow: 0 0 0 3px rgba(255, 100, 0, 0.1);
+            transform: translateY(-2px);
+        }
+        
+        .form-input.error {
+            border-color: #e74c3c;
+            animation: shake 0.5s;
+        }
+        
+        @keyframes shake {
+            0%, 100% { transform: translateX(0); }
+            25% { transform: translateX(-10px); }
+            75% { transform: translateX(10px); }
+        }
+        
+        .error-message {
+            color: #e74c3c;
+            font-size: 0.85rem;
+            margin-top: 5px;
+            display: none;
+        }
+        
+        .error-message.show {
+            display: block;
+            animation: fadeIn 0.3s;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        
+        .form-select {
+            width: 100%;
+            padding: 12px 15px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 5px;
+            font-size: 1rem;
+            appearance: none;
+            background-color: rgba(255, 255, 255, 0.05);
+            color: rgba(255, 255, 255, 0.9);
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' fill='%23333' viewBox='0 0 16 16'%3E%3Cpath d='M7.247 11.14 2.451 5.658C1.885 5.013 2.345 4 3.204 4h9.592a1 1 0 0 1 .753 1.659l-4.796 5.48a1 1 0 0 1-1.506 0z'/%3E%3C/svg%3E");
+            background-repeat: no-repeat;
+            background-position: left 15px center;
+            background-size: 12px;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        
+        .form-select:focus {
+            border-color: var(--accent-color);
+            outline: none;
+            box-shadow: 0 0 0 3px rgba(255, 100, 0, 0.1);
+            transform: translateY(-2px);
+        }
+        
+        .form-select.error {
+            border-color: #e74c3c;
+            animation: shake 0.5s;
+        }
+        
+        .form-submit {
+            background: linear-gradient(135deg, var(--accent-color), #e06000);
+            color: white;
+            border: none;
+            padding: 15px 25px;
+            border-radius: 8px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+            width: 100%;
+            box-shadow: 0 4px 15px rgba(255, 100, 0, 0.3);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .form-submit::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 0;
+            height: 0;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.3);
+            transform: translate(-50%, -50%);
+            transition: width 0.6s, height 0.6s;
+        }
+        
+        .form-submit:hover::before {
+            width: 300px;
+            height: 300px;
+        }
+        
+        .form-submit:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(255, 100, 0, 0.4);
+        }
+        
+        .form-submit:active {
+            transform: translateY(-1px);
+        }
+        
+        .form-submit.loading {
+            pointer-events: none;
+            opacity: 0.7;
+        }
+        
+        .form-submit.loading::after {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 20px;
+            height: 20px;
+            margin: -10px 0 0 -10px;
+            border: 3px solid rgba(255, 255, 255, 0.3);
+            border-top-color: white;
+            border-radius: 50%;
+            animation: spin 0.8s linear infinite;
+        }
+        
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+        
+        /* --- Testimonials Section --- */
+        .testimonials-section {
+            padding: 80px 0;
+            background: linear-gradient(135deg, #0f0f0f 0%, #1a1a1a 100%);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .testimonials-section::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -10%;
+            width: 500px;
+            height: 500px;
+            background: radial-gradient(circle, rgba(255, 100, 0, 0.05) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+        
+        .testimonials-section::after {
+            content: '';
+            position: absolute;
+            bottom: -50%;
+            left: -10%;
+            width: 500px;
+            height: 500px;
+            background: radial-gradient(circle, rgba(255, 100, 0, 0.05) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+        
+        .testimonials-container {
+            display: flex;
+            gap: 30px;
+            margin-top: 40px;
+        }
+        
+        .testimonial {
+            flex: 1;
+            background-color: rgba(255, 255, 255, 0.05);
+            border-radius: 15px;
+            padding: 35px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+            transition: transform 0.3s, box-shadow 0.3s;
+            border-top: 4px solid var(--accent-color);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .testimonial:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+        }
+        
+        .testimonial-content {
+            font-size: 1rem;
+            line-height: 1.6;
+            color: rgba(255, 255, 255, 0.7);
+            margin-bottom: 20px;
+            position: relative;
+        }
+        
+        .testimonial-content:before {
+            content: '\201C';
+            font-size: 4rem;
+            color: var(--accent-color);
+            opacity: 0.2;
+            position: absolute;
+            top: -20px;
+            left: -10px;
+        }
+        
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+        }
+        
+        .author-image {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            overflow: hidden;
+            margin-left: 15px;
+        }
+        
+        .author-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .author-info h4 {
+            font-size: 1.1rem;
+            margin-bottom: 5px;
+            color: rgba(255, 255, 255, 0.95);
+        }
+        
+        .author-info p {
+            font-size: 0.9rem;
+            color: rgba(255, 255, 255, 0.6);
+        }
+        
+        /* --- FAQ Section --- */
+        .faq-section {
+            padding: 80px 0;
+            background: #121212;
+        }
+        
+        .faq-container {
+            max-width: 800px;
+            margin: 40px auto 0;
+        }
+        
+        .faq-item {
+            margin-bottom: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+            overflow: hidden;
+            background: rgba(255, 255, 255, 0.03);
+        }
+        
+        .faq-question {
+            width: 100%;
+            text-align: right;
+            padding: 20px;
+            background-color: rgba(255, 255, 255, 0.05);
+            border: none;
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: rgba(255, 255, 255, 0.95);
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: background-color 0.3s ease;
+        }
+        
+        .faq-question:hover {
+            background-color: rgba(255, 255, 255, 0.08);
+        }
+        
+        .faq-question:focus {
+            outline: 2px solid var(--accent-color);
+            outline-offset: -2px;
+        }
+        
+        .faq-question:after {
+            content: '\f107';
+            font-family: 'Font Awesome 5 Free';
+            font-weight: 900;
+            transition: transform 0.3s;
+            color: var(--accent-color);
+        }
+        
+        .faq-item.active .faq-question:after {
+            transform: rotate(180deg);
+        }
+        
+        .faq-answer {
+            padding: 0 20px;
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s, padding 0.3s;
+        }
+        
+        .faq-item.active .faq-answer {
+            padding: 0 20px 20px;
+            max-height: 500px;
+        }
+        
+        .faq-answer p {
+            font-size: 1rem;
+            line-height: 1.6;
+            color: rgba(255, 255, 255, 0.7);
+        }
+        
+        /* --- Success Modal --- */
+        .success-modal {
+            display: none;
+            position: fixed;
+            z-index: 9999;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.7);
+            animation: fadeIn 0.3s;
+        }
+        
+        .success-modal.show {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .success-modal-content {
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            text-align: center;
+            max-width: 500px;
+            animation: scaleIn 0.4s;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+        }
+        
+        @keyframes scaleIn {
+            from {
+                transform: scale(0.7);
+                opacity: 0;
+            }
+            to {
+                transform: scale(1);
+                opacity: 1;
+            }
+        }
+        
+        .success-icon {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, #27ae60, #2ecc71);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            animation: bounceIn 0.6s;
+        }
+        
+        .success-icon i {
+            font-size: 3rem;
+            color: white;
+        }
+        
+        @keyframes bounceIn {
+            0% { transform: scale(0); }
+            50% { transform: scale(1.2); }
+            100% { transform: scale(1); }
+        }
+        
+        .success-title {
+            font-size: 2rem;
+            color: var(--primary-color);
+            margin-bottom: 15px;
+        }
+        
+        .success-message {
+            font-size: 1.1rem;
+            color: #666;
+            line-height: 1.6;
+            margin-bottom: 25px;
+        }
+        
+        .success-close {
+            background: linear-gradient(135deg, var(--accent-color), #e06000);
+            color: white;
+            border: none;
+            padding: 12px 30px;
+            border-radius: 8px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        
+        .success-close:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(255, 100, 0, 0.3);
+        }
+        
+        /* Screen Reader Only Class */
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            white-space: nowrap;
+            border-width: 0;
+        }
+        
+        /* Mobile Menu Button Styles */
+        .mobile-menu {
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: 10px;
+            transition: transform 0.3s ease;
+        }
+        
+        .mobile-menu:hover {
+            transform: scale(1.1);
+        }
+        
+        .mobile-menu:focus {
+            outline: 2px solid var(--accent-color);
+            outline-offset: 2px;
+        }
+        
+        /* Address Styles */
+        address {
+            font-style: normal;
+        }
+        
+        address a {
+            color: inherit;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+        
+        address a:hover {
+            color: var(--accent-color);
+        }
+        
+        /* --- Scroll to Top Button --- */
+        .scroll-to-top {
+            position: fixed;
+            bottom: 30px;
+            left: 30px;
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, var(--accent-color), #e06000);
+            color: white;
+            border: none;
+            border-radius: 50%;
+            cursor: pointer;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 15px rgba(255, 100, 0, 0.4);
+            transition: all 0.3s;
+            z-index: 1000;
+            font-size: 1.2rem;
+        }
+        
+        .scroll-to-top.show {
+            display: flex;
+        }
+        
+        .scroll-to-top:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 20px rgba(255, 100, 0, 0.5);
+        }
+        
+        .scroll-to-top:focus {
+            outline: 2px solid white;
+            outline-offset: 2px;
+        }
+        
+        /* --- Section Title Style --- */
+        .section-title {
+            color: rgba(255, 255, 255, 0.95);
+            font-size: 2.5rem;
+            font-weight: 800;
+            text-align: center;
+            position: relative;
+            margin-bottom: 40px;
+        }
+        
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background: linear-gradient(90deg, var(--accent-color), #e06000);
+            border-radius: 2px;
+        }
+        
+        /* --- Why Section Cards --- */
+        .why-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(255, 102, 0, 0.2) !important;
+        }
+        
+        /* --- General Body Background --- */
+        body {
+            background: #121212;
+            color: rgba(255, 255, 255, 0.9);
+        }
+        
+        /* --- Select Options Style --- */
+        .form-select option {
+            background: #1a1a1a;
+            color: rgba(255, 255, 255, 0.9);
+        }
+        
+        /* --- Input Placeholder --- */
+        .form-input::placeholder {
+            color: rgba(255, 255, 255, 0.4);
+        }
+        
+        /* --- Responsive Design --- */
+        /* Tablets and below */
+        @media (max-width: 992px) {
+            .try-at-home-header {
+                padding: 60px 0;
+                background-attachment: scroll;
+            }
+            
+            .features-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .try-at-home-title {
+                font-size: 2rem;
+            }
+            
+            .try-at-home-description {
+                font-size: 1rem;
+                padding: 0 20px;
+            }
+            
+            .steps-container {
+                flex-direction: column;
+                gap: 40px;
+            }
+            
+            .step:not(:last-child):after {
+                top: auto;
+                bottom: -20px;
+                right: 50%;
+                transform: translateX(50%) rotate(90deg);
+            }
+            
+            .step:hover {
+                transform: translateY(0);
+            }
+            
+            .form-container {
+                flex-direction: column;
+                gap: 30px;
+            }
+            
+            .form-title {
+                font-size: 1.5rem;
+            }
+            
+            .form-description {
+                font-size: 1rem;
+            }
+            
+            .testimonials-container {
+                flex-direction: column;
+            }
+            
+            .success-modal-content {
+                margin: 20px;
+                padding: 30px;
+            }
+            
+            .success-title {
+                font-size: 1.5rem;
+            }
+            
+            .success-message {
+                font-size: 1rem;
+            }
+            
+            .scroll-to-top {
+                bottom: 20px;
+                left: 20px;
+                width: 45px;
+                height: 45px;
+            }
+        }
+        
+        /* Mobile phones */
+        @media (max-width: 576px) {
+            .features-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .try-at-home-title {
+                font-size: 1.5rem;
+            }
+            
+            .step-number {
+                width: 60px;
+                height: 60px;
+                font-size: 1.5rem;
+            }
+            
+            .step-title {
+                font-size: 1.1rem;
+            }
+            
+            .step-description {
+                font-size: 0.9rem;
+            }
+            
+            .form-submit {
+                padding: 12px 20px;
+                font-size: 1rem;
+            }
+            
+            .faq-question {
+                font-size: 1rem;
+                padding: 15px;
+            }
+            
+            .testimonial {
+                padding: 25px;
+            }
+        }
+        
+        /* ========================================
+           End of Custom Styles
+           ======================================== */
+    </style>
+</head>
+<body>
+    <!-- الهيدر الموحد -->
+<header role="banner" class="main-header">
+    <!-- شريط المعلومات العلوي -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="contact-info">
+                <a href="tel:+201017298001" aria-label="اتصل بنا: 01017298001">
+                    <i class="fas fa-phone" aria-hidden="true"></i>
+                    01017298001
+                </a>
+                <a href="mailto:amirabdallah999@gmail.com" aria-label="راسلنا: amirabdallah999@gmail.com">
+                    <i class="fas fa-envelope" aria-hidden="true"></i>
+                    amirabdallah999@gmail.com
+                </a>
+            </div>
+            <div class="social-links">
+                <a href="#" aria-label="فيسبوك"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+                <a href="#" aria-label="إنستجرام"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+                <a href="#" aria-label="تويتر"><i class="fab fa-twitter" aria-hidden="true"></i></a>
+                <a href="#" aria-label="تيك توك"><i class="fab fa-tiktok" aria-hidden="true"></i></a>
+            </div>
+        </div>
+    </div>
+    
+    <!-- شريط التنقل الرئيسي -->
+    <nav class="main-nav" aria-label="القائمة الرئيسية">
+        <div class="container">
+            <a href="index.html" class="logo" aria-label="الصفحة الرئيسية">
+                <img src="images/logos/logo.png" alt="شعار الصياد للأحذية الرياضية" width="40" height="40" loading="eager">
+                <span>الصياد</span>
+            </a>
+            
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link" data-page="index">الرئيسية</a></li>
+                <li><a href="shop.html" class="nav-link" data-page="shop">المنتجات</a></li>
+                <li><a href="about.html" class="nav-link" data-page="about">عنّا</a></li>
+                <li><a href="try-at-home.html" class="nav-link" data-page="try">جرّب بنفسك</a></li>
+                <li><a href="community.html" class="nav-link" data-page="community">المجتمع</a></li>
+                <li><a href="contact.html" class="nav-link" data-page="contact">تواصل معنا</a></li>
+            </ul>
+            
+            <div class="nav-actions">
+                <a href="cart.html" class="cart-icon" aria-label="سلة التسوق">
+                    <i class="fas fa-shopping-cart" aria-hidden="true"></i>
+                    <span class="cart-count">0</span>
+                </a>
+                <button type="button" class="mobile-menu-toggle" aria-label="فتح القائمة" aria-expanded="false" aria-controls="mobile-menu">
+                    <i class="fas fa-bars" aria-hidden="true"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+</header>
+
+<!-- قائمة الجوال -->
+<div id="mobile-menu" class="mobile-menu" aria-hidden="true">
+    <div class="mobile-menu-header">
+        <a href="index.html" class="logo" aria-label="الصفحة الرئيسية">
+            <img src="images/logos/logo.png" alt="شعار الصياد" width="40" height="40">
+            <span>الصياد</span>
+        </a>
+        <button type="button" class="close-menu" aria-label="إغلاق القائمة">
+            <i class="fas fa-times" aria-hidden="true"></i>
+        </button>
+    </div>
+    <ul class="mobile-nav-links">
+        <li><a href="index.html" data-page="index">الرئيسية</a></li>
+        <li><a href="shop.html" data-page="shop">المنتجات</a></li>
+        <li><a href="about.html" data-page="about">عنّا</a></li>
+        <li><a href="try-at-home.html" data-page="try">جرّب بنفسك</a></li>
+        <li><a href="community.html" data-page="community">المجتمع</a></li>
+        <li><a href="contact.html" data-page="contact">تواصل معنا</a></li>
+        <li><a href="cart.html" data-page="cart">سلة التسوق</a></li>
+    </ul>
+    <div class="mobile-contact-info">
+        <a href="tel:+201017298001"><i class="fas fa-phone"></i> 01017298001</a>
+        <a href="mailto:amirabdallah999@gmail.com"><i class="fas fa-envelope"></i> amirabdallah999@gmail.com</a>
+    </div>
+    <div class="mobile-social-links">
+        <a href="#" aria-label="فيسبوك"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" aria-label="إنستجرام"><i class="fab fa-instagram"></i></a>
+        <a href="#" aria-label="تويتر"><i class="fab fa-twitter"></i></a>
+        <a href="#" aria-label="تيك توك"><i class="fab fa-tiktok"></i></a>
+    </div>
+</div>
+
+<!-- Overlay للقائمة المحمولة -->
+<div class="mobile-menu-overlay"></div>
+    <!-- Structured Data for Try At Home Service -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "خدمة جرب بنفسك",
+      "description": "جرّب أحذية الصياد في منزلك قبل الشراء. خدمة مجانية مع توصيل سريع وإرجاع مجاني",
+      "provider": {
+        "@type": "Organization",
+        "name": "الصياد للأحذية الرياضية",
+        "url": "https://www.alsayad-shoes.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.alsayad-shoes.com/images/logos/logo.png"
+        },
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "telephone": "+20-10-1729-8001",
+          "contactType": "customer service",
+          "email": "amirabdallah999@gmail.com",
+          "areaServed": ["EG"],
+          "availableLanguage": "Arabic"
+        }
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "المنصورة"
+        },
+        {
+          "@type": "City",
+          "name": "القاهرة"
+        },
+        {
+          "@type": "City",
+          "name": "الإسكندرية"
+        }
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EGP",
+        "description": "خدمة مجانية للتجربة في المنزل"
+      }
+    }
+    </script>
+
+    <!-- هيدر صفحة جرب بنفسك -->
+    <section class="try-at-home-header" role="banner" aria-labelledby="page-title">
+        <div class="container">
+            <h1 class="try-at-home-title" id="page-title">جرّب قبل الشراء - مجاناً 100%</h1>
+            <p class="try-at-home-description">نقدم لك خدمة فريدة ومجانية لتجربة أحذية الصياد (16 منتج متنوع) في منزلك قبل اتخاذ قرار الشراء. توصيل سريع خلال 24-48 ساعة، إرجاع مجاني بدون أي رسوم، لضمان الراحة التامة والمقاس المثالي.</p>
+        </div>
+    </section>
+
+    <!-- قسم المزايا السريعة -->
+    <section class="features-section" aria-labelledby="features-title">
+        <div class="container">
+            <h2 class="sr-only" id="features-title">مزايا خدمة جرب بنفسك</h2>
+            <div class="features-grid">
+                <div class="feature-card animate-on-scroll">
+                    <div class="feature-icon" aria-hidden="true">
+                        <i class="fas fa-shipping-fast"></i>
+                    </div>
+                    <h3 class="feature-title">توصيل سريع</h3>
+                    <p class="feature-description">خلال 48 ساعة فقط</p>
+                </div>
+                <div class="feature-card animate-on-scroll">
+                    <div class="feature-icon" aria-hidden="true">
+                        <i class="fas fa-undo"></i>
+                    </div>
+                    <h3 class="feature-title">إرجاع مجاني</h3>
+                    <p class="feature-description">بدون أي رسوم إضافية</p>
+                </div>
+                <div class="feature-card animate-on-scroll">
+                    <div class="feature-icon" aria-hidden="true">
+                        <i class="fas fa-hand-holding-heart"></i>
+                    </div>
+                    <h3 class="feature-title">جرب براحتك</h3>
+                    <p class="feature-description">في منزلك دون ضغط</p>
+                </div>
+                <div class="feature-card animate-on-scroll">
+                    <div class="feature-icon" aria-hidden="true">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3 class="feature-title">ضمان الجودة</h3>
+                    <p class="feature-description">منتجات أصلية 100%</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم كيف تعمل الخدمة -->
+    <section class="how-it-works" aria-labelledby="how-it-works-title">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll" id="how-it-works-title">كيف تعمل الخدمة؟</h2>
+            <div class="steps-container">
+                <div class="step animate-on-scroll">
+                    <div class="step-number">1</div>
+                    <h3 class="step-title">اختر الموديل والمقاس</h3>
+                    <p class="step-description">اختر الموديل الذي تريد تجربته والمقاس المناسب لك من خلال النموذج أدناه.</p>
+                </div>
+                <div class="step animate-on-scroll">
+                    <div class="step-number">2</div>
+                    <h3 class="step-title">استلم في منزلك</h3>
+                    <p class="step-description">سنقوم بتوصيل الحذاء إلى منزلك خلال 48 ساعة من تقديم الطلب.</p>
+                </div>
+                <div class="step animate-on-scroll">
+                    <div class="step-number">3</div>
+                    <h3 class="step-title">جرّب براحتك</h3>
+                    <p class="step-description">جرّب الحذاء في منزلك للتأكد من المقاس والراحة المثالية.</p>
+                </div>
+                <div class="step animate-on-scroll">
+                    <div class="step-number">4</div>
+                    <h3 class="step-title">ادفع أو أعد</h3>
+                    <p class="step-description">إذا أعجبك الحذاء، ادفع عند الاستلام. وإذا لم يعجبك، أعده مجاناً.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم لماذا الصياد -->
+    <section class="why-section" style="padding: 80px 0; background: #1a1a1a;" aria-labelledby="why-title">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll" id="why-title" style="text-align: center; margin-bottom: 50px; color: rgba(255,255,255,0.95);">لماذا تختار خدمة جرب بنفسك من الصياد؟</h2>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px;">
+                <div class="why-card animate-on-scroll" style="background: linear-gradient(135deg, rgba(255,255,255,0.05), rgba(255,255,255,0.03)); padding: 30px; border-radius: 15px; text-align: center; box-shadow: 0 5px 15px rgba(0,0,0,0.3); transition: transform 0.3s; border: 1px solid rgba(255,255,255,0.1);">
+                    <div style="width: 70px; height: 70px; background: linear-gradient(135deg, #FF6600, #E55A00); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 20px; box-shadow: 0 4px 15px rgba(255,102,0,0.3);">
+                        <i class="fas fa-percent" style="font-size: 2rem; color: white;"></i>
+                    </div>
+                    <h3 style="font-size: 1.2rem; margin-bottom: 10px; color: rgba(255,255,255,0.95);">بدون مخاطر</h3>
+                    <p style="color: rgba(255,255,255,0.7); line-height: 1.6;">جرب الحذاء براحتك. إذا لم يعجبك أو لم يكن المقاس مناسباً، أعده مجاناً بدون أي تكلفة</p>
+                </div>
+                <div class="why-card animate-on-scroll" style="background: linear-gradient(135deg, rgba(255,255,255,0.05), rgba(255,255,255,0.03)); padding: 30px; border-radius: 15px; text-align: center; box-shadow: 0 5px 15px rgba(0,0,0,0.3); transition: transform 0.3s; border: 1px solid rgba(255,255,255,0.1);">
+                    <div style="width: 70px; height: 70px; background: linear-gradient(135deg, #FF6600, #E55A00); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 20px; box-shadow: 0 4px 15px rgba(255,102,0,0.3);">
+                        <i class="fas fa-user-check" style="font-size: 2rem; color: white;"></i>
+                    </div>
+                    <h3 style="font-size: 1.2rem; margin-bottom: 10px; color: rgba(255,255,255,0.95);">تجربة شخصية</h3>
+                    <p style="color: rgba(255,255,255,0.7); line-height: 1.6;">جرب الحذاء في بيئتك الطبيعية، امشي به في منزلك وتأكد من الراحة التامة</p>
+                </div>
+                <div class="why-card animate-on-scroll" style="background: linear-gradient(135deg, rgba(255,255,255,0.05), rgba(255,255,255,0.03)); padding: 30px; border-radius: 15px; text-align: center; box-shadow: 0 5px 15px rgba(0,0,0,0.3); transition: transform 0.3s; border: 1px solid rgba(255,255,255,0.1);">
+                    <div style="width: 70px; height: 70px; background: linear-gradient(135deg, #FF6600, #E55A00); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 20px; box-shadow: 0 4px 15px rgba(255,102,0,0.3);">
+                        <i class="fas fa-clock" style="font-size: 2rem; color: white;"></i>
+                    </div>
+                    <h3 style="font-size: 1.2rem; margin-bottom: 10px; color: rgba(255,255,255,0.95);">وفر وقتك</h3>
+                    <p style="color: rgba(255,255,255,0.7); line-height: 1.6;">لا حاجة للذهاب إلى المتجر. نحن نأتي إليك ونوفر لك عناء التنقل والانتظار</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم النموذج -->
+    <section class="form-section" aria-labelledby="form-title">
+        <div class="container">
+            <div class="form-container">
+                <div class="form-image animate-on-scroll">
+                    <img src="images/products/main product.png" alt="جرب أحذية الصياد في المنزل قبل الشراء - خدمة مجانية" loading="lazy">
+                </div>
+                <div class="form-content animate-on-scroll">
+                    <h2 class="form-title" id="form-title">احجز تجربتك الآن</h2>
+                    <p class="form-description">املأ النموذج التالي وسنتواصل معك لتأكيد طلبك وترتيب موعد التوصيل المناسب لك. الخدمة متاحة حالياً في المنصورة والقاهرة والإسكندرية.</p>
+                    <form class="try-at-home-form" id="tryAtHomeForm" aria-labelledby="form-title">
+                        <div class="form-group">
+                            <label class="form-label" for="fullname">الاسم الكامل</label>
+                            <input type="text" id="fullname" name="fullname" class="form-input" placeholder="أدخل اسمك الكامل" required aria-required="true" aria-describedby="fullname-error">
+                            <span class="error-message" id="fullname-error" role="alert">يرجى إدخال الاسم الكامل</span>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="phone">رقم الهاتف</label>
+                            <input type="tel" id="phone" name="phone" class="form-input" placeholder="أدخل رقم هاتفك" required aria-required="true" aria-describedby="phone-error" pattern="01[0-2,5]{1}[0-9]{8}">
+                            <span class="error-message" id="phone-error" role="alert">يرجى إدخال رقم هاتف صحيح (11 رقم)</span>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="address">العنوان</label>
+                            <input type="text" id="address" name="address" class="form-input" placeholder="أدخل عنوانك بالتفصيل" required aria-required="true" aria-describedby="address-error">
+                            <span class="error-message" id="address-error" role="alert">يرجى إدخال العنوان بالتفصيل</span>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="city">المدينة</label>
+                            <select id="city" name="city" class="form-select" required aria-required="true" aria-describedby="city-error">
+                                <option value="" disabled selected>اختر المدينة</option>
+                                <option value="mansoura">المنصورة</option>
+                                <option value="cairo">القاهرة</option>
+                                <option value="alexandria">الإسكندرية</option>
+                            </select>
+                            <span class="error-message" id="city-error" role="alert">يرجى اختيار المدينة</span>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="model">موديل الحذاء</label>
+                            <select id="model" name="model" class="form-select" required aria-required="true" aria-describedby="model-error">
+                                <option value="" disabled selected>اختر الموديل</option>
+                                <option value="sport-x1">الصياد سبورت X1 - 599 ج.م</option>
+                                <option value="air-fly">الصياد إير فلاي - 699 ج.م</option>
+                                <option value="classic">الصياد كلاسيك - 749 ج.م</option>
+                                <option value="ultra-lite">الصياد ألترا لايت - 749 ج.م</option>
+                                <option value="pro-max">الصياد برو ماكس - 899 ج.م</option>
+                                <option value="sport-x2">الصياد سبورت X2 - 749 ج.م</option>
+                            </select>
+                            <span class="error-message" id="model-error" role="alert">يرجى اختيار الموديل</span>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="size">المقاس</label>
+                            <select id="size" name="size" class="form-select" required aria-required="true" aria-describedby="size-error">
+                                <option value="" disabled selected>اختر المقاس</option>
+                                <option value="40">40</option>
+                                <option value="41">41</option>
+                                <option value="42">42</option>
+                                <option value="43">43</option>
+                                <option value="44">44</option>
+                                <option value="45">45</option>
+                            </select>
+                            <span class="error-message" id="size-error" role="alert">يرجى اختيار المقاس</span>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="color">اللون</label>
+                            <select id="color" name="color" class="form-select" required aria-required="true" aria-describedby="color-error">
+                                <option value="" disabled selected>اختر اللون</option>
+                                <option value="black">أسود (Stealth Black)</option>
+                                <option value="blue">أزرق (Electric Blue)</option>
+                                <option value="orange">برتقالي (Copper Blaze)</option>
+                                <option value="green">أخضر (Forest Emerald)</option>
+                                <option value="red">أحمر (Crimson Fade)</option>
+                                <option value="violet">بنفسجي (Violet Storm)</option>
+                                <option value="white">أبيض</option>
+                            </select>
+                            <span class="error-message" id="color-error" role="alert">يرجى اختيار اللون</span>
+                        </div>
+                        <button type="submit" class="form-submit">احجز تجربتك الآن</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم آراء العملاء -->
+    <section class="testimonials-section" aria-labelledby="testimonials-title">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll" id="testimonials-title">آراء من جربوا الخدمة</h2>
+            <div class="testimonials-container">
+                <div class="testimonial animate-on-scroll">
+                    <div class="testimonial-content">
+                        <p>كنت متردد في شراء حذاء رياضي جديد بسبب تجارب سابقة مع المقاسات. خدمة "جرب بنفسك" من الصياد كانت الحل المثالي. جربت الحذاء في المنزل، وكان المقاس مثالي والراحة لا توصف!</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-image">
+                            <img src="images/ugc/pic man 1.jpg" alt="صورة أحمد محمد - عميل راضي" loading="lazy">
+                        </div>
+                        <div class="author-info">
+                            <h4>أحمد محمد</h4>
+                            <p>القاهرة</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial animate-on-scroll">
+                    <div class="testimonial-content">
+                        <p>خدمة رائعة وفكرة مبتكرة! وصلني الحذاء في اليوم التالي، وكان التعامل احترافي جداً. جربت الحذاء وأحببته كثيراً لدرجة أنني طلبت لون آخر على الفور. شكراً الصياد!</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-image">
+                            <img src="images/ugc/pic women 2.jpg" alt="صورة سارة أحمد - عميلة راضية" loading="lazy">
+                        </div>
+                        <div class="author-info">
+                            <h4>سارة أحمد</h4>
+                            <p>الإسكندرية</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial animate-on-scroll">
+                    <div class="testimonial-content">
+                        <p>كنت أبحث عن حذاء رياضي خفيف ومريح للجري، وتردد في الشراء عبر الإنترنت. خدمة "جرب بنفسك" وفرت علي الكثير من الوقت والجهد. الحذاء وصل سريعاً، وكان بالضبط ما أبحث عنه!</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-image">
+                            <img src="images/ugc/pic man 3.jpg" alt="صورة محمد علي - عميل راضي" loading="lazy">
+                        </div>
+                        <div class="author-info">
+                            <h4>محمد علي</h4>
+                            <p>المنصورة</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم الأسئلة الشائعة -->
+    <section class="faq-section" aria-labelledby="faq-title">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll" id="faq-title">الأسئلة الشائعة</h2>
+            <div class="faq-container">
+                <div class="faq-item animate-on-scroll">
+                    <button class="faq-question" aria-expanded="false">هل الخدمة مجانية؟</button>
+                    <div class="faq-answer" role="region">
+                        <p>نعم، خدمة "جرب بنفسك" مجانية تماماً. لا توجد أي رسوم على التوصيل أو الإرجاع في حالة عدم الرضا عن المنتج.</p>
+                    </div>
+                </div>
+                <div class="faq-item animate-on-scroll">
+                    <button class="faq-question" aria-expanded="false">كم من الوقت يمكنني الاحتفاظ بالحذاء للتجربة؟</button>
+                    <div class="faq-answer" role="region">
+                        <p>يمكنك الاحتفاظ بالحذاء لمدة 24 ساعة من وقت الاستلام لتجربته في المنزل والتأكد من المقاس والراحة.</p>
+                    </div>
+                </div>
+                <div class="faq-item animate-on-scroll">
+                    <button class="faq-question" aria-expanded="false">ما هي المدن المتاحة فيها الخدمة حالياً؟</button>
+                    <div class="faq-answer" role="region">
+                        <p>الخدمة متاحة حالياً في المنصورة والقاهرة والإسكندرية، ونعمل على توسيع نطاق الخدمة لتشمل مدن أخرى قريباً.</p>
+                    </div>
+                </div>
+                <div class="faq-item animate-on-scroll">
+                    <button class="faq-question" aria-expanded="false">كيف يمكنني الدفع إذا أعجبني الحذاء؟</button>
+                    <div class="faq-answer" role="region">
+                        <p>يمكنك الدفع نقداً عند الاستلام، أو من خلال بطاقة الائتمان/الخصم مع مندوب التوصيل، أو عبر تحويل بنكي.</p>
+                    </div>
+                </div>
+                <div class="faq-item animate-on-scroll">
+                    <button class="faq-question" aria-expanded="false">ماذا لو لم يعجبني الحذاء أو لم يكن المقاس مناسباً؟</button>
+                    <div class="faq-answer" role="region">
+                        <p>إذا لم يعجبك الحذاء أو لم يكن المقاس مناسباً، يمكنك إعادته مع مندوب التوصيل دون أي رسوم إضافية. كما يمكنك طلب مقاس آخر أو موديل مختلف للتجربة.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-to-top" id="scrollToTop" onclick="scrollToTop()" aria-label="الرجوع للأعلى">
+        <i class="fas fa-arrow-up" aria-hidden="true"></i>
+    </button>
+
+    <!-- Success Modal -->
+    <div class="success-modal" id="successModal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <div class="success-modal-content">
+            <div class="success-icon" aria-hidden="true">
+                <i class="fas fa-check"></i>
+            </div>
+            <h2 class="success-title" id="modal-title">تم الإرسال بنجاح!</h2>
+            <p class="success-message">شكراً لك! تم استلام طلبك بنجاح. سنتواصل معك قريباً عبر الهاتف لتأكيد الطلب وترتيب موعد التوصيل المناسب لك.</p>
+            <button class="success-close" onclick="closeSuccessModal()" aria-label="إغلاق النافذة">حسناً</button>
+        </div>
+    </div>
+
+
+    <!-- External Scripts -->
+    <script src="js/header-footer-interactions.js"></script>
+    <script src="js/main.js"></script>
+    
+    <!-- Page Specific Scripts -->
+    <script>
+        /* ========================================
+           JavaScript - صفحة جرب بنفسك
+           ======================================== */
+        
+        document.addEventListener('DOMContentLoaded', function() {
+            // تفعيل الأسئلة الشائعة
+            const faqItems = document.querySelectorAll('.faq-item');
+            faqItems.forEach(item => {
+                const question = item.querySelector('.faq-question');
+                question.addEventListener('click', () => {
+                    const isActive = item.classList.contains('active');
+                    
+                    // إغلاق جميع العناصر الأخرى
+                    faqItems.forEach(otherItem => {
+                        if (otherItem !== item) {
+                            otherItem.classList.remove('active');
+                            const otherQuestion = otherItem.querySelector('.faq-question');
+                            otherQuestion.setAttribute('aria-expanded', 'false');
+                        }
+                    });
+                    
+                    // تبديل العنصر الحالي
+                    item.classList.toggle('active');
+                    question.setAttribute('aria-expanded', !isActive);
+                });
+            });
+
+            // --- Form Handling & Validation ---
+            const tryAtHomeForm = document.getElementById('tryAtHomeForm');
+            if (tryAtHomeForm) {
+                const inputs = tryAtHomeForm.querySelectorAll('.form-input, .form-select');
+                
+                // إضافة مستمعات للتحقق الفوري
+                inputs.forEach(input => {
+                    input.addEventListener('blur', function() {
+                        validateField(this);
+                    });
+                    
+                    input.addEventListener('input', function() {
+                        if (this.classList.contains('error')) {
+                            validateField(this);
+                        }
+                    });
+                    
+                    // Success feedback on valid input
+                    input.addEventListener('change', function() {
+                        if (this.value.trim() !== '' && !this.classList.contains('error')) {
+                            this.style.borderColor = '#27ae60';
+                            setTimeout(() => {
+                                if (!this.classList.contains('error')) {
+                                    this.style.borderColor = '#ddd';
+                                }
+                            }, 1000);
+                        }
+                    });
+                });
+                
+                tryAtHomeForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    
+                    let isValid = true;
+                    
+                    // التحقق من جميع الحقول
+                    inputs.forEach(input => {
+                        if (!validateField(input)) {
+                            isValid = false;
+                        }
+                    });
+                    
+                    if (isValid) {
+                        // جمع بيانات النموذج
+                        const formData = {
+                            fullname: document.getElementById('fullname').value,
+                            phone: document.getElementById('phone').value,
+                            address: document.getElementById('address').value,
+                            city: document.getElementById('city').value,
+                            model: document.getElementById('model').value,
+                            size: document.getElementById('size').value,
+                            color: document.getElementById('color').value,
+                            timestamp: new Date().toISOString()
+                        };
+                        
+                        console.log('📦 بيانات الطلب:', formData);
+                        console.log('✅ الطلب جاهز للإرسال إلى الخادم');
+                        
+                        // إظهار حالة التحميل
+                        const submitBtn = tryAtHomeForm.querySelector('.form-submit');
+                        submitBtn.classList.add('loading');
+                        submitBtn.textContent = '';
+                        
+                        // محاكاة إرسال البيانات (يمكن استبدالها بطلب حقيقي للخادم)
+                        setTimeout(() => {
+                            submitBtn.classList.remove('loading');
+                            submitBtn.textContent = 'احجز تجربتك الآن';
+                            
+                            console.log('🎉 تم إرسال الطلب بنجاح!');
+                            
+                            // عرض نافذة النجاح
+                            showSuccessModal();
+                            
+                            // إعادة تعيين النموذج
+                            tryAtHomeForm.reset();
+                            
+                            // إزالة أي أخطاء
+                            inputs.forEach(input => {
+                                input.classList.remove('error');
+                                const errorMsg = input.parentElement.querySelector('.error-message');
+                                if (errorMsg) {
+                                    errorMsg.classList.remove('show');
+                                }
+                            });
+                        }, 1500);
+                    } else {
+                        // التمرير إلى أول حقل خطأ
+                        const firstError = tryAtHomeForm.querySelector('.error');
+                        if (firstError) {
+                            firstError.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                        }
+                    }
+                });
+            }
+        });
+        
+        // --- Field Validation Function ---
+        function validateField(field) {
+            const value = field.value.trim();
+            const errorMsg = field.parentElement.querySelector('.error-message');
+            let isValid = true;
+            
+            // التحقق من الحقول الفارغة
+            if (value === '' || (field.tagName === 'SELECT' && value === '')) {
+                isValid = false;
+            }
+            
+            // التحقق من رقم الهاتف
+            if (field.name === 'phone' && value !== '') {
+                const phoneRegex = /^01[0-2,5]{1}[0-9]{8}$/;
+                if (!phoneRegex.test(value)) {
+                    isValid = false;
+                }
+            }
+            
+            // التحقق من الاسم
+            if (field.name === 'fullname' && value !== '') {
+                if (value.length < 3) {
+                    isValid = false;
+                }
+            }
+            
+            // عرض أو إخفاء رسالة الخطأ
+            if (!isValid) {
+                field.classList.add('error');
+                if (errorMsg) {
+                    errorMsg.classList.add('show');
+                }
+            } else {
+                field.classList.remove('error');
+                if (errorMsg) {
+                    errorMsg.classList.remove('show');
+                }
+            }
+            
+            return isValid;
+        }
+        
+        // --- Modal Functions ---
+        function showSuccessModal() {
+            const modal = document.getElementById('successModal');
+            if (modal) {
+                modal.classList.add('show');
+            }
+        }
+        
+        // إغلاق نافذة النجاح
+        function closeSuccessModal() {
+            const modal = document.getElementById('successModal');
+            if (modal) {
+                modal.classList.remove('show');
+            }
+        }
+        
+        // Close modal when clicking outside
+        window.addEventListener('click', function(e) {
+            const modal = document.getElementById('successModal');
+            if (e.target === modal) {
+                closeSuccessModal();
+            }
+        });
+        
+        // --- Scroll Animations & Effects ---
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -100px 0px'
+        };
+        
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+        
+        // تطبيق التأثيرات على العناصر
+        document.querySelectorAll('.animate-on-scroll').forEach(element => {
+            element.style.opacity = '0';
+            element.style.transform = 'translateY(30px)';
+            element.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+            observer.observe(element);
+        });
+        
+        // Note: Form inputs already defined in form handling section above
+        
+        // --- Smooth Scrolling for Internal Links ---
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                const targetId = this.getAttribute('href');
+                if (targetId !== '#' && document.querySelector(targetId)) {
+                    e.preventDefault();
+                    document.querySelector(targetId).scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+        
+        // --- Floating Animation for Step Numbers ---
+        const stepNumbers = document.querySelectorAll('.step-number');
+        stepNumbers.forEach((step, index) => {
+            step.style.animation = `float 3s ease-in-out ${index * 0.2}s infinite`;
+        });
+        
+        // Add keyframe for float animation
+        const style = document.createElement('style');
+        style.textContent = `
+            @keyframes float {
+                0%, 100% { transform: translateY(0px); }
+                50% { transform: translateY(-10px); }
+            }
+        `;
+        document.head.appendChild(style);
+        
+        // --- Scroll Effects ---
+        let scrollTimeout;
+        window.addEventListener('scroll', function() {
+            // Throttle scroll events for better performance
+            if (scrollTimeout) return;
+            scrollTimeout = setTimeout(function() {
+                scrollTimeout = null;
+                
+                // Show/hide scroll to top button
+                const scrollBtn = document.getElementById('scrollToTop');
+                if (scrollBtn) {
+                    if (window.pageYOffset > 300) {
+                        scrollBtn.classList.add('show');
+                    } else {
+                        scrollBtn.classList.remove('show');
+                    }
+                }
+            }, 100);
+        }, { passive: true });
+        
+        // --- Scroll to Top Function ---
+        function scrollToTop() {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        }
+        
+        // --- Input Focus Effects ---
+        const formGroups = document.querySelectorAll('.form-group');
+        formGroups.forEach(group => {
+            const input = group.querySelector('.form-input, .form-select');
+            const label = group.querySelector('.form-label');
+            
+            if (input && label) {
+                input.addEventListener('focus', function() {
+                    label.style.color = 'var(--accent-color)';
+                    label.style.transform = 'translateX(-5px)';
+                    label.style.transition = 'all 0.3s';
+                });
+                
+                input.addEventListener('blur', function() {
+                    label.style.color = 'var(--primary-color)';
+                    label.style.transform = 'translateX(0)';
+                });
+            }
+        });
+        
+        // --- Keyboard Accessibility for FAQ ---
+        const faqQuestions = document.querySelectorAll('.faq-question');
+        faqQuestions.forEach(question => {
+            question.setAttribute('tabindex', '0');
+            question.addEventListener('keypress', function(e) {
+                if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    this.click();
+                }
+            });
+        });
+        
+        /* ========================================
+           End of JavaScript
+           ======================================== */
+    </script>
+    <!-- الفوتر الموحد -->
+<footer role="contentinfo" aria-label="معلومات الفوتر" class="footer">
+    <!-- قسم المعلومات الرئيسية -->
+    <div class="footer-main">
+        <div class="container">
+            <div class="footer-container">
+                <!-- معلومات الشركة -->
+                <div class="footer-about">
+                    <a href="index.html" class="footer-logo" aria-label="الصفحة الرئيسية">
+                        <img src="images/logos/logo.png" alt="شعار الصياد" width="40" height="40" loading="lazy">
+                        <span>الصياد</span>
+                    </a>
+                    <p class="footer-desc">علامة مصرية رائدة في صناعة الأحذية الرياضية العصرية بجودة عالمية وأسعار مناسبة.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="فيسبوك"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+                        <a href="#" aria-label="إنستجرام"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+                        <a href="#" aria-label="تويتر"><i class="fab fa-twitter" aria-hidden="true"></i></a>
+                        <a href="#" aria-label="تيك توك"><i class="fab fa-tiktok" aria-hidden="true"></i></a>
+                    </div>
+                </div>
+                
+                <!-- روابط سريعة -->
+                <div class="footer-links-section">
+                    <h3 class="footer-title">روابط سريعة</h3>
+                    <ul class="footer-links">
+                        <li><a href="shop.html">تسوق الآن</a></li>
+                        <li><a href="about.html">من نحن</a></li>
+                        <li><a href="try-at-home.html">جرّب بنفسك</a></li>
+                        <li><a href="community.html">مجتمع الصياد</a></li>
+                    </ul>
+                </div>
+                
+                <!-- خدمة العملاء -->
+                <div class="footer-links-section">
+                    <h3 class="footer-title">خدمة العملاء</h3>
+                    <ul class="footer-links">
+                        <li><a href="contact.html">تواصل معنا</a></li>
+                        <li><a href="tracking.html">تتبع طلبك</a></li>
+                        <li><a href="privacy.html">سياسة الخصوصية</a></li>
+                        <li><a href="terms.html">الشروط والأحكام</a></li>
+                    </ul>
+                </div>
+                
+                <!-- معلومات الاتصال -->
+                <div class="footer-contact">
+                    <h3 class="footer-title">تواصل معنا</h3>
+                    <ul class="contact-info">
+                        <li>
+                            <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+                            المنصورة، مصر
+                        </li>
+                        <li>
+                            <i class="fas fa-phone" aria-hidden="true"></i>
+                            <a href="tel:+201017298001">01017298001</a>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope" aria-hidden="true"></i>
+                            <a href="mailto:amirabdallah999@gmail.com">amirabdallah999@gmail.com</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- الجزء السفلي من الفوتر -->
+    <div class="footer-bottom">
+        <div class="container">
+            <div class="footer-bottom-content">
+                <p class="copyright">&copy; 2025 امير الصياد للأحذية الرياضية. جميع الحقوق محفوظة.</p>
+                <div class="payment-methods-footer">
+                    <span>طرق الدفع المتاحة:</span>
+                    <div class="payment-icons">
+                        <i class="fab fa-cc-visa" aria-hidden="true" title="Visa"></i>
+                        <i class="fab fa-cc-mastercard" aria-hidden="true" title="Mastercard"></i>
+                        <i class="fas fa-money-bill-wave" aria-hidden="true" title="الدفع عند الاستلام"></i>
+                        <i class="fas fa-mobile-alt" aria-hidden="true" title="فودافون كاش"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<!-- زر العودة للأعلى -->
+<button id="back-to-top" class="back-to-top" aria-label="العودة إلى أعلى الصفحة">
+    <i class="fas fa-chevron-up" aria-hidden="true"></i>
+</button>
+    
+    <!-- تحميل المكونات -->
+    <script src="js/header-footer-interactions.js"></script>
+</body>
+</html>

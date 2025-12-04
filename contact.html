@@ -1,0 +1,1042 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="تواصل معنا في الصياد للأحذية الرياضية. نحن هنا لخدمتك والإجابة على جميع استفساراتك. اتصل بنا عبر الهاتف، البريد الإلكتروني أو واتساب.">
+    <meta name="keywords" content="تواصل معنا، خدمة العملاء، الصياد، أحذية رياضية، المنصورة، مصر">
+    <meta name="author" content="الصياد للأحذية الرياضية">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="تواصل معنا - الصياد للأحذية الرياضية">
+    <meta property="og:description" content="تواصل معنا في الصياد للأحذية الرياضية. نحن هنا لخدمتك والإجابة على جميع استفساراتك.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="images/logos/logo.png">
+    <meta property="og:locale" content="ar_EG">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="images/logos/logo.png">
+    
+    <title>تواصل معنا - الصياد للأحذية الرياضية</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/header-footer.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Schema Markup -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "الصياد للأحذية الرياضية",
+      "url": "https://www.alsayad.com",
+      "logo": "https://www.alsayad.com/images/logos/logo.png",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+201017298001",
+        "contactType": "customer service",
+        "areaServed": "EG",
+        "availableLanguage": "Arabic"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "شارع الجمهورية",
+        "addressLocality": "المنصورة",
+        "addressRegion": "الدقهلية",
+        "addressCountry": "EG"
+      },
+      "sameAs": [
+        "https://www.facebook.com/alsayad",
+        "https://www.instagram.com/alsayad",
+        "https://twitter.com/alsayad"
+      ]
+    }
+    </script>
+    
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ContactPage",
+      "name": "تواصل معنا - الصياد للأحذية الرياضية",
+      "description": "تواصل معنا في الصياد للأحذية الرياضية. نحن هنا لخدمتك والإجابة على جميع استفساراتك.",
+      "url": "https://www.alsayad.com/contact.html"
+    }
+    </script>
+    
+    <style>
+        /* تنسيقات خاصة بصفحة التواصل */
+        .contact-header {
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('images/hero/main hero.jpg');
+            background-size: cover;
+            background-position: center;
+            padding: 80px 0;
+            text-align: center;
+            color: white;
+            margin-top: 0;
+        }
+        
+        .contact-title {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+        
+        .contact-description {
+            max-width: 700px;
+            margin: 0 auto;
+            font-size: 1.1rem;
+            line-height: 1.6;
+        }
+        
+        .contact-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            padding: 80px 0;
+        }
+        
+        .contact-form {
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            padding: 40px;
+        }
+        
+        .form-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 30px;
+            color: var(--primary-color);
+        }
+        
+        .form-group {
+            margin-bottom: 20px;
+        }
+        
+        .form-label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: var(--primary-color);
+        }
+        
+        .form-input {
+            width: 100%;
+            padding: 12px 15px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 1rem;
+            transition: border-color 0.3s;
+        }
+        
+        .form-input:focus {
+            border-color: var(--accent-color);
+            outline: none;
+        }
+        
+        .form-textarea {
+            width: 100%;
+            padding: 12px 15px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 1rem;
+            resize: vertical;
+            min-height: 150px;
+            transition: border-color 0.3s;
+        }
+        
+        .form-textarea:focus {
+            border-color: var(--accent-color);
+            outline: none;
+        }
+        
+        .submit-btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background-color: var(--accent-color);
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        
+        .submit-btn:hover {
+            background-color: #e65c00;
+        }
+        
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        
+        .info-card {
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            padding: 30px;
+            margin-bottom: 30px;
+        }
+        
+        .info-title {
+            font-size: 1.3rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+            color: var(--primary-color);
+        }
+        
+        .info-item {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 20px;
+        }
+        
+        .info-item:last-child {
+            margin-bottom: 0;
+        }
+        
+        .info-icon {
+            width: 40px;
+            height: 40px;
+            background-color: rgba(255, 102, 0, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--accent-color);
+            font-size: 1.2rem;
+            margin-left: 15px;
+        }
+        
+        .info-content {
+            flex: 1;
+        }
+        
+        .info-label {
+            font-weight: 600;
+            margin-bottom: 5px;
+            color: var(--primary-color);
+        }
+        
+        .info-text {
+            color: #666;
+            line-height: 1.6;
+        }
+        
+        .whatsapp-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 15px;
+            background-color: #25D366;
+            color: white;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: background-color 0.3s;
+            margin-bottom: 30px;
+        }
+        
+        .whatsapp-btn:hover {
+            background-color: #128C7E;
+        }
+        
+        .whatsapp-btn i {
+            margin-left: 10px;
+            font-size: 1.2rem;
+        }
+        
+        .map-container {
+            border-radius: 10px;
+            overflow: hidden;
+            height: 300px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+        
+        .map-container iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+        
+        .social-contact {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 50px;
+        }
+        
+        .social-contact-link {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.2rem;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        
+        .social-contact-link:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        .facebook {
+            background-color: #3b5998;
+        }
+        
+        .instagram {
+            background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+        }
+        
+        .twitter {
+            background-color: #1da1f2;
+        }
+        
+        .whatsapp {
+            background-color: #25D366;
+        }
+        
+        /* تنسيقات قسم الأسئلة الشائعة */
+        .faq-section {
+            padding: 80px 0;
+            background-color: #f9f9f9;
+        }
+        
+        .section-title {
+            font-size: 2.2rem;
+            text-align: center;
+            margin-bottom: 20px;
+            color: var(--primary-color);
+        }
+        
+        .section-desc {
+            text-align: center;
+            max-width: 700px;
+            margin: 0 auto 50px;
+            color: #666;
+            font-size: 1.1rem;
+        }
+        
+        .faq-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .faq-item {
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+            margin-bottom: 15px;
+            overflow: hidden;
+        }
+        
+        .faq-question {
+            padding: 20px;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: background-color 0.3s;
+        }
+        
+        .faq-question:hover {
+            background-color: #f5f5f5;
+        }
+        
+        .faq-question h3 {
+            margin: 0;
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: var(--primary-color);
+        }
+        
+        .faq-icon {
+            transition: transform 0.3s;
+        }
+        
+        .faq-question[aria-expanded="true"] .faq-icon {
+            transform: rotate(180deg);
+        }
+        
+        .faq-answer {
+            padding: 0 20px;
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease-out, padding 0.3s ease;
+        }
+        
+        .faq-question[aria-expanded="true"] + .faq-answer {
+            padding: 0 20px 20px;
+            max-height: 1000px;
+        }
+        
+        .faq-answer p {
+            margin: 0;
+            line-height: 1.6;
+            color: #555;
+        }
+        
+        .faq-cta {
+            text-align: center;
+            margin-top: 40px;
+        }
+        
+        .faq-cta p {
+            font-weight: 600;
+            margin-bottom: 15px;
+            font-size: 1.1rem;
+        }
+        
+        .cta-btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background-color: var(--accent-color);
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: 600;
+            transition: background-color 0.3s;
+        }
+        
+        .cta-btn:hover {
+            background-color: #e65c00;
+        }
+        
+        /* تنسيقات إضافية للفورم */
+        .required {
+            color: #e74c3c;
+            font-weight: bold;
+        }
+        
+        .error-message {
+            display: none;
+            color: #e74c3c;
+            font-size: 0.875rem;
+            margin-top: 5px;
+            font-weight: 500;
+        }
+        
+        .error-message.show {
+            display: block;
+        }
+        
+        .form-input.error,
+        .form-textarea.error {
+            border-color: #e74c3c;
+            background-color: #fff5f5;
+        }
+        
+        .form-input.success,
+        .form-textarea.success {
+            border-color: #27ae60;
+        }
+        
+        .success-message {
+            background-color: #d4edda;
+            color: #155724;
+            border: 1px solid #c3e6cb;
+            border-radius: 5px;
+            padding: 15px;
+            margin-bottom: 20px;
+            display: none;
+        }
+        
+        .success-message.show {
+            display: block;
+        }
+        
+        .submit-btn:disabled {
+            background-color: #ccc;
+            cursor: not-allowed;
+            opacity: 0.6;
+        }
+        
+        /* تنسيقات زر العودة للأعلى */
+        .back-to-top {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 50px;
+            height: 50px;
+            background-color: var(--accent-color);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s ease;
+            z-index: 999;
+            transform: translateY(20px);
+        }
+        
+        .back-to-top.show {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+        
+        .back-to-top:hover {
+            background-color: #e65c00;
+            transform: translateY(-5px);
+        }
+        
+        @media (max-width: 992px) {
+            .contact-container {
+                grid-template-columns: 1fr;
+            }
+            
+            .contact-info {
+                order: -1;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- الهيدر الموحد -->
+<header role="banner" class="main-header">
+    <!-- شريط المعلومات العلوي -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="contact-info">
+                <a href="tel:+201017298001" aria-label="اتصل بنا: 01017298001">
+                    <i class="fas fa-phone" aria-hidden="true"></i>
+                    01017298001
+                </a>
+                <a href="mailto:amirabdallah999@gmail.com" aria-label="راسلنا: amirabdallah999@gmail.com">
+                    <i class="fas fa-envelope" aria-hidden="true"></i>
+                    amirabdallah999@gmail.com
+                </a>
+            </div>
+            <div class="social-links">
+                <a href="#" aria-label="فيسبوك"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+                <a href="#" aria-label="إنستجرام"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+                <a href="#" aria-label="تويتر"><i class="fab fa-twitter" aria-hidden="true"></i></a>
+                <a href="#" aria-label="تيك توك"><i class="fab fa-tiktok" aria-hidden="true"></i></a>
+            </div>
+        </div>
+    </div>
+    
+    <!-- شريط التنقل الرئيسي -->
+    <nav class="main-nav" aria-label="القائمة الرئيسية">
+        <div class="container">
+            <a href="index.html" class="logo" aria-label="الصفحة الرئيسية">
+                <img src="images/logos/logo.png" alt="شعار الصياد للأحذية الرياضية" width="40" height="40" loading="eager">
+                <span>الصياد</span>
+            </a>
+            
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link" data-page="index">الرئيسية</a></li>
+                <li><a href="shop.html" class="nav-link" data-page="shop">المنتجات</a></li>
+                <li><a href="about.html" class="nav-link" data-page="about">عنّا</a></li>
+                <li><a href="try-at-home.html" class="nav-link" data-page="try">جرّب بنفسك</a></li>
+                <li><a href="community.html" class="nav-link" data-page="community">المجتمع</a></li>
+                <li><a href="contact.html" class="nav-link" data-page="contact">تواصل معنا</a></li>
+            </ul>
+            
+            <div class="nav-actions">
+                <a href="cart.html" class="cart-icon" aria-label="سلة التسوق">
+                    <i class="fas fa-shopping-cart" aria-hidden="true"></i>
+                    <span class="cart-count">0</span>
+                </a>
+                <button type="button" class="mobile-menu-toggle" aria-label="فتح القائمة" aria-expanded="false" aria-controls="mobile-menu">
+                    <i class="fas fa-bars" aria-hidden="true"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+</header>
+
+<!-- قائمة الجوال -->
+<div id="mobile-menu" class="mobile-menu" aria-hidden="true">
+    <div class="mobile-menu-header">
+        <a href="index.html" class="logo" aria-label="الصفحة الرئيسية">
+            <img src="images/logos/logo.png" alt="شعار الصياد" width="40" height="40">
+            <span>الصياد</span>
+        </a>
+        <button type="button" class="close-menu" aria-label="إغلاق القائمة">
+            <i class="fas fa-times" aria-hidden="true"></i>
+        </button>
+    </div>
+    <ul class="mobile-nav-links">
+        <li><a href="index.html" data-page="index">الرئيسية</a></li>
+        <li><a href="shop.html" data-page="shop">المنتجات</a></li>
+        <li><a href="about.html" data-page="about">عنّا</a></li>
+        <li><a href="try-at-home.html" data-page="try">جرّب بنفسك</a></li>
+        <li><a href="community.html" data-page="community">المجتمع</a></li>
+        <li><a href="contact.html" data-page="contact">تواصل معنا</a></li>
+        <li><a href="cart.html" data-page="cart">سلة التسوق</a></li>
+    </ul>
+    <div class="mobile-contact-info">
+        <a href="tel:+201017298001"><i class="fas fa-phone"></i> 01017298001</a>
+        <a href="mailto:amirabdallah999@gmail.com"><i class="fas fa-envelope"></i> amirabdallah999@gmail.com</a>
+    </div>
+    <div class="mobile-social-links">
+        <a href="#" aria-label="فيسبوك"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" aria-label="إنستجرام"><i class="fab fa-instagram"></i></a>
+        <a href="#" aria-label="تويتر"><i class="fab fa-twitter"></i></a>
+        <a href="#" aria-label="تيك توك"><i class="fab fa-tiktok"></i></a>
+    </div>
+</div>
+
+<!-- Overlay للقائمة المحمولة -->
+<div class="mobile-menu-overlay"></div>
+
+    <!-- هيدر صفحة التواصل -->
+    <section class="contact-header">
+        <div class="container">
+            <h1 class="contact-title">تواصل معنا</h1>
+            <p class="contact-description">نحن هنا للإجابة على جميع استفساراتك ومساعدتك في أي وقت. لا تتردد في التواصل معنا.</p>
+        </div>
+    </section>
+
+    <!-- قسم التواصل -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <div class="contact-container">
+                <div class="contact-form animate-on-scroll">
+                    <h2 class="form-title">أرسل لنا رسالة</h2>
+                    <form id="contact-form" name="contact-form" novalidate aria-label="نموذج التواصل">
+                        <div class="form-group">
+                            <label for="fullname" class="form-label">الاسم الكامل <span class="required">*</span></label>
+                            <input type="text" id="fullname" name="fullname" class="form-input" placeholder="أدخل اسمك الكامل" required minlength="3" maxlength="50" aria-required="true" aria-describedby="fullname-error">
+                            <span class="error-message" id="fullname-error" role="alert"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="email" class="form-label">البريد الإلكتروني <span class="required">*</span></label>
+                            <input type="email" id="email" name="email" class="form-input" placeholder="أدخل بريدك الإلكتروني" required aria-required="true" aria-describedby="email-error">
+                            <span class="error-message" id="email-error" role="alert"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone" class="form-label">رقم الهاتف</label>
+                            <input type="tel" id="phone" name="phone" class="form-input" placeholder="أدخل رقم هاتفك" pattern="[0-9]{11}" maxlength="11" aria-describedby="phone-error">
+                            <span class="error-message" id="phone-error" role="alert"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject" class="form-label">الموضوع</label>
+                            <input type="text" id="subject" name="subject" class="form-input" placeholder="أدخل موضوع الرسالة" minlength="3" maxlength="100" aria-describedby="subject-error">
+                            <span class="error-message" id="subject-error" role="alert"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="message" class="form-label">الرسالة <span class="required">*</span></label>
+                            <textarea id="message" name="message" class="form-textarea" placeholder="اكتب رسالتك هنا..." required minlength="10" maxlength="1000" aria-required="true" aria-describedby="message-error"></textarea>
+                            <span class="error-message" id="message-error" role="alert"></span>
+                        </div>
+                        <button type="submit" class="submit-btn" aria-label="إرسال رسالة التواصل">إرسال الرسالة</button>
+                    </form>
+                </div>
+                <div class="contact-info">
+                    <div class="info-card animate-on-scroll">
+                        <h3 class="info-title">معلومات التواصل</h3>
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="info-content">
+                                <div class="info-label">العنوان</div>
+                                <div class="info-text">شارع الجمهورية، المنصورة، محافظة الدقهلية، مصر</div>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <i class="fas fa-phone-alt"></i>
+                            </div>
+                            <div class="info-content">
+                                <div class="info-label">رقم الهاتف</div>
+                                <div class="info-text">01017298001</div>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="info-content">
+                                <div class="info-label">البريد الإلكتروني</div>
+                                <div class="info-text">info@alsayad.com</div>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="info-content">
+                                <div class="info-label">ساعات العمل</div>
+                                <div class="info-text">السبت - الخميس: 10:00 صباحًا - 10:00 مساءً<br>الجمعة: 2:00 مساءً - 10:00 مساءً</div>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="https://wa.me/201017298001" class="whatsapp-btn animate-on-scroll" target="_blank" rel="noopener noreferrer" aria-label="تواصل معنا عبر واتساب - يفتح في نافذة جديدة">
+                        <i class="fab fa-whatsapp" aria-hidden="true"></i>
+                        تواصل معنا عبر واتساب
+                    </a>
+                    <div class="map-container animate-on-scroll">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d54900.95037313417!2d31.34495075!3d31.03741745!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14f79db7a9053547%3A0xf8dab3bbed766c97!2z2KfZhNmF2YbYtdmI2LHYqdiMINin2YTYr9mC2YfZhNmK2KnYjCDZhdi12LE!5e0!3m2!1sar!2seg!4v1630000000000!5m2!1sar!2seg" allowfullscreen="" loading="lazy" title="خريطة موقع الصياد في المنصورة" aria-label="خريطة Google Maps توضح موقع متجر الصياد"></iframe>
+                    </div>
+                </div>
+            </div>
+            <div class="social-contact animate-on-scroll" role="navigation" aria-label="روابط التواصل الاجتماعي">
+                <a href="#" class="social-contact-link facebook" target="_blank" rel="noopener noreferrer" aria-label="تابعنا على فيسبوك">
+                    <i class="fab fa-facebook-f" aria-hidden="true"></i>
+                </a>
+                <a href="#" class="social-contact-link instagram" target="_blank" rel="noopener noreferrer" aria-label="تابعنا على إنستجرام">
+                    <i class="fab fa-instagram" aria-hidden="true"></i>
+                </a>
+                <a href="#" class="social-contact-link twitter" target="_blank" rel="noopener noreferrer" aria-label="تابعنا على تويتر">
+                    <i class="fab fa-twitter" aria-hidden="true"></i>
+                </a>
+                <a href="https://wa.me/201017298001" class="social-contact-link whatsapp" target="_blank" rel="noopener noreferrer" aria-label="تواصل معنا عبر واتساب">
+                    <i class="fab fa-whatsapp" aria-hidden="true"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم الأسئلة الشائعة -->
+    <section class="faq-section" id="faq">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">الأسئلة الشائعة</h2>
+            <p class="section-desc animate-on-scroll">إليك إجابات على الأسئلة الأكثر شيوعاً من عملائنا</p>
+            
+            <div class="faq-container animate-on-scroll">
+                <div class="faq-item">
+                    <div class="faq-question" tabindex="0" aria-expanded="false" role="button">
+                        <h3>كيف يمكنني تتبع طلبي؟</h3>
+                        <span class="faq-icon"><i class="fas fa-chevron-down"></i></span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>يمكنك تتبع طلبك بسهولة من خلال الضغط على "تتبع طلبك" في قائمة الموقع، ثم إدخال رقم الطلب الذي تم إرساله إلى بريدك الإلكتروني.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question" tabindex="0" aria-expanded="false" role="button">
+                        <h3>ما هي سياسة الإرجاع والاستبدال؟</h3>
+                        <span class="faq-icon"><i class="fas fa-chevron-down"></i></span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>نقبل إرجاع المنتجات خلال 14 يوماً من تاريخ الاستلام، بشرط أن تكون بحالتها الأصلية وبدون استخدام. يمكنك الاطلاع على التفاصيل الكاملة في صفحة الشروط والأحكام.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question" tabindex="0" aria-expanded="false" role="button">
+                        <h3>هل تقدمون خدمة التوصيل لجميع المحافظات؟</h3>
+                        <span class="faq-icon"><i class="fas fa-chevron-down"></i></span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>نعم، نقدم خدمة التوصيل لجميع محافظات مصر. تختلف مدة التوصيل حسب المحافظة، من 2-5 أيام عمل.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question" tabindex="0" aria-expanded="false" role="button">
+                        <h3>كيف يمكنني معرفة المقاس المناسب لي؟</h3>
+                        <span class="faq-icon"><i class="fas fa-chevron-down"></i></span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>يمكنك الاطلاع على دليل المقاسات في صفحة كل منتج. كما يمكنك استخدام خدمة "جرّب بنفسك" لتجربة الحذاء قبل الشراء.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question" tabindex="0" aria-expanded="false" role="button">
+                        <h3>ما هي طرق الدفع المتاحة؟</h3>
+                        <span class="faq-icon"><i class="fas fa-chevron-down"></i></span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>نوفر عدة طرق للدفع: الدفع عند الاستلام، بطاقات الائتمان، فوري، فودافون كاش، وباقي محافظ الدفع الإلكترونية.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="faq-cta animate-on-scroll">
+                <p>لم تجد إجابة لسؤالك؟</p>
+                <a href="#contact" class="cta-btn" aria-label="انتقل إلى نموذج التواصل">تواصل معنا مباشرة</a>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        // سكريبت خاص بصفحة التواصل
+        document.addEventListener('DOMContentLoaded', function() {
+            const contactForm = document.getElementById('contact-form');
+            const fullnameInput = document.getElementById('fullname');
+            const emailInput = document.getElementById('email');
+            const phoneInput = document.getElementById('phone');
+            const subjectInput = document.getElementById('subject');
+            const messageInput = document.getElementById('message');
+            
+            // تهيئة زر العودة للأعلى
+            const backToTopButton = document.getElementById('back-to-top');
+            
+            window.addEventListener('scroll', function() {
+                if (window.pageYOffset > 300) {
+                    backToTopButton.classList.add('show');
+                } else {
+                    backToTopButton.classList.remove('show');
+                }
+            });
+            
+            backToTopButton.addEventListener('click', function(e) {
+                e.preventDefault();
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            });
+            
+            // تهيئة قسم الأسئلة الشائعة
+            const faqQuestions = document.querySelectorAll('.faq-question');
+            
+            faqQuestions.forEach(question => {
+                question.addEventListener('click', function() {
+                    const expanded = this.getAttribute('aria-expanded') === 'true' || false;
+                    
+                    // إغلاق جميع الأسئلة الأخرى
+                    faqQuestions.forEach(q => {
+                        if (q !== this) {
+                            q.setAttribute('aria-expanded', 'false');
+                        }
+                    });
+                    
+                    // تبديل حالة السؤال الحالي
+                    this.setAttribute('aria-expanded', !expanded);
+                });
+                
+                // دعم لوحة المفاتيح
+                question.addEventListener('keydown', function(e) {
+                    if (e.key === 'Enter' || e.key === ' ') {
+                        e.preventDefault();
+                        this.click();
+                    }
+                });
+            });
+            
+            // دالة للتحقق من صحة الحقول
+            function validateField(field) {
+                const errorElement = document.getElementById(field.id + '-error');
+                let isValid = true;
+                let errorMessage = '';
+                
+                // إزالة الحالات السابقة
+                field.classList.remove('error', 'success');
+                errorElement.classList.remove('show');
+                
+                if (field.hasAttribute('required') && !field.value.trim()) {
+                    isValid = false;
+                    errorMessage = 'هذا الحقل مطلوب';
+                } else if (field.value.trim()) {
+                    // التحقق من الطول الأدنى
+                    if (field.hasAttribute('minlength')) {
+                        const minLength = parseInt(field.getAttribute('minlength'));
+                        if (field.value.trim().length < minLength) {
+                            isValid = false;
+                            errorMessage = `يجب أن يحتوي على ${minLength} أحرف على الأقل`;
+                        }
+                    }
+                    
+                    // التحقق من البريد الإلكتروني
+                    if (field.type === 'email' && field.value.trim()) {
+                        const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+                        if (!emailRegex.test(field.value.trim())) {
+                            isValid = false;
+                            errorMessage = 'البريد الإلكتروني غير صحيح';
+                        }
+                    }
+                    
+                    // التحقق من رقم الهاتف
+                    if (field.type === 'tel' && field.value.trim()) {
+                        const phoneRegex = /^[0-9]{11}$/;
+                        if (!phoneRegex.test(field.value.trim())) {
+                            isValid = false;
+                            errorMessage = 'رقم الهاتف يجب أن يكون 11 رقماً';
+                        }
+                    }
+                }
+                
+                if (!isValid) {
+                    field.classList.add('error');
+                    errorElement.textContent = errorMessage;
+                    errorElement.classList.add('show');
+                } else if (field.value.trim()) {
+                    field.classList.add('success');
+                }
+                
+                return isValid;
+            }
+            
+            // إضافة مستمعات الأحداث لجميع الحقول
+            [fullnameInput, emailInput, phoneInput, subjectInput, messageInput].forEach(field => {
+                field.addEventListener('blur', function() {
+                    validateField(this);
+                });
+                
+                field.addEventListener('input', function() {
+                    if (this.classList.contains('error')) {
+                        validateField(this);
+                    }
+                });
+            });
+            
+            // معالجة إرسال النموذج
+            contactForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                // التحقق من جميع الحقول
+                const isFullnameValid = validateField(fullnameInput);
+                const isEmailValid = validateField(emailInput);
+                const isPhoneValid = phoneInput.value.trim() === '' || validateField(phoneInput);
+                const isSubjectValid = subjectInput.value.trim() === '' || validateField(subjectInput);
+                const isMessageValid = validateField(messageInput);
+                
+                if (isFullnameValid && isEmailValid && isPhoneValid && isSubjectValid && isMessageValid) {
+                    // محاكاة إرسال النموذج
+                    const submitBtn = this.querySelector('.submit-btn');
+                    const originalText = submitBtn.textContent;
+                    
+                    submitBtn.textContent = 'جاري الإرسال...';
+                    submitBtn.disabled = true;
+                    
+                    setTimeout(() => {
+                        // إنشاء رسالة نجاح
+                        const successMessage = document.createElement('div');
+                        successMessage.className = 'success-message show';
+                        successMessage.innerHTML = '<strong>تم الإرسال بنجاح!</strong><br>شكراً لتواصلك معنا. سنرد عليك في أقرب وقت ممكن.';
+                        successMessage.setAttribute('role', 'alert');
+                        
+                        contactForm.insertBefore(successMessage, contactForm.firstChild);
+                        
+                        // إعادة تعيين النموذج
+                        contactForm.reset();
+                        
+                        // إزالة حالات التحقق
+                        [fullnameInput, emailInput, phoneInput, subjectInput, messageInput].forEach(field => {
+                            field.classList.remove('success', 'error');
+                        });
+                        
+                        submitBtn.textContent = originalText;
+                        submitBtn.disabled = false;
+                        
+                        // إزالة رسالة النجاح بعد 5 ثوان
+                        setTimeout(() => {
+                            successMessage.classList.remove('show');
+                            setTimeout(() => successMessage.remove(), 300);
+                        }, 5000);
+                        
+                        // التمرير إلى أعلى النموذج
+                        contactForm.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                    }, 1500);
+                } else {
+                    // التمرير إلى أول حقل به خطأ
+                    const firstError = contactForm.querySelector('.error');
+                    if (firstError) {
+                        firstError.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                        firstError.focus();
+                    }
+                }
+            });
+        });
+    </script>
+    
+    <!-- تحميل الهيدر والفوتر -->
+    <script src="js/header-footer-interactions.js"></script>
+    <script src="js/main.js"></script>
+    <!-- الفوتر الموحد -->
+<footer role="contentinfo" aria-label="معلومات الفوتر" class="footer">
+    <!-- قسم المعلومات الرئيسية -->
+    <div class="footer-main">
+        <div class="container">
+            <div class="footer-container">
+                <!-- معلومات الشركة -->
+                <div class="footer-about">
+                    <a href="index.html" class="footer-logo" aria-label="الصفحة الرئيسية">
+                        <img src="images/logos/logo.png" alt="شعار الصياد" width="40" height="40" loading="lazy">
+                        <span>الصياد</span>
+                    </a>
+                    <p class="footer-desc">علامة مصرية رائدة في صناعة الأحذية الرياضية العصرية بجودة عالمية وأسعار مناسبة.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="فيسبوك"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+                        <a href="#" aria-label="إنستجرام"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+                        <a href="#" aria-label="تويتر"><i class="fab fa-twitter" aria-hidden="true"></i></a>
+                        <a href="#" aria-label="تيك توك"><i class="fab fa-tiktok" aria-hidden="true"></i></a>
+                    </div>
+                </div>
+                
+                <!-- روابط سريعة -->
+                <div class="footer-links-section">
+                    <h3 class="footer-title">روابط سريعة</h3>
+                    <ul class="footer-links">
+                        <li><a href="shop.html">تسوق الآن</a></li>
+                        <li><a href="about.html">من نحن</a></li>
+                        <li><a href="try-at-home.html">جرّب بنفسك</a></li>
+                        <li><a href="community.html">مجتمع الصياد</a></li>
+                    </ul>
+                </div>
+                
+                <!-- خدمة العملاء -->
+                <div class="footer-links-section">
+                    <h3 class="footer-title">خدمة العملاء</h3>
+                    <ul class="footer-links">
+                        <li><a href="contact.html">تواصل معنا</a></li>
+                        <li><a href="tracking.html">تتبع طلبك</a></li>
+                        <li><a href="privacy.html">سياسة الخصوصية</a></li>
+                        <li><a href="terms.html">الشروط والأحكام</a></li>
+                    </ul>
+                </div>
+                
+                <!-- معلومات الاتصال -->
+                <div class="footer-contact">
+                    <h3 class="footer-title">تواصل معنا</h3>
+                    <ul class="contact-info">
+                        <li>
+                            <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+                            المنصورة، مصر
+                        </li>
+                        <li>
+                            <i class="fas fa-phone" aria-hidden="true"></i>
+                            <a href="tel:+201017298001">01017298001</a>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope" aria-hidden="true"></i>
+                            <a href="mailto:amirabdallah999@gmail.com">amirabdallah999@gmail.com</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- الجزء السفلي من الفوتر -->
+    <div class="footer-bottom">
+        <div class="container">
+            <div class="footer-bottom-content">
+                <p class="copyright">&copy; 2025 امير الصياد للأحذية الرياضية. جميع الحقوق محفوظة.</p>
+                <div class="payment-methods-footer">
+                    <span>طرق الدفع المتاحة:</span>
+                    <div class="payment-icons">
+                        <i class="fab fa-cc-visa" aria-hidden="true" title="Visa"></i>
+                        <i class="fab fa-cc-mastercard" aria-hidden="true" title="Mastercard"></i>
+                        <i class="fas fa-money-bill-wave" aria-hidden="true" title="الدفع عند الاستلام"></i>
+                        <i class="fas fa-mobile-alt" aria-hidden="true" title="فودافون كاش"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<!-- زر العودة للأعلى -->
+<button id="back-to-top" class="back-to-top" aria-label="العودة إلى أعلى الصفحة">
+    <i class="fas fa-chevron-up" aria-hidden="true"></i>
+</button>
+    
+    <!-- تحميل المكونات -->
+    <script src="js/header-footer-interactions.js"></script>
+</body>
+</html>

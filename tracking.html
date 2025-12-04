@@ -1,0 +1,846 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="تتبع طلبك من الصياد للأحذية الرياضية في أي وقت. اتبع حالة شحن طلبك وموقعه لحظياً.">
+    <meta name="keywords" content="تتبع الطلب, الصياد, شحن الأحذية, توصيل الطلب">
+    <title>تتبع طلبك - الصياد للأحذية الرياضية</title>
+    
+    <!-- Preconnect for performance -->
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/header-footer.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* ========================================
+           تنسيقات خاصة بصفحة تتبع الطلب
+           Order Tracking Page Styles
+           ======================================== */
+        
+        /* --- Header Section --- */
+        .tracking-header {
+            background: linear-gradient(135deg, rgba(51, 51, 51, 0.85), rgba(255, 100, 0, 0.6)), url('images/hero/main hero.jpg');
+            background-size: cover;
+            background-position: center;
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            padding: 80px 0;
+            text-align: center;
+            color: white;
+            margin-top: 0;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .tracking-header::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255, 100, 0, 0.1) 0%, transparent 70%);
+            animation: pulse 15s infinite;
+        }
+        
+        @keyframes pulse {
+            0%, 100% { transform: scale(1) rotate(0deg); }
+            50% { transform: scale(1.1) rotate(180deg); }
+        }
+        
+        .tracking-title {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+            font-weight: 800;
+            position: relative;
+            z-index: 1;
+            text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.3);
+            animation: fadeInDown 1s ease;
+        }
+        
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .tracking-description {
+            max-width: 700px;
+            margin: 0 auto;
+            font-size: 1.1rem;
+            line-height: 1.8;
+            position: relative;
+            z-index: 1;
+            animation: fadeInUp 1s ease 0.3s backwards;
+        }
+        
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        /* --- Form Section --- */
+        
+        .tracking-container {
+            max-width: 800px;
+            margin: 50px auto;
+            background-color: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+            padding: 40px;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        
+        .tracking-container:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 50px rgba(0, 0, 0, 0.12);
+        }
+        
+        .tracking-form {
+            margin-bottom: 40px;
+        }
+        
+        .form-group {
+            margin-bottom: 20px;
+        }
+        
+        .form-label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: var(--primary-color);
+        }
+        
+        .form-input {
+            width: 100%;
+            padding: 12px 15px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 1rem;
+            transition: border-color 0.3s;
+        }
+        
+        .form-input:focus {
+            border-color: var(--accent-color);
+            outline: none;
+            box-shadow: 0 0 0 3px rgba(255, 100, 0, 0.1);
+            transform: translateY(-2px);
+        }
+        
+        .form-input.error {
+            border-color: #e74c3c;
+            animation: shake 0.5s;
+        }
+        
+        @keyframes shake {
+            0%, 100% { transform: translateX(0); }
+            25% { transform: translateX(-10px); }
+            75% { transform: translateX(10px); }
+        }
+        
+        .track-btn {
+            display: inline-block;
+            padding: 15px 35px;
+            background: linear-gradient(135deg, var(--accent-color), #e06000);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+            box-shadow: 0 4px 15px rgba(255, 100, 0, 0.3);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .track-btn::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 0;
+            height: 0;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.3);
+            transform: translate(-50%, -50%);
+            transition: width 0.6s, height 0.6s;
+        }
+        
+        .track-btn:hover::before {
+            width: 300px;
+            height: 300px;
+        }
+        
+        .track-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(255, 100, 0, 0.4);
+        }
+        
+        .track-btn:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+        }
+        
+        .tracking-result {
+            display: none;
+            animation: fadeIn 0.5s ease;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .tracking-info {
+            background-color: #f9f9f9;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 30px;
+        }
+        
+        .info-row {
+            display: flex;
+            margin-bottom: 15px;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 15px;
+        }
+        
+        .info-row:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+        
+        .info-label {
+            width: 150px;
+            font-weight: 600;
+            color: var(--primary-color);
+        }
+        
+        .info-value {
+            flex: 1;
+            color: #444;
+        }
+        
+        .tracking-steps {
+            margin-top: 30px;
+        }
+        
+        .step-title {
+            font-size: 1.3rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+            color: var(--primary-color);
+        }
+        
+        .steps-container {
+            position: relative;
+            padding-right: 30px;
+        }
+        
+        .step-line {
+            position: absolute;
+            top: 0;
+            right: 10px;
+            width: 2px;
+            height: 100%;
+            background-color: #ddd;
+        }
+        
+        .step {
+            position: relative;
+            padding-bottom: 30px;
+        }
+        
+        .step:last-child {
+            padding-bottom: 0;
+        }
+        
+        .step-icon {
+            position: absolute;
+            top: 0;
+            right: -30px;
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            background-color: #ddd;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 1;
+        }
+        
+        .step.completed .step-icon {
+            background-color: #4CAF50;
+            color: white;
+            box-shadow: 0 0 0 4px rgba(76, 175, 80, 0.2);
+        }
+        
+        .step.current .step-icon {
+            background-color: var(--accent-color);
+            color: white;
+            box-shadow: 0 0 0 4px rgba(255, 100, 0, 0.2);
+            animation: pulse-ring 2s ease-in-out infinite;
+        }
+        
+        @keyframes pulse-ring {
+            0%, 100% {
+                box-shadow: 0 0 0 4px rgba(255, 100, 0, 0.2);
+            }
+            50% {
+                box-shadow: 0 0 0 8px rgba(255, 100, 0, 0.1);
+            }
+        }
+        
+        .step-content {
+            padding-right: 15px;
+        }
+        
+        .step-name {
+            font-weight: 600;
+            margin-bottom: 5px;
+            color: var(--primary-color);
+        }
+        
+        .step.completed .step-name {
+            color: #4CAF50;
+        }
+        
+        .step.current .step-name {
+            color: var(--accent-color);
+        }
+        
+        .step-date {
+            font-size: 0.9rem;
+            color: #777;
+            margin-bottom: 5px;
+        }
+        
+        .step-desc {
+            font-size: 0.95rem;
+            color: #444;
+            line-height: 1.5;
+        }
+        
+        .tracking-help {
+            margin-top: 50px;
+            text-align: center;
+        }
+        
+        .help-title {
+            font-size: 1.3rem;
+            font-weight: 700;
+            margin-bottom: 15px;
+            color: var(--primary-color);
+        }
+        
+        .help-text {
+            margin-bottom: 20px;
+            color: #444;
+            line-height: 1.6;
+        }
+        
+        .help-btn {
+            display: inline-block;
+            padding: 12px 28px;
+            background: linear-gradient(135deg, var(--primary-color), #222);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+            text-decoration: none;
+            margin: 0 10px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+        }
+        
+        .help-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+        }
+        
+        .whatsapp-btn {
+            background: linear-gradient(135deg, #25D366, #128C7E);
+        }
+        
+        .whatsapp-btn:hover {
+            box-shadow: 0 6px 20px rgba(37, 211, 102, 0.4);
+        }
+        
+        @media (max-width: 992px) {
+            .tracking-header {
+                padding: 60px 0;
+                background-attachment: scroll;
+            }
+            
+            .tracking-title {
+                font-size: 2rem;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .tracking-container {
+                padding: 30px 20px;
+            }
+            
+            .tracking-title {
+                font-size: 1.8rem;
+            }
+            
+            .info-row {
+                flex-direction: column;
+            }
+            
+            .info-label {
+                width: 100%;
+                margin-bottom: 5px;
+            }
+            
+            .help-btn {
+                display: block;
+                margin: 10px 0;
+            }
+        }
+        
+        /* ========================================
+           End of Custom Styles
+           ======================================== */
+    </style>
+</head>
+<body>
+    <!-- الهيدر الموحد -->
+<header role="banner" class="main-header">
+    <!-- شريط المعلومات العلوي -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="contact-info">
+                <a href="tel:+201017298001" aria-label="اتصل بنا: 01017298001">
+                    <i class="fas fa-phone" aria-hidden="true"></i>
+                    01017298001
+                </a>
+                <a href="mailto:amirabdallah999@gmail.com" aria-label="راسلنا: amirabdallah999@gmail.com">
+                    <i class="fas fa-envelope" aria-hidden="true"></i>
+                    amirabdallah999@gmail.com
+                </a>
+            </div>
+            <div class="social-links">
+                <a href="#" aria-label="فيسبوك"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+                <a href="#" aria-label="إنستجرام"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+                <a href="#" aria-label="تويتر"><i class="fab fa-twitter" aria-hidden="true"></i></a>
+                <a href="#" aria-label="تيك توك"><i class="fab fa-tiktok" aria-hidden="true"></i></a>
+            </div>
+        </div>
+    </div>
+    
+    <!-- شريط التنقل الرئيسي -->
+    <nav class="main-nav" aria-label="القائمة الرئيسية">
+        <div class="container">
+            <a href="index.html" class="logo" aria-label="الصفحة الرئيسية">
+                <img src="images/logos/logo.png" alt="شعار الصياد للأحذية الرياضية" width="40" height="40" loading="eager">
+                <span>الصياد</span>
+            </a>
+            
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link" data-page="index">الرئيسية</a></li>
+                <li><a href="shop.html" class="nav-link" data-page="shop">المنتجات</a></li>
+                <li><a href="about.html" class="nav-link" data-page="about">عنّا</a></li>
+                <li><a href="try-at-home.html" class="nav-link" data-page="try">جرّب بنفسك</a></li>
+                <li><a href="community.html" class="nav-link" data-page="community">المجتمع</a></li>
+                <li><a href="contact.html" class="nav-link" data-page="contact">تواصل معنا</a></li>
+            </ul>
+            
+            <div class="nav-actions">
+                <a href="cart.html" class="cart-icon" aria-label="سلة التسوق">
+                    <i class="fas fa-shopping-cart" aria-hidden="true"></i>
+                    <span class="cart-count">0</span>
+                </a>
+                <button type="button" class="mobile-menu-toggle" aria-label="فتح القائمة" aria-expanded="false" aria-controls="mobile-menu">
+                    <i class="fas fa-bars" aria-hidden="true"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+</header>
+
+<!-- قائمة الجوال -->
+<div id="mobile-menu" class="mobile-menu" aria-hidden="true">
+    <div class="mobile-menu-header">
+        <a href="index.html" class="logo" aria-label="الصفحة الرئيسية">
+            <img src="images/logos/logo.png" alt="شعار الصياد" width="40" height="40">
+            <span>الصياد</span>
+        </a>
+        <button type="button" class="close-menu" aria-label="إغلاق القائمة">
+            <i class="fas fa-times" aria-hidden="true"></i>
+        </button>
+    </div>
+    <ul class="mobile-nav-links">
+        <li><a href="index.html" data-page="index">الرئيسية</a></li>
+        <li><a href="shop.html" data-page="shop">المنتجات</a></li>
+        <li><a href="about.html" data-page="about">عنّا</a></li>
+        <li><a href="try-at-home.html" data-page="try">جرّب بنفسك</a></li>
+        <li><a href="community.html" data-page="community">المجتمع</a></li>
+        <li><a href="contact.html" data-page="contact">تواصل معنا</a></li>
+        <li><a href="cart.html" data-page="cart">سلة التسوق</a></li>
+    </ul>
+    <div class="mobile-contact-info">
+        <a href="tel:+201017298001"><i class="fas fa-phone"></i> 01017298001</a>
+        <a href="mailto:amirabdallah999@gmail.com"><i class="fas fa-envelope"></i> amirabdallah999@gmail.com</a>
+    </div>
+    <div class="mobile-social-links">
+        <a href="#" aria-label="فيسبوك"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" aria-label="إنستجرام"><i class="fab fa-instagram"></i></a>
+        <a href="#" aria-label="تويتر"><i class="fab fa-twitter"></i></a>
+        <a href="#" aria-label="تيك توك"><i class="fab fa-tiktok"></i></a>
+    </div>
+</div>
+
+<!-- Overlay للقائمة المحمولة -->
+<div class="mobile-menu-overlay"></div>
+
+    <!-- هيدر صفحة تتبع الطلب -->
+    <section class="tracking-header">
+        <div class="container">
+            <h1 class="tracking-title">تتبع طلبك</h1>
+            <p class="tracking-description">تابع حالة طلبك وموقعه في أي وقت</p>
+        </div>
+    </section>
+
+    <!-- قسم تتبع الطلب -->
+    <section>
+        <div class="container">
+            <div class="tracking-container animate-on-scroll">
+                <div class="tracking-form">
+                    <h2 class="form-title">أدخل رقم الطلب</h2>
+                    <div class="form-group">
+                        <label class="form-label">رقم الطلب</label>
+                        <input type="text" id="order-number" class="form-input" placeholder="مثال: ORD-123456">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">البريد الإلكتروني (اختياري)</label>
+                        <input type="email" class="form-input" placeholder="أدخل البريد الإلكتروني المستخدم في الطلب">
+                    </div>
+                    <button id="track-btn" class="track-btn">تتبع الطلب</button>
+                </div>
+
+                <div id="tracking-result" class="tracking-result">
+                    <div class="tracking-info">
+                        <div class="info-row">
+                            <div class="info-label">رقم الطلب:</div>
+                            <div class="info-value" id="result-order-number">ORD-123456</div>
+                        </div>
+                        <div class="info-row">
+                            <div class="info-label">تاريخ الطلب:</div>
+                            <div class="info-value">15 يونيو 2023</div>
+                        </div>
+                        <div class="info-row">
+                            <div class="info-label">حالة الطلب:</div>
+                            <div class="info-value">قيد الشحن</div>
+                        </div>
+                        <div class="info-row">
+                            <div class="info-label">طريقة الشحن:</div>
+                            <div class="info-value">توصيل سريع</div>
+                        </div>
+                        <div class="info-row">
+                            <div class="info-label">تاريخ التسليم المتوقع:</div>
+                            <div class="info-value">20 يونيو 2023</div>
+                        </div>
+                    </div>
+
+                    <div class="tracking-steps">
+                        <h3 class="step-title">مراحل الطلب</h3>
+                        <div class="steps-container">
+                            <div class="step-line"></div>
+                            
+                            <div class="step completed">
+                                <div class="step-icon"><i class="fas fa-check"></i></div>
+                                <div class="step-content">
+                                    <div class="step-name">تم استلام الطلب</div>
+                                    <div class="step-date">15 يونيو 2023، 10:30 صباحًا</div>
+                                    <div class="step-desc">تم استلام طلبك بنجاح وهو قيد المعالجة.</div>
+                                </div>
+                            </div>
+                            
+                            <div class="step completed">
+                                <div class="step-icon"><i class="fas fa-check"></i></div>
+                                <div class="step-content">
+                                    <div class="step-name">تمت معالجة الطلب</div>
+                                    <div class="step-date">16 يونيو 2023، 2:15 مساءً</div>
+                                    <div class="step-desc">تمت معالجة طلبك وتجهيزه للشحن.</div>
+                                </div>
+                            </div>
+                            
+                            <div class="step current">
+                                <div class="step-icon"><i class="fas fa-truck"></i></div>
+                                <div class="step-content">
+                                    <div class="step-name">قيد الشحن</div>
+                                    <div class="step-date">17 يونيو 2023، 9:45 صباحًا</div>
+                                    <div class="step-desc">تم شحن طلبك وهو في الطريق إليك.</div>
+                                </div>
+                            </div>
+                            
+                            <div class="step">
+                                <div class="step-icon"></div>
+                                <div class="step-content">
+                                    <div class="step-name">تم التسليم</div>
+                                    <div class="step-date">متوقع: 20 يونيو 2023</div>
+                                    <div class="step-desc">سيتم تسليم طلبك إلى العنوان المحدد.</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tracking-help">
+                    <h3 class="help-title">هل تحتاج إلى مساعدة؟</h3>
+                    <p class="help-text">إذا كانت لديك أي استفسارات حول طلبك، يرجى التواصل مع فريق خدمة العملاء.</p>
+                    <a href="contact.html" class="help-btn">اتصل بنا</a>
+                    <a href="https://wa.me/201234567890" class="help-btn whatsapp-btn">واتساب</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- External Scripts -->
+    <script src="js/header-footer-interactions.js"></script>
+    <script src="js/main.js"></script>
+    
+    <!-- Page Specific Scripts -->
+    <script>
+        /* ========================================
+           JavaScript - صفحة تتبع الطلب
+           ======================================== */
+        
+        document.addEventListener('DOMContentLoaded', function() {
+            const trackBtn = document.getElementById('track-btn');
+            const orderNumberInput = document.getElementById('order-number');
+            const trackingResult = document.getElementById('tracking-result');
+            const resultOrderNumber = document.getElementById('result-order-number');
+            
+            // Form validation and tracking
+            trackBtn.addEventListener('click', function() {
+                const orderNumber = orderNumberInput.value.trim();
+                
+                // Validation
+                if (orderNumber === '') {
+                    orderNumberInput.classList.add('error');
+                    setTimeout(() => orderNumberInput.classList.remove('error'), 500);
+                    showNotification('يرجى إدخال رقم الطلب', 'error');
+                    return;
+                }
+                
+                // Simulate search
+                trackBtn.textContent = 'جاري البحث...';
+                trackBtn.disabled = true;
+                trackBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> جاري البحث...';
+                
+                setTimeout(() => {
+                    resultOrderNumber.textContent = orderNumber;
+                    trackingResult.style.display = 'block';
+                    trackBtn.innerHTML = '<i class="fas fa-search"></i> تتبع الطلب';
+                    trackBtn.disabled = false;
+                    
+                    // Smooth scroll to results
+                    trackingResult.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                    
+                    showNotification('تم العثور على طلبك بنجاح!', 'success');
+                }, 1500);
+            });
+            
+            // Enter key support
+            orderNumberInput.addEventListener('keypress', function(e) {
+                if (e.key === 'Enter') {
+                    trackBtn.click();
+                }
+            });
+            
+            // Scroll animations
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -100px 0px'
+            };
+            
+            const observer = new IntersectionObserver(function(entries) {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = '1';
+                        entry.target.style.transform = 'translateY(0)';
+                    }
+                });
+            }, observerOptions);
+            
+            document.querySelectorAll('.animate-on-scroll').forEach(element => {
+                element.style.opacity = '0';
+                element.style.transform = 'translateY(30px)';
+                element.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+                observer.observe(element);
+            });
+        });
+        
+        // Notification function
+        function showNotification(message, type = 'info') {
+            const notification = document.createElement('div');
+            notification.style.cssText = `
+                position: fixed;
+                top: 20px;
+                right: 20px;
+                padding: 15px 25px;
+                background: ${type === 'success' ? 'linear-gradient(135deg, #4CAF50, #45a049)' : 'linear-gradient(135deg, #ff6400, #e06000)'};
+                color: white;
+                border-radius: 8px;
+                box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+                z-index: 9999;
+                font-weight: 600;
+                animation: slideInRight 0.3s ease;
+            `;
+            notification.textContent = message;
+            document.body.appendChild(notification);
+            
+            setTimeout(() => {
+                notification.style.animation = 'slideOutRight 0.3s ease';
+                setTimeout(() => notification.remove(), 300);
+            }, 3000);
+        }
+        
+        // Add animations CSS
+        const style = document.createElement('style');
+        style.textContent = `
+            @keyframes slideInRight {
+                from {
+                    opacity: 0;
+                    transform: translateX(100px);
+                }
+                to {
+                    opacity: 1;
+                    transform: translateX(0);
+                }
+            }
+            @keyframes slideOutRight {
+                from {
+                    opacity: 1;
+                    transform: translateX(0);
+                }
+                to {
+                    opacity: 0;
+                    transform: translateX(100px);
+                }
+            }
+        `;
+        document.head.appendChild(style);
+        
+        /* ========================================
+           End of JavaScript
+           ======================================== */
+    </script>
+    <!-- الفوتر الموحد -->
+<footer role="contentinfo" aria-label="معلومات الفوتر" class="footer">
+    <!-- قسم المعلومات الرئيسية -->
+    <div class="footer-main">
+        <div class="container">
+            <div class="footer-container">
+                <!-- معلومات الشركة -->
+                <div class="footer-about">
+                    <a href="index.html" class="footer-logo" aria-label="الصفحة الرئيسية">
+                        <img src="images/logos/logo.png" alt="شعار الصياد" width="40" height="40" loading="lazy">
+                        <span>الصياد</span>
+                    </a>
+                    <p class="footer-desc">علامة مصرية رائدة في صناعة الأحذية الرياضية العصرية بجودة عالمية وأسعار مناسبة.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="فيسبوك"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+                        <a href="#" aria-label="إنستجرام"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+                        <a href="#" aria-label="تويتر"><i class="fab fa-twitter" aria-hidden="true"></i></a>
+                        <a href="#" aria-label="تيك توك"><i class="fab fa-tiktok" aria-hidden="true"></i></a>
+                    </div>
+                </div>
+                
+                <!-- روابط سريعة -->
+                <div class="footer-links-section">
+                    <h3 class="footer-title">روابط سريعة</h3>
+                    <ul class="footer-links">
+                        <li><a href="shop.html">تسوق الآن</a></li>
+                        <li><a href="about.html">من نحن</a></li>
+                        <li><a href="try-at-home.html">جرّب بنفسك</a></li>
+                        <li><a href="community.html">مجتمع الصياد</a></li>
+                    </ul>
+                </div>
+                
+                <!-- خدمة العملاء -->
+                <div class="footer-links-section">
+                    <h3 class="footer-title">خدمة العملاء</h3>
+                    <ul class="footer-links">
+                        <li><a href="contact.html">تواصل معنا</a></li>
+                        <li><a href="tracking.html">تتبع طلبك</a></li>
+                        <li><a href="privacy.html">سياسة الخصوصية</a></li>
+                        <li><a href="terms.html">الشروط والأحكام</a></li>
+                    </ul>
+                </div>
+                
+                <!-- معلومات الاتصال -->
+                <div class="footer-contact">
+                    <h3 class="footer-title">تواصل معنا</h3>
+                    <ul class="contact-info">
+                        <li>
+                            <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+                            المنصورة، مصر
+                        </li>
+                        <li>
+                            <i class="fas fa-phone" aria-hidden="true"></i>
+                            <a href="tel:+201017298001">01017298001</a>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope" aria-hidden="true"></i>
+                            <a href="mailto:amirabdallah999@gmail.com">amirabdallah999@gmail.com</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- الجزء السفلي من الفوتر -->
+    <div class="footer-bottom">
+        <div class="container">
+            <div class="footer-bottom-content">
+                <p class="copyright">&copy; 2025 امير الصياد للأحذية الرياضية. جميع الحقوق محفوظة.</p>
+                <div class="payment-methods-footer">
+                    <span>طرق الدفع المتاحة:</span>
+                    <div class="payment-icons">
+                        <i class="fab fa-cc-visa" aria-hidden="true" title="Visa"></i>
+                        <i class="fab fa-cc-mastercard" aria-hidden="true" title="Mastercard"></i>
+                        <i class="fas fa-money-bill-wave" aria-hidden="true" title="الدفع عند الاستلام"></i>
+                        <i class="fas fa-mobile-alt" aria-hidden="true" title="فودافون كاش"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<!-- زر العودة للأعلى -->
+<button id="back-to-top" class="back-to-top" aria-label="العودة إلى أعلى الصفحة">
+    <i class="fas fa-chevron-up" aria-hidden="true"></i>
+</button>
+    
+    <!-- تحميل المكونات -->
+    <script src="js/header-footer-interactions.js"></script>
+</body>
+</html>

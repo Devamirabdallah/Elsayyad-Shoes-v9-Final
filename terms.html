@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="اقرأ الشروط والأحكام الخاصة بمتجر الصياد للأحذية الرياضية. سياسات الشحن والإرجاع والدفع.">
+    <meta name="keywords" content="شروط وأحكام, الصياد, سياسة الإرجاع, سياسة الشحن">
+    <title>الشروط والأحكام - الصياد للأحذية الرياضية</title>
+    
+    <!-- Preconnect for performance -->
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/header-footer.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* ========================================
+           تنسيقات خاصة بصفحة الشروط والأحكام
+           Terms & Conditions Page Styles
+           ======================================== */
+        
+        /* --- Header Section --- */
+        .terms-header {
+            background: linear-gradient(135deg, rgba(51, 51, 51, 0.85), rgba(255, 100, 0, 0.6)), url('images/hero/main hero.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            padding: 100px 0;
+            text-align: center;
+            color: white;
+            margin-top: 0;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .terms-header::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255, 100, 0, 0.1) 0%, transparent 70%);
+            animation: pulse 15s infinite;
+        }
+        
+        @keyframes pulse {
+            0%, 100% { transform: scale(1) rotate(0deg); }
+            50% { transform: scale(1.1) rotate(180deg); }
+        }
+        
+        .terms-title {
+            font-size: 2.8rem;
+            margin-bottom: 20px;
+            font-weight: 800;
+            position: relative;
+            z-index: 1;
+            text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.3);
+            animation: fadeInDown 1s ease;
+        }
+        
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .terms-description {
+            max-width: 800px;
+            margin: 0 auto;
+            font-size: 1.15rem;
+            line-height: 1.8;
+            position: relative;
+            z-index: 1;
+            animation: fadeInUp 1s ease 0.3s backwards;
+        }
+        
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        /* --- Content Section --- */
+        .terms-container {
+            padding: 80px 0;
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+        }
+        
+        .terms-content {
+            background-color: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+            padding: 50px;
+            margin-bottom: 30px;
+            animation: fadeIn 1s ease;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        
+        .terms-content:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 50px rgba(0, 0, 0, 0.12);
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .terms-section {
+            margin-bottom: 45px;
+            padding: 25px;
+            background: linear-gradient(135deg, #f8f9fa, #ffffff);
+            border-radius: 12px;
+            border-right: 4px solid var(--accent-color);
+            transition: all 0.3s;
+        }
+        
+        .terms-section:hover {
+            transform: translateX(-5px);
+            box-shadow: 0 5px 20px rgba(255, 100, 0, 0.1);
+        }
+        
+        .terms-section:last-child {
+            margin-bottom: 0;
+        }
+        
+        .section-title {
+            font-size: 1.6rem;
+            font-weight: 800;
+            margin-bottom: 20px;
+            color: var(--primary-color);
+            padding-bottom: 15px;
+            position: relative;
+            display: inline-block;
+        }
+        
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            right: 0;
+            width: 60%;
+            height: 3px;
+            background: linear-gradient(90deg, var(--accent-color), transparent);
+            border-radius: 2px;
+        }
+        
+        .terms-list {
+            padding-right: 25px;
+        }
+        
+        .terms-list li {
+            margin-bottom: 18px;
+            line-height: 1.8;
+            position: relative;
+            padding-right: 25px;
+        }
+        
+        .terms-list li::before {
+            content: '✓';
+            position: absolute;
+            right: 0;
+            color: var(--accent-color);
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+        
+        .terms-text {
+            line-height: 2;
+            margin-bottom: 18px;
+            color: #444;
+            font-size: 1.05rem;
+        }
+        
+        .terms-date {
+            font-style: italic;
+            color: #666;
+            margin-top: 50px;
+            padding: 20px;
+            background: linear-gradient(135deg, #fff3e0, #ffe0b2);
+            border-radius: 10px;
+            text-align: center;
+            font-weight: 600;
+            font-size: 1.05rem;
+            border: 2px dashed var(--accent-color);
+        }
+        
+        /* --- Responsive Design --- */
+        @media (max-width: 992px) {
+            .terms-header {
+                padding: 80px 0;
+                background-attachment: scroll;
+            }
+            
+            .terms-title {
+                font-size: 2.2rem;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .terms-content {
+                padding: 30px 20px;
+            }
+            
+            .terms-title {
+                font-size: 1.8rem;
+            }
+            
+            .terms-section {
+                padding: 20px;
+            }
+            
+            .section-title {
+                font-size: 1.3rem;
+            }
+        }
+        
+        /* ========================================
+           End of Custom Styles
+           ======================================== */
+    </style>
+</head>
+<body>
+    <!-- الهيدر الموحد -->
+<header role="banner" class="main-header">
+    <!-- شريط المعلومات العلوي -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="contact-info">
+                <a href="tel:+201017298001" aria-label="اتصل بنا: 01017298001">
+                    <i class="fas fa-phone" aria-hidden="true"></i>
+                    01017298001
+                </a>
+                <a href="mailto:amirabdallah999@gmail.com" aria-label="راسلنا: amirabdallah999@gmail.com">
+                    <i class="fas fa-envelope" aria-hidden="true"></i>
+                    amirabdallah999@gmail.com
+                </a>
+            </div>
+            <div class="social-links">
+                <a href="#" aria-label="فيسبوك"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+                <a href="#" aria-label="إنستجرام"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+                <a href="#" aria-label="تويتر"><i class="fab fa-twitter" aria-hidden="true"></i></a>
+                <a href="#" aria-label="تيك توك"><i class="fab fa-tiktok" aria-hidden="true"></i></a>
+            </div>
+        </div>
+    </div>
+    
+    <!-- شريط التنقل الرئيسي -->
+    <nav class="main-nav" aria-label="القائمة الرئيسية">
+        <div class="container">
+            <a href="index.html" class="logo" aria-label="الصفحة الرئيسية">
+                <img src="images/logos/logo.png" alt="شعار الصياد للأحذية الرياضية" width="40" height="40" loading="eager">
+                <span>الصياد</span>
+            </a>
+            
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link" data-page="index">الرئيسية</a></li>
+                <li><a href="shop.html" class="nav-link" data-page="shop">المنتجات</a></li>
+                <li><a href="about.html" class="nav-link" data-page="about">عنّا</a></li>
+                <li><a href="try-at-home.html" class="nav-link" data-page="try">جرّب بنفسك</a></li>
+                <li><a href="community.html" class="nav-link" data-page="community">المجتمع</a></li>
+                <li><a href="contact.html" class="nav-link" data-page="contact">تواصل معنا</a></li>
+            </ul>
+            
+            <div class="nav-actions">
+                <a href="cart.html" class="cart-icon" aria-label="سلة التسوق">
+                    <i class="fas fa-shopping-cart" aria-hidden="true"></i>
+                    <span class="cart-count">0</span>
+                </a>
+                <button type="button" class="mobile-menu-toggle" aria-label="فتح القائمة" aria-expanded="false" aria-controls="mobile-menu">
+                    <i class="fas fa-bars" aria-hidden="true"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+</header>
+
+<!-- قائمة الجوال -->
+<div id="mobile-menu" class="mobile-menu" aria-hidden="true">
+    <div class="mobile-menu-header">
+        <a href="index.html" class="logo" aria-label="الصفحة الرئيسية">
+            <img src="images/logos/logo.png" alt="شعار الصياد" width="40" height="40">
+            <span>الصياد</span>
+        </a>
+        <button type="button" class="close-menu" aria-label="إغلاق القائمة">
+            <i class="fas fa-times" aria-hidden="true"></i>
+        </button>
+    </div>
+    <ul class="mobile-nav-links">
+        <li><a href="index.html" data-page="index">الرئيسية</a></li>
+        <li><a href="shop.html" data-page="shop">المنتجات</a></li>
+        <li><a href="about.html" data-page="about">عنّا</a></li>
+        <li><a href="try-at-home.html" data-page="try">جرّب بنفسك</a></li>
+        <li><a href="community.html" data-page="community">المجتمع</a></li>
+        <li><a href="contact.html" data-page="contact">تواصل معنا</a></li>
+        <li><a href="cart.html" data-page="cart">سلة التسوق</a></li>
+    </ul>
+    <div class="mobile-contact-info">
+        <a href="tel:+201017298001"><i class="fas fa-phone"></i> 01017298001</a>
+        <a href="mailto:amirabdallah999@gmail.com"><i class="fas fa-envelope"></i> amirabdallah999@gmail.com</a>
+    </div>
+    <div class="mobile-social-links">
+        <a href="#" aria-label="فيسبوك"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" aria-label="إنستجرام"><i class="fab fa-instagram"></i></a>
+        <a href="#" aria-label="تويتر"><i class="fab fa-twitter"></i></a>
+        <a href="#" aria-label="تيك توك"><i class="fab fa-tiktok"></i></a>
+    </div>
+</div>
+
+<!-- Overlay للقائمة المحمولة -->
+<div class="mobile-menu-overlay"></div>
+
+    <!-- رأس صفحة الشروط والأحكام -->
+    <section class="terms-header">
+        <div class="container">
+            <h1 class="terms-title">الشروط والأحكام</h1>
+            <p class="terms-description">يرجى قراءة الشروط والأحكام التالية بعناية قبل استخدام موقعنا أو شراء منتجاتنا</p>
+        </div>
+    </section>
+
+    <!-- محتوى صفحة الشروط والأحكام -->
+    <section class="terms-container">
+        <div class="container">
+            <div class="terms-content">
+                <div class="terms-section">
+                    <h2 class="section-title">1. مقدمة</h2>
+                    <p class="terms-text">مرحبًا بك في موقع الصياد للأحذية الرياضية. باستخدامك لموقعنا الإلكتروني وخدماتنا، فإنك توافق على الالتزام بهذه الشروط والأحكام. إذا كنت لا توافق على أي من هذه الشروط، يرجى عدم استخدام موقعنا أو شراء منتجاتنا.</p>
+                    <p class="terms-text">تحتفظ شركة الصياد للأحذية الرياضية بالحق في تعديل هذه الشروط والأحكام في أي وقت دون إشعار مسبق. يرجى مراجعة هذه الصفحة بانتظام للاطلاع على أي تغييرات.</p>
+                </div>
+
+                <div class="terms-section">
+                    <h2 class="section-title">2. حسابات المستخدمين</h2>
+                    <p class="terms-text">عند إنشاء حساب على موقعنا، أنت مسؤول عن الحفاظ على سرية معلومات حسابك وكلمة المرور الخاصة بك. أنت مسؤول أيضًا عن جميع الأنشطة التي تتم من خلال حسابك.</p>
+                    <p class="terms-text">تتعهد بما يلي:</p>
+                    <ul class="terms-list">
+                        <li>تقديم معلومات دقيقة وكاملة وحديثة عند التسجيل وفي جميع تعاملاتك مع موقعنا.</li>
+                        <li>الحفاظ على سرية كلمة المرور الخاصة بك وتقييد الوصول إلى حسابك.</li>
+                        <li>إخطارنا فورًا بأي استخدام غير مصرح به لحسابك أو أي خرق أمني آخر.</li>
+                        <li>تحمل المسؤولية الكاملة عن جميع الأنشطة التي تحدث تحت حسابك.</li>
+                    </ul>
+                </div>
+
+                <div class="terms-section">
+                    <h2 class="section-title">3. المنتجات والأسعار</h2>
+                    <p class="terms-text">نحن نبذل قصارى جهدنا لعرض منتجاتنا وأسعارها بدقة على موقعنا. ومع ذلك، قد تحدث أخطاء في بعض الأحيان. إذا اكتشفنا خطأ في سعر منتج طلبته، فسنقوم بإخطارك بهذا الخطأ ونمنحك خيار متابعة طلبك بالسعر الصحيح أو إلغائه.</p>
+                    <p class="terms-text">نحتفظ بالحق في تغيير أسعار المنتجات في أي وقت دون إشعار مسبق. جميع الأسعار المعروضة تشمل ضريبة القيمة المضافة حيثما ينطبق ذلك.</p>
+                </div>
+
+                <div class="terms-section">
+                    <h2 class="section-title">4. الطلبات والدفع</h2>
+                    <p class="terms-text">عند تقديم طلب عبر موقعنا، فإنك تقدم عرضًا لشراء المنتجات المحددة وفقًا لهذه الشروط والأحكام. لا يتم قبول طلبك وإبرام عقد بيننا حتى نرسل لك تأكيدًا بالبريد الإلكتروني يفيد بقبول طلبك.</p>
+                    <p class="terms-text">نقبل طرق الدفع التالية:</p>
+                    <ul class="terms-list">
+                        <li>فودافون كاش</li>
+                        <li>الدفع عند الاستلام</li>
+                    </ul>
+                    <p class="terms-text">في حالة الدفع عبر فودافون كاش، يجب عليك تحويل المبلغ المطلوب إلى رقم الهاتف المحدد وإدخال رقم المحفظة الخاص بك في نموذج الطلب. سيتم التحقق من عملية الدفع قبل شحن المنتجات.</p>
+                </div>
+
+                <div class="terms-section">
+                    <h2 class="section-title">5. الشحن والتوصيل</h2>
+                    <p class="terms-text">نسعى جاهدين لشحن جميع الطلبات في أسرع وقت ممكن. أوقات التسليم المقدرة هي كما يلي:</p>
+                    <ul class="terms-list">
+                        <li>القاهرة والجيزة: 1-3 أيام عمل</li>
+                        <li>المدن الرئيسية الأخرى: 3-5 أيام عمل</li>
+                        <li>المناطق النائية: 5-7 أيام عمل</li>
+                    </ul>
+                    <p class="terms-text">يرجى ملاحظة أن هذه الأوقات تقديرية وقد تتأثر بعوامل خارجة عن سيطرتنا. يمكنك تتبع طلبك باستخدام خدمة "تتبع طلبك" على موقعنا.</p>
+                </div>
+
+                <div class="terms-section">
+                    <h2 class="section-title">6. سياسة الإرجاع والاستبدال</h2>
+                    <p class="terms-text">نحن نقدم سياسة إرجاع لمدة 14 يومًا من تاريخ استلام المنتج. لكي تكون مؤهلاً للإرجاع، يجب أن تكون المنتجات:</p>
+                    <ul class="terms-list">
+                        <li>في حالتها الأصلية غير المستخدمة</li>
+                        <li>مع جميع العلامات والملصقات الأصلية</li>
+                        <li>في العبوة الأصلية</li>
+                    </ul>
+                    <p class="terms-text">لبدء عملية الإرجاع، يرجى الاتصال بخدمة العملاء على الرقم 01017298001 أو إرسال بريد إلكتروني إلى amirabdallah999@gmail.com.</p>
+                    <p class="terms-text">في حالة استلام منتج معيب، سنقوم باستبداله أو رد قيمته بالكامل. يرجى إخطارنا بأي عيوب في غضون 48 ساعة من استلام المنتج.</p>
+                </div>
+
+                <div class="terms-section">
+                    <h2 class="section-title">7. خدمة "جرب في المنزل"</h2>
+                    <p class="terms-text">تخضع خدمة "جرب في المنزل" للشروط التالية:</p>
+                    <ul class="terms-list">
+                        <li>يمكنك طلب ما يصل إلى 3 أحذية لتجربتها في المنزل.</li>
+                        <li>سيتم تحصيل مبلغ تأمين قابل للاسترداد بقيمة 20% من سعر المنتجات.</li>
+                        <li>يجب إعادة المنتجات التي لا ترغب في شرائها في غضون 48 ساعة.</li>
+                        <li>يجب أن تكون المنتجات المعادة في حالتها الأصلية دون أي علامات استخدام.</li>
+                    </ul>
+                </div>
+
+                <div class="terms-section">
+                    <h2 class="section-title">8. حقوق الملكية الفكرية</h2>
+                    <p class="terms-text">جميع المحتويات الموجودة على موقعنا، بما في ذلك النصوص والرسومات والشعارات والصور ومقاطع الفيديو وأسماء المنتجات، هي ملكية حصرية لشركة الصياد للأحذية الرياضية أو مرخصة لنا. لا يجوز نسخ أو توزيع أو عرض أو نقل أو استخدام هذه المواد بأي شكل من الأشكال دون إذن كتابي مسبق منا.</p>
+                </div>
+
+                <div class="terms-section">
+                    <h2 class="section-title">9. إخلاء المسؤولية</h2>
+                    <p class="terms-text">يتم توفير موقعنا ومنتجاتنا "كما هي" دون أي ضمانات من أي نوع، صريحة أو ضمنية. لا نضمن أن موقعنا سيكون متاحًا بشكل مستمر أو خاليًا من الأخطاء.</p>
+                    <p class="terms-text">في حدود ما يسمح به القانون، لن تكون شركة الصياد للأحذية الرياضية مسؤولة عن أي أضرار مباشرة أو غير مباشرة أو عرضية أو خاصة أو تبعية ناتجة عن استخدامك لموقعنا أو منتجاتنا.</p>
+                </div>
+
+                <div class="terms-section">
+                    <h2 class="section-title">10. القانون المطبق</h2>
+                    <p class="terms-text">تخضع هذه الشروط والأحكام وتفسر وفقًا لقوانين جمهورية مصر العربية. أي نزاع ينشأ عن هذه الشروط والأحكام سيخضع للاختصاص القضائي الحصري للمحاكم المصرية.</p>
+                </div>
+
+                <p class="terms-date">آخر تحديث: 1 يناير 2025</p>
+            </div>
+        </div>
+    </section>
+
+
+    <script src="js/header-footer-interactions.js"></script>
+    <script src="js/main.js"></script>
+    <!-- الفوتر الموحد -->
+<footer role="contentinfo" aria-label="معلومات الفوتر" class="footer">
+    <!-- قسم المعلومات الرئيسية -->
+    <div class="footer-main">
+        <div class="container">
+            <div class="footer-container">
+                <!-- معلومات الشركة -->
+                <div class="footer-about">
+                    <a href="index.html" class="footer-logo" aria-label="الصفحة الرئيسية">
+                        <img src="images/logos/logo.png" alt="شعار الصياد" width="40" height="40" loading="lazy">
+                        <span>الصياد</span>
+                    </a>
+                    <p class="footer-desc">علامة مصرية رائدة في صناعة الأحذية الرياضية العصرية بجودة عالمية وأسعار مناسبة.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="فيسبوك"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+                        <a href="#" aria-label="إنستجرام"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+                        <a href="#" aria-label="تويتر"><i class="fab fa-twitter" aria-hidden="true"></i></a>
+                        <a href="#" aria-label="تيك توك"><i class="fab fa-tiktok" aria-hidden="true"></i></a>
+                    </div>
+                </div>
+                
+                <!-- روابط سريعة -->
+                <div class="footer-links-section">
+                    <h3 class="footer-title">روابط سريعة</h3>
+                    <ul class="footer-links">
+                        <li><a href="shop.html">تسوق الآن</a></li>
+                        <li><a href="about.html">من نحن</a></li>
+                        <li><a href="try-at-home.html">جرّب بنفسك</a></li>
+                        <li><a href="community.html">مجتمع الصياد</a></li>
+                    </ul>
+                </div>
+                
+                <!-- خدمة العملاء -->
+                <div class="footer-links-section">
+                    <h3 class="footer-title">خدمة العملاء</h3>
+                    <ul class="footer-links">
+                        <li><a href="contact.html">تواصل معنا</a></li>
+                        <li><a href="tracking.html">تتبع طلبك</a></li>
+                        <li><a href="privacy.html">سياسة الخصوصية</a></li>
+                        <li><a href="terms.html">الشروط والأحكام</a></li>
+                    </ul>
+                </div>
+                
+                <!-- معلومات الاتصال -->
+                <div class="footer-contact">
+                    <h3 class="footer-title">تواصل معنا</h3>
+                    <ul class="contact-info">
+                        <li>
+                            <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+                            المنصورة، مصر
+                        </li>
+                        <li>
+                            <i class="fas fa-phone" aria-hidden="true"></i>
+                            <a href="tel:+201017298001">01017298001</a>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope" aria-hidden="true"></i>
+                            <a href="mailto:amirabdallah999@gmail.com">amirabdallah999@gmail.com</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- الجزء السفلي من الفوتر -->
+    <div class="footer-bottom">
+        <div class="container">
+            <div class="footer-bottom-content">
+                <p class="copyright">&copy; 2025 امير الصياد للأحذية الرياضية. جميع الحقوق محفوظة.</p>
+                <div class="payment-methods-footer">
+                    <span>طرق الدفع المتاحة:</span>
+                    <div class="payment-icons">
+                        <i class="fab fa-cc-visa" aria-hidden="true" title="Visa"></i>
+                        <i class="fab fa-cc-mastercard" aria-hidden="true" title="Mastercard"></i>
+                        <i class="fas fa-money-bill-wave" aria-hidden="true" title="الدفع عند الاستلام"></i>
+                        <i class="fas fa-mobile-alt" aria-hidden="true" title="فودافون كاش"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<!-- زر العودة للأعلى -->
+<button id="back-to-top" class="back-to-top" aria-label="العودة إلى أعلى الصفحة">
+    <i class="fas fa-chevron-up" aria-hidden="true"></i>
+</button>
+    
+    <!-- تحميل المكونات -->
+    <script src="js/header-footer-interactions.js"></script>
+</body>
+</html>

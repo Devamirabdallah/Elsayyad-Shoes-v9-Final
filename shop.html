@@ -1,0 +1,2688 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="تسوق من تشكيلة الصياد الواسعة - 16 منتج متنوع من أحذية الجري والرياضية اليومية وأحذية كرة القدم والسلة. فلترة متقدمة، أسعار 300-1500 ج.م، توصيل سريع.">
+    <meta name="keywords" content="أحذية رياضية, الصياد, شراء أحذية, أحذية الجري, أحذية كرة القدم, أحذية كرة السلة, أحذية رياضية يومية, تسوق أونلاين">
+    <title>تسوق الأحذية الرياضية - 16 منتج | الصياد للأحذية</title>
+    
+    <!-- Preconnect for performance -->
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/header-footer.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* ========================================
+           متغيرات الألوان الداكنة
+           Dark Theme Variables
+           ======================================== */
+        :root {
+            --primary-dark: #1a1a1a;
+            --secondary-dark: #0f0f0f;
+            --card-dark: rgba(255, 255, 255, 0.05);
+            --accent-color: #FF6600;
+            --accent-dark: #E55A00;
+            --text-primary: rgba(255, 255, 255, 0.95);
+            --text-secondary: rgba(255, 255, 255, 0.7);
+            --text-muted: rgba(255, 255, 255, 0.5);
+            --border-color: rgba(255, 255, 255, 0.1);
+            --border-accent: rgba(255, 102, 0, 0.3);
+            --shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.5);
+            --shadow-md: 0 8px 25px rgba(0, 0, 0, 0.4);
+            --shadow-lg: 0 15px 40px rgba(255, 102, 0, 0.3);
+            --radius-sm: 8px;
+            --radius-md: 12px;
+            --radius-lg: 16px;
+            --transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        /* تنسيق عام للصفحة */
+        body {
+            background-color: #121212;
+            color: var(--text-primary);
+        }
+        
+        /* ========================================
+           تنسيقات خاصة بصفحة المنتجات
+           Shop Page Styles
+           ======================================== */
+        
+        /* --- Header Section --- */
+        .shop-header {
+            background: linear-gradient(135deg, rgba(26, 26, 26, 0.92), rgba(255, 100, 0, 0.75)), url('images/hero/main hero.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            padding: 120px 0;
+            text-align: center;
+            color: white;
+            margin-top: 0;
+            position: relative;
+            overflow: hidden;
+            box-shadow: inset 0 -3px 10px rgba(0, 0, 0, 0.3);
+        }
+        
+        .shop-header::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255, 100, 0, 0.15) 0%, transparent 70%);
+            animation: pulse 15s infinite;
+            z-index: 0;
+        }
+        
+        @keyframes pulse {
+            0%, 100% { transform: scale(1) rotate(0deg); }
+            50% { transform: scale(1.1) rotate(180deg); }
+        }
+        
+        .shop-title {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            font-weight: 800;
+            position: relative;
+            z-index: 1;
+            text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.5), 0 0 30px rgba(255, 102, 0, 0.4);
+            animation: fadeInDown 1s ease;
+            letter-spacing: -0.5px;
+        }
+        
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .shop-description {
+            max-width: 800px;
+            margin: 0 auto;
+            font-size: 1.15rem;
+            line-height: 1.8;
+            position: relative;
+            z-index: 1;
+            animation: fadeInUp 1s ease 0.3s backwards;
+        }
+        
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .shop-container {
+            display: flex;
+            padding: 60px 0;
+            gap: 30px;
+            background: linear-gradient(180deg, var(--secondary-dark) 0%, var(--primary-dark) 100%);
+        }
+        
+        .filters {
+            width: 320px;
+            margin-left: 30px;
+            position: sticky;
+            top: 120px;
+            height: fit-content;
+            transition: box-shadow 0.3s;
+            background: linear-gradient(145deg, var(--card-dark), rgba(255, 255, 255, 0.02));
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-lg);
+            padding: 25px;
+            box-shadow: var(--shadow-md);
+            backdrop-filter: blur(10px);
+        }
+        
+        .filters:hover {
+            box-shadow: 0 15px 50px rgba(0, 0, 0, 0.12);
+        }
+        
+        /* نظام التابات */
+        .filter-tabs {
+            display: flex;
+            gap: 8px;
+            margin-bottom: 25px;
+            border-bottom: 2px solid var(--border-color);
+            padding-bottom: 0;
+        }
+        
+        .filter-tab {
+            flex: 1;
+            padding: 12px 15px;
+            background: transparent;
+            border: none;
+            color: var(--text-secondary);
+            cursor: pointer;
+            transition: all var(--transition);
+            border-radius: var(--radius-sm) var(--radius-sm) 0 0;
+            font-weight: 600;
+            font-size: 0.9rem;
+            position: relative;
+        }
+        
+        .filter-tab:hover {
+            color: var(--text-primary);
+            background: rgba(255, 102, 0, 0.05);
+        }
+        
+        .filter-tab.active {
+            color: var(--accent-color);
+            background: rgba(255, 102, 0, 0.1);
+        }
+        
+        .filter-tab.active::after {
+            content: '';
+            position: absolute;
+            bottom: -2px;
+            left: 0;
+            right: 0;
+            height: 2px;
+            background: var(--accent-color);
+        }
+        
+        .filter-tab-content {
+            display: none;
+            animation: fadeIn 0.3s ease;
+        }
+        
+        .filter-tab-content.active {
+            display: block;
+        }
+        
+        .filter-title {
+            font-size: 1.3rem;
+            font-weight: 800;
+            margin-bottom: 20px;
+            padding-bottom: 15px;
+            color: var(--text-primary);
+            position: relative;
+        }
+        
+        .filter-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            right: 0;
+            width: 50%;
+            height: 3px;
+            background: linear-gradient(90deg, var(--accent-color), transparent);
+        }
+        
+        .filter-group {
+            margin-bottom: 25px;
+        }
+        
+        .filter-group-title {
+            font-size: 1.15rem;
+            font-weight: 700;
+            margin-bottom: 15px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            cursor: pointer;
+            color: var(--text-primary);
+            padding-bottom: 12px;
+            border-bottom: 2px solid var(--border-color);
+            transition: all var(--transition);
+        }
+        
+        .filter-group-title:hover {
+            color: var(--accent-color);
+            border-bottom-color: var(--accent-color);
+        }
+        
+        .filter-options {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        
+        .filter-option {
+            display: flex;
+            align-items: center;
+            padding: 10px 12px;
+            cursor: pointer;
+            transition: all var(--transition);
+            border-radius: var(--radius-sm);
+            margin-bottom: 5px;
+        }
+        
+        .filter-option:hover {
+            background: rgba(255, 102, 0, 0.1);
+            padding-right: 15px;
+            transform: translateX(-3px);
+        }
+        
+        .filter-option label {
+            cursor: pointer;
+            font-size: 0.95rem;
+            color: var(--text-secondary);
+            transition: color var(--transition);
+        }
+        
+        .filter-option:hover label {
+            color: var(--text-primary);
+        }
+        
+        .color-options {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        
+        .color-option {
+            width: 25px;
+            height: 25px;
+            border-radius: 50%;
+            cursor: pointer;
+            border: 2px solid transparent;
+            transition: transform 0.2s, border-color 0.2s;
+        }
+        
+        .color-option:hover, .color-option.active {
+            transform: scale(1.1);
+            border-color: var(--accent-color);
+            box-shadow: 0 0 10px rgba(255, 102, 0, 0.5);
+        }
+        
+        .color-black {
+            background-color: #000;
+        }
+        
+        .color-white {
+            background-color: #fff;
+            border: 1px solid #ddd;
+        }
+        
+        .color-orange {
+            background-color: #ff6b00;
+        }
+        
+        .color-blue {
+            background-color: #0066ff;
+        }
+        
+        .color-red {
+            background-color: #ff0000;
+        }
+        
+        .color-green {
+            background-color: #00cc44;
+        }
+        
+        .color-violet {
+            background: linear-gradient(135deg, #8B5CF6, #EC4899);
+        }
+        
+        .price-range {
+            margin-top: 10px;
+        }
+        
+        .price-inputs {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 10px;
+        }
+        
+        .price-input {
+            width: 45%;
+        }
+        
+        .price-input input {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-sm);
+            background: rgba(255, 255, 255, 0.05);
+            color: var(--text-primary);
+            font-size: 0.95rem;
+            transition: all var(--transition);
+        }
+        
+        .price-input input:focus {
+            outline: none;
+            border-color: var(--accent-color);
+            background: rgba(255, 102, 0, 0.1);
+        }
+        
+        .slider {
+            width: 100%;
+            height: 6px;
+            border-radius: 3px;
+            background: rgba(255, 255, 255, 0.1);
+            outline: none;
+            margin: 15px 0;
+        }
+        
+        .slider::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            appearance: none;
+            width: 18px;
+            height: 18px;
+            border-radius: 50%;
+            background: var(--accent-color);
+            cursor: pointer;
+            box-shadow: 0 2px 8px rgba(255, 102, 0, 0.5);
+        }
+        
+        .slider::-moz-range-thumb {
+            width: 18px;
+            height: 18px;
+            border-radius: 50%;
+            background: var(--accent-color);
+            cursor: pointer;
+            border: none;
+            box-shadow: 0 2px 8px rgba(255, 102, 0, 0.5);
+        }
+        
+        .products-section {
+            flex: 1;
+        }
+        
+        .products-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 30px;
+            padding: 20px 25px;
+            background: linear-gradient(145deg, var(--card-dark), rgba(255, 255, 255, 0.02));
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-md);
+            box-shadow: var(--shadow-md);
+            backdrop-filter: blur(10px);
+        }
+        
+        .product-count {
+            font-size: 1.15rem;
+            font-weight: 700;
+            color: var(--text-primary);
+            margin: 0;
+        }
+        
+        .product-count span {
+            color: var(--accent-color);
+            font-size: 1.3rem;
+        }
+        
+        .sort-options {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+        }
+        
+        .sort-options i {
+            color: var(--accent-color);
+        }
+        
+        .sort-options select {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid var(--border-color);
+            color: var(--text-primary);
+            padding: 8px 15px;
+            border-radius: var(--radius-sm);
+            cursor: pointer;
+            transition: all var(--transition);
+        }
+        
+        .sort-options select:hover {
+            border-color: var(--accent-color);
+            background: rgba(255, 102, 0, 0.1);
+        }
+        
+        .sort-options select option {
+            background: var(--primary-dark);
+            color: var(--text-primary);
+        }
+        
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 30px;
+        }
+        
+        .product-card {
+            background: linear-gradient(145deg, var(--card-dark), rgba(255, 255, 255, 0.02));
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-md);
+            overflow: hidden;
+            transition: all var(--transition);
+            position: relative;
+            border: 1px solid var(--border-color);
+            backdrop-filter: blur(10px);
+        }
+        
+        .product-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: linear-gradient(90deg, var(--accent-color), var(--accent-dark));
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: transform 0.4s ease;
+            z-index: 2;
+        }
+        
+        .product-card:hover {
+            transform: translateY(-12px) scale(1.02);
+            box-shadow: var(--shadow-lg);
+            border-color: var(--border-accent);
+        }
+        
+        .product-card:hover::before {
+            transform: scaleX(1);
+        }
+        
+        .product-image {
+            position: relative;
+            height: 220px;
+            overflow: hidden;
+        }
+        
+        .product-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s;
+        }
+        
+        .product-card:hover .product-image img {
+            transform: scale(1.05);
+        }
+        
+        .product-badge {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            background: linear-gradient(135deg, var(--accent-color), var(--accent-dark));
+            color: white;
+            padding: 6px 15px;
+            border-radius: 25px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            z-index: 2;
+            box-shadow: 0 4px 15px rgba(255, 102, 0, 0.4);
+            animation: badge-bounce 2s infinite;
+        }
+        
+        /* أيقونات قائمة الأمنيات والمقارنة */
+        .product-quick-actions {
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            z-index: 2;
+        }
+        
+        .quick-action-btn {
+            width: 40px;
+            height: 40px;
+            background: rgba(0, 0, 0, 0.6);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            cursor: pointer;
+            transition: all var(--transition);
+            opacity: 0;
+            transform: translateX(-20px);
+        }
+        
+        .product-card:hover .quick-action-btn {
+            opacity: 1;
+            transform: translateX(0);
+        }
+        
+        .product-card:hover .quick-action-btn:nth-child(1) {
+            transition-delay: 0.1s;
+        }
+        
+        .product-card:hover .quick-action-btn:nth-child(2) {
+            transition-delay: 0.15s;
+        }
+        
+        .quick-action-btn:hover {
+            background: linear-gradient(135deg, var(--accent-color), var(--accent-dark));
+            border-color: var(--accent-color);
+            transform: scale(1.1);
+            box-shadow: 0 4px 15px rgba(255, 102, 0, 0.4);
+        }
+        
+        .quick-action-btn.active {
+            background: var(--accent-color);
+            border-color: var(--accent-color);
+        }
+        
+        .quick-action-btn i {
+            font-size: 1rem;
+        }
+        
+        @keyframes badge-bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-5px); }
+        }
+        
+        .product-info {
+            padding: 20px;
+        }
+        
+        .product-name {
+            font-size: 1.1rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+            color: var(--text-primary);
+            transition: color var(--transition);
+        }
+        
+        .product-card:hover .product-name {
+            color: var(--accent-color);
+        }
+        
+        .product-price {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+        
+        .current-price {
+            font-size: 1.4rem;
+            font-weight: 800;
+            color: var(--accent-color);
+            text-shadow: 0 0 10px rgba(255, 102, 0, 0.3);
+        }
+        
+        .old-price {
+            font-size: 1rem;
+            color: var(--text-muted);
+            text-decoration: line-through;
+            margin-right: 10px;
+            opacity: 0.7;
+        }
+        
+        .product-rating {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+        
+        .rating-stars {
+            color: gold;
+            margin-left: 5px;
+        }
+        
+        .rating-count {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+        }
+        
+        .product-actions {
+            display: flex;
+            justify-content: space-between;
+        }
+        
+        .add-to-cart-btn {
+            flex: 1;
+            margin-left: 10px;
+            background: linear-gradient(135deg, var(--accent-color), var(--accent-dark));
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            border-radius: var(--radius-md);
+            font-weight: 700;
+            cursor: pointer;
+            transition: all var(--transition);
+            box-shadow: 0 4px 15px rgba(255, 102, 0, 0.3);
+        }
+        
+        .add-to-cart-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(255, 102, 0, 0.5);
+        }
+        
+        .add-to-cart-btn:active {
+            transform: translateY(0);
+        }
+        
+        .view-360-btn {
+            width: 45px;
+            height: 45px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: rgba(255, 255, 255, 0.1);
+            color: var(--text-primary);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-md);
+            cursor: pointer;
+            transition: all var(--transition);
+            backdrop-filter: blur(5px);
+        }
+        
+        .view-360-btn:hover {
+            background: linear-gradient(135deg, var(--accent-color), var(--accent-dark));
+            color: white;
+            border-color: var(--accent-color);
+            transform: rotate(360deg);
+            box-shadow: 0 4px 15px rgba(255, 102, 0, 0.4);
+        }
+        
+        .pagination {
+            display: flex;
+            justify-content: center;
+            margin-top: 50px;
+            gap: 10px;
+        }
+        
+        .page-item {
+            width: 45px;
+            height: 45px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: var(--radius-md);
+            background: var(--card-dark);
+            border: 1px solid var(--border-color);
+            color: var(--text-secondary);
+            box-shadow: var(--shadow-sm);
+            cursor: pointer;
+            transition: all var(--transition);
+            font-weight: 600;
+        }
+        
+        .page-item:hover {
+            background: rgba(255, 102, 0, 0.2);
+            border-color: var(--accent-color);
+            color: var(--accent-color);
+            transform: translateY(-2px);
+        }
+        
+        .page-item.active {
+            background: linear-gradient(135deg, var(--accent-color), var(--accent-dark));
+            color: white;
+            border-color: var(--accent-color);
+            box-shadow: 0 5px 15px rgba(255, 102, 0, 0.4);
+        }
+        
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.8);
+            z-index: 1000;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        .modal-content {
+            background: linear-gradient(145deg, var(--card-dark), rgba(255, 255, 255, 0.05));
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-lg);
+            max-width: 800px;
+            width: 90%;
+            backdrop-filter: blur(15px);
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.8);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .close-modal {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            font-size: 1.5rem;
+            color: white;
+            cursor: pointer;
+            z-index: 10;
+            background-color: rgba(0, 0, 0, 0.5);
+            width: 30px;
+            height: 30px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+        }
+        
+        .product-360-view {
+            position: relative;
+            height: 400px;
+        }
+        
+        .product-360-view img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+        }
+        
+        .view-controls {
+            position: absolute;
+            bottom: 20px;
+            left: 0;
+            right: 0;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+        
+        .view-control {
+            width: 40px;
+            height: 40px;
+            background-color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+        }
+        
+        /* --- Responsive Design --- */
+        @media (max-width: 992px) {
+            .shop-header {
+                padding: 80px 0;
+                background-attachment: scroll;
+            }
+            
+            .shop-title {
+                font-size: 2.2rem;
+            }
+            
+            .shop-description {
+                font-size: 1rem;
+            }
+            
+            .shop-container {
+                flex-direction: column;
+                padding: 40px 0;
+            }
+            
+            .filters {
+                width: 100%;
+                position: static;
+                margin-left: 0;
+                margin-bottom: 30px;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .shop-title {
+                font-size: 2rem;
+            }
+            
+            .products-header {
+                flex-direction: column;
+                gap: 10px;
+                text-align: center;
+            }
+            
+            .products-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 20px;
+            }
+            
+            .product-card {
+                border-radius: var(--radius-md);
+            }
+            
+            .product-image {
+                height: 180px;
+            }
+            
+            .back-to-top {
+                bottom: 20px;
+                left: 20px;
+                width: 45px;
+                height: 45px;
+            }
+        }
+        
+        @media (max-width: 576px) {
+            .shop-title {
+                font-size: 1.8rem;
+            }
+            
+            .shop-description {
+                font-size: 0.95rem;
+            }
+            
+            .products-header {
+                flex-direction: column;
+                gap: 15px;
+                align-items: flex-start;
+            }
+            
+            .sort-options {
+                width: 100%;
+            }
+            
+            .sort-options select {
+                flex: 1;
+            }
+            
+            .products-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .product-quick-actions {
+                opacity: 1;
+                transform: translateX(0);
+            }
+            
+            .quick-action-btn {
+                opacity: 1;
+                transform: translateX(0);
+            }
+            
+            .filters {
+                padding: 20px;
+            }
+            
+            .pagination {
+                gap: 5px;
+            }
+            
+            .page-item {
+                width: 35px;
+                height: 35px;
+            }
+        }
+        
+        /* --- Animations --- */
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: scale(0.95);
+            }
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+        
+        @keyframes slideInRight {
+            from {
+                opacity: 0;
+                transform: translateX(100px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+        
+        @keyframes slideOutRight {
+            from {
+                opacity: 1;
+                transform: translateX(0);
+            }
+            to {
+                opacity: 0;
+                transform: translateX(100px);
+            }
+        }
+        
+        /* تأثيرات التحميل */
+        .product-card.loading {
+            animation: skeleton-loading 1.5s infinite;
+        }
+        
+        @keyframes skeleton-loading {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.5; }
+        }
+        
+        /* تأثير الظهور التدريجي - معطل مؤقتاً لتجنب مشاكل العرض */
+        /* .product-card {
+            animation: fadeInUp 0.6s ease forwards;
+            opacity: 0;
+        }
+        
+        .product-card:nth-child(1) { animation-delay: 0.1s; }
+        .product-card:nth-child(2) { animation-delay: 0.2s; }
+        .product-card:nth-child(3) { animation-delay: 0.3s; }
+        .product-card:nth-child(4) { animation-delay: 0.4s; }
+        .product-card:nth-child(5) { animation-delay: 0.5s; }
+        .product-card:nth-child(6) { animation-delay: 0.6s; } */
+        
+        /* تحسينات الأداء */
+        * {
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+        
+        img {
+            image-rendering: -webkit-optimize-contrast;
+        }
+        
+        /* شريط التقدم عند التمرير */
+        .scroll-progress {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 0;
+            height: 4px;
+            background: linear-gradient(90deg, var(--accent-color), var(--accent-dark));
+            z-index: 9999;
+            transition: width 0.1s;
+            box-shadow: 0 0 10px rgba(255, 102, 0, 0.5);
+        }
+        
+        /* زر العودة للأعلى */
+        .back-to-top {
+            position: fixed;
+            bottom: 30px;
+            left: 30px;
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, var(--accent-color), var(--accent-dark));
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            box-shadow: 0 5px 20px rgba(255, 102, 0, 0.4);
+            opacity: 0;
+            visibility: hidden;
+            transition: all var(--transition);
+            z-index: 999;
+        }
+        
+        .back-to-top.visible {
+            opacity: 1;
+            visibility: visible;
+        }
+        
+        .back-to-top:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(255, 102, 0, 0.6);
+        }
+        
+        /* ========================================
+           End of Custom Styles
+           ======================================== */
+    </style>
+</head>
+<body>
+    <!-- الهيدر الموحد -->
+<header role="banner" class="main-header">
+    <!-- شريط المعلومات العلوي -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="contact-info">
+                <a href="tel:+201017298001" aria-label="اتصل بنا: 01017298001">
+                    <i class="fas fa-phone" aria-hidden="true"></i>
+                    01017298001
+                </a>
+                <a href="mailto:amirabdallah999@gmail.com" aria-label="راسلنا: amirabdallah999@gmail.com">
+                    <i class="fas fa-envelope" aria-hidden="true"></i>
+                    amirabdallah999@gmail.com
+                </a>
+            </div>
+            <div class="social-links">
+                <a href="#" aria-label="فيسبوك"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+                <a href="#" aria-label="إنستجرام"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+                <a href="#" aria-label="تويتر"><i class="fab fa-twitter" aria-hidden="true"></i></a>
+                <a href="#" aria-label="تيك توك"><i class="fab fa-tiktok" aria-hidden="true"></i></a>
+            </div>
+        </div>
+    </div>
+    
+    <!-- شريط التنقل الرئيسي -->
+    <nav class="main-nav" aria-label="القائمة الرئيسية">
+        <div class="container">
+            <a href="index.html" class="logo" aria-label="الصفحة الرئيسية">
+                <img src="images/logos/logo.png" alt="شعار الصياد للأحذية الرياضية" width="40" height="40" loading="eager">
+                <span>الصياد</span>
+            </a>
+            
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link" data-page="index">الرئيسية</a></li>
+                <li><a href="shop.html" class="nav-link" data-page="shop">المنتجات</a></li>
+                <li><a href="about.html" class="nav-link" data-page="about">عنّا</a></li>
+                <li><a href="try-at-home.html" class="nav-link" data-page="try">جرّب بنفسك</a></li>
+                <li><a href="community.html" class="nav-link" data-page="community">المجتمع</a></li>
+                <li><a href="contact.html" class="nav-link" data-page="contact">تواصل معنا</a></li>
+            </ul>
+            
+            <div class="nav-actions">
+                <a href="cart.html" class="cart-icon" aria-label="سلة التسوق">
+                    <i class="fas fa-shopping-cart" aria-hidden="true"></i>
+                    <span class="cart-count">0</span>
+                </a>
+                <button type="button" class="mobile-menu-toggle" aria-label="فتح القائمة" aria-expanded="false" aria-controls="mobile-menu">
+                    <i class="fas fa-bars" aria-hidden="true"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+</header>
+
+<!-- قائمة الجوال -->
+<div id="mobile-menu" class="mobile-menu" aria-hidden="true">
+    <div class="mobile-menu-header">
+        <a href="index.html" class="logo" aria-label="الصفحة الرئيسية">
+            <img src="images/logos/logo.png" alt="شعار الصياد" width="40" height="40">
+            <span>الصياد</span>
+        </a>
+        <button type="button" class="close-menu" aria-label="إغلاق القائمة">
+            <i class="fas fa-times" aria-hidden="true"></i>
+        </button>
+    </div>
+    <ul class="mobile-nav-links">
+        <li><a href="index.html" data-page="index">الرئيسية</a></li>
+        <li><a href="shop.html" data-page="shop">المنتجات</a></li>
+        <li><a href="about.html" data-page="about">عنّا</a></li>
+        <li><a href="try-at-home.html" data-page="try">جرّب بنفسك</a></li>
+        <li><a href="community.html" data-page="community">المجتمع</a></li>
+        <li><a href="contact.html" data-page="contact">تواصل معنا</a></li>
+        <li><a href="cart.html" data-page="cart">سلة التسوق</a></li>
+    </ul>
+    <div class="mobile-contact-info">
+        <a href="tel:+201017298001"><i class="fas fa-phone"></i> 01017298001</a>
+        <a href="mailto:amirabdallah999@gmail.com"><i class="fas fa-envelope"></i> amirabdallah999@gmail.com</a>
+    </div>
+    <div class="mobile-social-links">
+        <a href="#" aria-label="فيسبوك"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" aria-label="إنستجرام"><i class="fab fa-instagram"></i></a>
+        <a href="#" aria-label="تويتر"><i class="fab fa-twitter"></i></a>
+        <a href="#" aria-label="تيك توك"><i class="fab fa-tiktok"></i></a>
+    </div>
+</div>
+
+<!-- Overlay للقائمة المحمولة -->
+<div class="mobile-menu-overlay"></div>
+    
+    <!-- هيدر صفحة المنتجات -->
+    <section class="shop-header">
+        <div class="container">
+            <h1 class="shop-title">تسوق أحذية الصياد الرياضية</h1>
+            <p class="shop-description">استكشف تشكيلتنا الحصرية من 16 منتج متنوع - أحذية الجري، الرياضية اليومية، كرة القدم والسلة. استخدم نظام الفلترة المتقدم بالتابات للعثور على حذائك المثالي بسهولة. جودة عالية وراحة استثنائية بأسعار تبدأ من 300 ج.م.</p>
+        </div>
+    </section>
+
+    <!-- قسم المنتجات والفلاتر -->
+    <section class="shop-section">
+        <div class="container">
+            <div class="shop-container">
+                <!-- الفلاتر -->
+                <div class="filters">
+                    <h3 class="filter-title">تصفية المنتجات</h3>
+                    
+                    <!-- التابات -->
+                    <div class="filter-tabs" role="tablist" aria-label="فلاتر المنتجات">
+                        <button class="filter-tab active" data-tab="basic" role="tab" aria-selected="true" aria-controls="basic-filters">
+                            <i class="fas fa-filter" aria-hidden="true"></i> أساسي
+                        </button>
+                        <button class="filter-tab" data-tab="advanced" role="tab" aria-selected="false" aria-controls="advanced-filters">
+                            <i class="fas fa-sliders-h" aria-hidden="true"></i> متقدم
+                        </button>
+                        <button class="filter-tab" data-tab="special" role="tab" aria-selected="false" aria-controls="special-filters">
+                            <i class="fas fa-star" aria-hidden="true"></i> خاص
+                        </button>
+                    </div>
+                    
+                    <!-- التاب الأساسي -->
+                    <div class="filter-tab-content active" data-content="basic">
+                        <div class="filter-group">
+                            <div class="filter-group-title">
+                                <span>الفئة</span>
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                            <div class="filter-options">
+                                <label class="filter-option">
+                                    <input type="checkbox" class="category-filter" checked> الكل
+                                </label>
+                                <label class="filter-option">
+                                    <input type="checkbox" class="category-filter"> أحذية الجري
+                                </label>
+                                <label class="filter-option">
+                                    <input type="checkbox" class="category-filter"> أحذية رياضية يومية
+                                </label>
+                                <label class="filter-option">
+                                    <input type="checkbox" class="category-filter"> أحذية كرة القدم
+                                </label>
+                                <label class="filter-option">
+                                    <input type="checkbox" class="category-filter"> أحذية كرة السلة
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <div class="filter-group">
+                            <div class="filter-group-title">
+                                <span>اللون</span>
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                            <div class="color-options">
+                                <div class="color-option color-black" data-color="black" title="أسود"></div>
+                                <div class="color-option color-white" data-color="white" title="أبيض"></div>
+                                <div class="color-option color-orange" data-color="orange" title="برتقالي"></div>
+                                <div class="color-option color-blue" data-color="blue" title="أزرق"></div>
+                                <div class="color-option color-red" data-color="red" title="أحمر"></div>
+                                <div class="color-option color-green" data-color="green" title="أخضر"></div>
+                                <div class="color-option color-violet" data-color="violet" title="بنفسجي"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="filter-group">
+                            <div class="filter-group-title">
+                                <span>السعر</span>
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                            <div class="price-range">
+                                <input type="range" min="300" max="1500" value="1500" class="slider" id="priceRange">
+                                <div class="price-inputs">
+                                    <div class="price-input">
+                                        <input type="number" value="300" min="300" max="1500" id="minPrice">
+                                    </div>
+                                    <div class="price-input">
+                                        <input type="number" value="1500" min="300" max="1500" id="maxPrice">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- التاب المتقدم -->
+                    <div class="filter-tab-content" data-content="advanced">
+                        <div class="filter-group">
+                            <div class="filter-group-title">
+                                <span>المقاس</span>
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                            <div class="filter-options">
+                                <label class="filter-option">
+                                    <input type="checkbox" class="size-filter"> 40
+                                </label>
+                                <label class="filter-option">
+                                    <input type="checkbox" class="size-filter"> 41
+                                </label>
+                                <label class="filter-option">
+                                    <input type="checkbox" class="size-filter"> 42
+                                </label>
+                                <label class="filter-option">
+                                    <input type="checkbox" class="size-filter"> 43
+                                </label>
+                                <label class="filter-option">
+                                    <input type="checkbox" class="size-filter"> 44
+                                </label>
+                                <label class="filter-option">
+                                    <input type="checkbox" class="size-filter"> 45
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <div class="filter-group">
+                            <div class="filter-group-title">
+                                <span>التقييم</span>
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                            <div class="filter-options">
+                                <label class="filter-option">
+                                    <input type="checkbox" class="rating-filter" data-rating="5">
+                                    <span>⭐⭐⭐⭐⭐ فأكثر</span>
+                                </label>
+                                <label class="filter-option">
+                                    <input type="checkbox" class="rating-filter" data-rating="4">
+                                    <span>⭐⭐⭐⭐ فأكثر</span>
+                                </label>
+                                <label class="filter-option">
+                                    <input type="checkbox" class="rating-filter" data-rating="3">
+                                    <span>⭐⭐⭐ فأكثر</span>
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <div class="filter-group">
+                            <div class="filter-group-title">
+                                <span>التوفر</span>
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                            <div class="filter-options">
+                                <label class="filter-option">
+                                    <input type="checkbox" class="availability-filter" data-availability="all" checked>
+                                    <span>الكل</span>
+                                </label>
+                                <label class="filter-option">
+                                    <input type="checkbox" class="availability-filter" data-availability="in-stock">
+                                    <span>متوفر حاليًا</span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- التاب الخاص -->
+                    <div class="filter-tab-content" data-content="special">
+                        <div class="filter-group">
+                            <div class="filter-group-title">
+                                <span>العروض</span>
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                            <div class="filter-options">
+                                <label class="filter-option">
+                                    <input type="checkbox" class="special-filter" data-special="new">
+                                    <span><i class="fas fa-certificate"></i> منتجات جديدة</span>
+                                </label>
+                                <label class="filter-option">
+                                    <input type="checkbox" class="special-filter" data-special="sale">
+                                    <span><i class="fas fa-tags"></i> عروض وخصومات</span>
+                                </label>
+                                <label class="filter-option">
+                                    <input type="checkbox" class="special-filter" data-special="bestseller">
+                                    <span><i class="fas fa-fire"></i> الأكثر مبيعًا</span>
+                                </label>
+                                <label class="filter-option">
+                                    <input type="checkbox" class="special-filter" data-special="limited">
+                                    <span><i class="fas fa-clock"></i> إصدار محدود</span>
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <div class="filter-group">
+                            <div class="filter-group-title">
+                                <span>الترتيب</span>
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                            <div class="filter-options">
+                                <label class="filter-option">
+                                    <input type="radio" name="sort" value="newest" checked>
+                                    <span>الأحدث</span>
+                                </label>
+                                <label class="filter-option">
+                                    <input type="radio" name="sort" value="price-low">
+                                    <span>السعر: من الأقل للأعلى</span>
+                                </label>
+                                <label class="filter-option">
+                                    <input type="radio" name="sort" value="price-high">
+                                    <span>السعر: من الأعلى للأقل</span>
+                                </label>
+                                <label class="filter-option">
+                                    <input type="radio" name="sort" value="popular">
+                                    <span>الأكثر شعبية</span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <button class="btn btn-block" id="applyFiltersBtn" aria-label="تطبيق الفلاتر المحددة">
+                        <i class="fas fa-check" aria-hidden="true"></i> تطبيق الفلتر
+                    </button>
+                    <button class="btn btn-outline btn-block" id="resetFiltersBtn" style="margin-top: 10px;" aria-label="إعادة ضبط جميع الفلاتر">
+                        <i class="fas fa-redo" aria-hidden="true"></i> إعادة ضبط
+                    </button>
+                </div>
+                
+                <!-- شبكة المنتجات -->
+                <div class="products-section">
+                    <div class="products-header">
+                        <h3 class="product-count">عرض 16 من 16 منتج</h3>
+                        <div class="sort-options">
+                            <i class="fas fa-filter"></i>
+                            <span>ترتيب حسب: الأحدث</span>
+                        </div>
+                    </div>
+                <div class="products-grid">
+                    <div class="product-card" data-category="أحذية رياضية يومية" data-color="black" data-sizes="40,41,42,43,44">
+                        <div class="product-image">
+                            <img src="images/products/Stealth Black.jpeg" alt="الصياد سبورت X1" loading="lazy">
+                            <div class="product-badge">جديد</div>
+                            <div class="product-quick-actions">
+                                <div class="quick-action-btn wishlist-btn" title="إضافة لقائمة الأمنيات">
+                                    <i class="far fa-heart"></i>
+                                </div>
+                                <div class="quick-action-btn compare-btn" title="إضافة للمقارنة">
+                                    <i class="fas fa-exchange-alt"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">الصياد سبورت X1</h3>
+                            <div class="product-price">
+                                <span class="current-price">599 ج.م</span>
+                                <span class="old-price">799 ج.م</span>
+                            </div>
+                            <div class="product-rating">
+                                <div class="rating-stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star-half-alt"></i>
+                                </div>
+                                <span class="rating-count">(120)</span>
+                            </div>
+                            <div class="product-actions">
+                                <button class="btn add-to-cart-btn add-to-cart" data-product="الصياد سبورت X1">أضف للسلة</button>
+                                <div class="view-360-btn" data-product="1">
+                                    <i class="fas fa-360-degrees"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="product-card" data-category="أحذية الجري" data-color="blue" data-sizes="40,41,42,43,44,45">
+                        <div class="product-image">
+                            <img src="images/products/Electric Blue.jpeg" alt="الصياد إير فلاي" loading="lazy">
+                            <div class="product-quick-actions">
+                                <div class="quick-action-btn wishlist-btn" title="إضافة لقائمة الأمنيات">
+                                    <i class="far fa-heart"></i>
+                                </div>
+                                <div class="quick-action-btn compare-btn" title="إضافة للمقارنة">
+                                    <i class="fas fa-exchange-alt"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">الصياد إير فلاي</h3>
+                            <div class="product-price">
+                                <span class="current-price">699 ج.م</span>
+                                <span class="old-price">899 ج.م</span>
+                            </div>
+                            <div class="product-rating">
+                                <div class="rating-stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <span class="rating-count">(85)</span>
+                            </div>
+                            <div class="product-actions">
+                                <button class="btn add-to-cart-btn add-to-cart" data-product="الصياد إير فلاي">أضف للسلة</button>
+                                <div class="view-360-btn" data-product="2">
+                                    <i class="fas fa-360-degrees"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="product-card" data-category="أحذية رياضية يومية" data-color="orange" data-sizes="40,41,42,43,44,45">
+                        <div class="product-image">
+                            <img src="images/products/Copper Blaze.jpeg" alt="الصياد كلاسيك" loading="lazy">
+                            <div class="product-badge">الأكثر مبيعًا</div>
+                            <div class="product-quick-actions">
+                                <div class="quick-action-btn wishlist-btn" title="إضافة لقائمة الأمنيات">
+                                    <i class="far fa-heart"></i>
+                                </div>
+                                <div class="quick-action-btn compare-btn" title="إضافة للمقارنة">
+                                    <i class="fas fa-exchange-alt"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">الصياد كلاسيك</h3>
+                            <div class="product-price">
+                                <span class="current-price">499 ج.م</span>
+                                <span class="old-price">649 ج.م</span>
+                            </div>
+                            <div class="product-rating">
+                                <div class="rating-stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="far fa-star"></i>
+                                </div>
+                                <span class="rating-count">(210)</span>
+                            </div>
+                            <div class="product-actions">
+                                <button class="btn add-to-cart-btn add-to-cart" data-product="الصياد كلاسيك">أضف للسلة</button>
+                                <div class="view-360-btn" data-product="3">
+                                    <i class="fas fa-360-degrees"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="product-card" data-category="أحذية الجري" data-color="green" data-sizes="40,41,42,43,44">
+                        <div class="product-image">
+                            <img src="images/products/Forest Emerald.jpeg" alt="الصياد ألترا لايت" loading="lazy">
+                            <div class="product-quick-actions">
+                                <div class="quick-action-btn wishlist-btn" title="إضافة لقائمة الأمنيات">
+                                    <i class="far fa-heart"></i>
+                                </div>
+                                <div class="quick-action-btn compare-btn" title="إضافة للمقارنة">
+                                    <i class="fas fa-exchange-alt"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">الصياد ألترا لايت</h3>
+                            <div class="product-price">
+                                <span class="current-price">749 ج.م</span>
+                                <span class="old-price">999 ج.م</span>
+                            </div>
+                            <div class="product-rating">
+                                <div class="rating-stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star-half-alt"></i>
+                                </div>
+                                <span class="rating-count">(95)</span>
+                            </div>
+                            <div class="product-actions">
+                                <button class="btn add-to-cart-btn add-to-cart" data-product="الصياد ألترا لايت">أضف للسلة</button>
+                                <div class="view-360-btn" data-product="4">
+                                    <i class="fas fa-360-degrees"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="product-card" data-category="أحذية كرة السلة" data-color="blue" data-sizes="41,42,43,44,45">
+                        <div class="product-image">
+                            <img src="images/products/Deep Ocean.jpeg" alt="الصياد برو ماكس" loading="lazy">
+                            <div class="product-badge">خصم 30%</div>
+                            <div class="product-quick-actions">
+                                <div class="quick-action-btn wishlist-btn" title="إضافة لقائمة الأمنيات">
+                                    <i class="far fa-heart"></i>
+                                </div>
+                                <div class="quick-action-btn compare-btn" title="إضافة للمقارنة">
+                                    <i class="fas fa-exchange-alt"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">الصياد برو ماكس</h3>
+                            <div class="product-price">
+                                <span class="current-price">899 ج.م</span>
+                                <span class="old-price">1299 ج.م</span>
+                            </div>
+                            <div class="product-rating">
+                                <div class="rating-stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <span class="rating-count">(150)</span>
+                            </div>
+                            <div class="product-actions">
+                                <button class="btn add-to-cart-btn add-to-cart" data-product="الصياد برو ماكس">أضف للسلة</button>
+                                <div class="view-360-btn" data-product="5">
+                                    <i class="fas fa-360-degrees"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="product-card" data-category="أحذية الجري" data-color="green" data-sizes="40,41,42,43,44">
+                        <div class="product-image">
+                            <img src="images/products/Neo Green.jpeg" alt="الصياد سبورت X2" loading="lazy">
+                            <div class="product-quick-actions">
+                                <div class="quick-action-btn wishlist-btn" title="إضافة لقائمة الأمنيات">
+                                    <i class="far fa-heart"></i>
+                                </div>
+                                <div class="quick-action-btn compare-btn" title="إضافة للمقارنة">
+                                    <i class="fas fa-exchange-alt"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">الصياد سبورت X2</h3>
+                            <div class="product-price">
+                                <span class="current-price">649 ج.م</span>
+                                <span class="old-price">849 ج.م</span>
+                            </div>
+                            <div class="product-rating">
+                                <div class="rating-stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star-half-alt"></i>
+                                    <i class="far fa-star"></i>
+                                </div>
+                                <span class="rating-count">(75)</span>
+                            </div>
+                            <div class="product-actions">
+                                <button class="btn add-to-cart-btn add-to-cart" data-product="الصياد سبورت X2">أضف للسلة</button>
+                                <div class="view-360-btn" data-product="1">
+                                    <i class="fas fa-360-degrees"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="product-card" data-category="أحذية كرة القدم" data-color="red" data-sizes="40,41,42,43,44,45">
+                        <div class="product-image">
+                            <img src="images/products/Crimson Fade.jpeg" alt="الصياد إير فلاي برو" loading="lazy">
+                            <div class="product-badge">جديد</div>
+                            <div class="product-quick-actions">
+                                <div class="quick-action-btn wishlist-btn" title="إضافة لقائمة الأمنيات">
+                                    <i class="far fa-heart"></i>
+                                </div>
+                                <div class="quick-action-btn compare-btn" title="إضافة للمقارنة">
+                                    <i class="fas fa-exchange-alt"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">الصياد إير فلاي برو</h3>
+                            <div class="product-price">
+                                <span class="current-price">799 ج.م</span>
+                                <span class="old-price">999 ج.م</span>
+                            </div>
+                            <div class="product-rating">
+                                <div class="rating-stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="far fa-star"></i>
+                                </div>
+                                <span class="rating-count">(45)</span>
+                            </div>
+                            <div class="product-actions">
+                                <button class="btn add-to-cart-btn add-to-cart" data-product="الصياد إير فلاي برو">أضف للسلة</button>
+                                <div class="view-360-btn" data-product="2">
+                                    <i class="fas fa-360-degrees"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="product-card" data-category="أحذية رياضية يومية" data-color="violet" data-sizes="40,41,42,43,44">
+                        <div class="product-image">
+                            <img src="images/products/Violet Storm.jpeg" alt="الصياد كلاسيك بلس" loading="lazy">
+                            <div class="product-quick-actions">
+                                <div class="quick-action-btn wishlist-btn" title="إضافة لقائمة الأمنيات">
+                                    <i class="far fa-heart"></i>
+                                </div>
+                                <div class="quick-action-btn compare-btn" title="إضافة للمقارنة">
+                                    <i class="fas fa-exchange-alt"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">الصياد كلاسيك بلس</h3>
+                            <div class="product-price">
+                                <span class="current-price">549 ج.م</span>
+                                <span class="old-price">699 ج.م</span>
+                            </div>
+                            <div class="product-rating">
+                                <div class="rating-stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star-half-alt"></i>
+                                </div>
+                                <span class="rating-count">(180)</span>
+                            </div>
+                            <div class="product-actions">
+                                <button class="btn add-to-cart-btn add-to-cart" data-product="الصياد كلاسيك بلس">أضف للسلة</button>
+                                <div class="view-360-btn" data-product="3">
+                                    <i class="fas fa-360-degrees"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="product-card" data-category="أحذية رياضية يومية" data-color="blue" data-sizes="40,41,42,43,44,45">
+                        <div class="product-image">
+                            <img src="images/products/Glacier Mint.jpeg" alt="الصياد جلاسير منت" loading="lazy">
+                            <div class="product-quick-actions">
+                                <div class="quick-action-btn wishlist-btn" title="إضافة لقائمة الأمنيات">
+                                    <i class="far fa-heart"></i>
+                                </div>
+                                <div class="quick-action-btn compare-btn" title="إضافة للمقارنة">
+                                    <i class="fas fa-exchange-alt"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">الصياد جلاسير منت</h3>
+                            <div class="product-price">
+                                <span class="current-price">699 ج.م</span>
+                                <span class="old-price">899 ج.م</span>
+                            </div>
+                            <div class="product-rating">
+                                <div class="rating-stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <span class="rating-count">(92)</span>
+                            </div>
+                            <div class="product-actions">
+                                <button class="btn add-to-cart-btn add-to-cart" data-product="الصياد جلاسير منت">أضف للسلة</button>
+                                <div class="view-360-btn" data-product="4">
+                                    <i class="fas fa-360-degrees"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="product-card" data-category="أحذية الجري" data-color="violet" data-sizes="40,41,42,43,44">
+                        <div class="product-image">
+                            <img src="images/products/Lavender Mist.jpeg" alt="الصياد لافندر ميست" loading="lazy">
+                            <div class="product-badge">عرض خاص</div>
+                            <div class="product-quick-actions">
+                                <div class="quick-action-btn wishlist-btn" title="إضافة لقائمة الأمنيات">
+                                    <i class="far fa-heart"></i>
+                                </div>
+                                <div class="quick-action-btn compare-btn" title="إضافة للمقارنة">
+                                    <i class="fas fa-exchange-alt"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">الصياد لافندر ميست</h3>
+                            <div class="product-price">
+                                <span class="current-price">599 ج.م</span>
+                                <span class="old-price">799 ج.م</span>
+                            </div>
+                            <div class="product-rating">
+                                <div class="rating-stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="far fa-star"></i>
+                                </div>
+                                <span class="rating-count">(68)</span>
+                            </div>
+                            <div class="product-actions">
+                                <button class="btn add-to-cart-btn add-to-cart" data-product="الصياد لافندر ميست">أضف للسلة</button>
+                                <div class="view-360-btn" data-product="5">
+                                    <i class="fas fa-360-degrees"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="product-card" data-category="أحذية كرة القدم" data-color="orange" data-sizes="41,42,43,44,45">
+                        <div class="product-image">
+                            <img src="images/products/Solar Yellow.jpeg" alt="الصياد سولار يلو" loading="lazy">
+                            <div class="product-badge">محدود</div>
+                            <div class="product-quick-actions">
+                                <div class="quick-action-btn wishlist-btn" title="إضافة لقائمة الأمنيات">
+                                    <i class="far fa-heart"></i>
+                                </div>
+                                <div class="quick-action-btn compare-btn" title="إضافة للمقارنة">
+                                    <i class="fas fa-exchange-alt"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">الصياد سولار يلو</h3>
+                            <div class="product-price">
+                                <span class="current-price">849 ج.م</span>
+                                <span class="old-price">1099 ج.م</span>
+                            </div>
+                            <div class="product-rating">
+                                <div class="rating-stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star-half-alt"></i>
+                                </div>
+                                <span class="rating-count">(134)</span>
+                            </div>
+                            <div class="product-actions">
+                                <button class="btn add-to-cart-btn add-to-cart" data-product="الصياد سولار يلو">أضف للسلة</button>
+                                <div class="view-360-btn" data-product="6">
+                                    <i class="fas fa-360-degrees"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="product-card" data-category="أحذية الجري" data-color="blue" data-sizes="40,41,42,43,44,45">
+                        <div class="product-image">
+                            <img src="images/products/blue.jpeg" alt="الصياد بلو سبيد" loading="lazy">
+                            <div class="product-quick-actions">
+                                <div class="quick-action-btn wishlist-btn" title="إضافة لقائمة الأمنيات">
+                                    <i class="far fa-heart"></i>
+                                </div>
+                                <div class="quick-action-btn compare-btn" title="إضافة للمقارنة">
+                                    <i class="fas fa-exchange-alt"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">الصياد بلو سبيد</h3>
+                            <div class="product-price">
+                                <span class="current-price">749 ج.م</span>
+                                <span class="old-price">949 ج.م</span>
+                            </div>
+                            <div class="product-rating">
+                                <div class="rating-stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <span class="rating-count">(156)</span>
+                            </div>
+                            <div class="product-actions">
+                                <button class="btn add-to-cart-btn add-to-cart" data-product="الصياد بلو سبيد">أضف للسلة</button>
+                                <div class="view-360-btn" data-product="7">
+                                    <i class="fas fa-360-degrees"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="product-card" data-category="أحذية كرة السلة" data-color="orange" data-sizes="41,42,43,44,45">
+                        <div class="product-image">
+                            <img src="images/products/Copper Blaze 2.jpeg" alt="الصياد كوبر بليز برو" loading="lazy">
+                            <div class="product-badge">جديد</div>
+                            <div class="product-quick-actions">
+                                <div class="quick-action-btn wishlist-btn" title="إضافة لقائمة الأمنيات">
+                                    <i class="far fa-heart"></i>
+                                </div>
+                                <div class="quick-action-btn compare-btn" title="إضافة للمقارنة">
+                                    <i class="fas fa-exchange-alt"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">الصياد كوبر بليز برو</h3>
+                            <div class="product-price">
+                                <span class="current-price">899 ج.م</span>
+                                <span class="old-price">1199 ج.م</span>
+                            </div>
+                            <div class="product-rating">
+                                <div class="rating-stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star-half-alt"></i>
+                                </div>
+                                <span class="rating-count">(88)</span>
+                            </div>
+                            <div class="product-actions">
+                                <button class="btn add-to-cart-btn add-to-cart" data-product="الصياد كوبر بليز برو">أضف للسلة</button>
+                                <div class="view-360-btn" data-product="8">
+                                    <i class="fas fa-360-degrees"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="product-card" data-category="أحذية رياضية يومية" data-color="green" data-sizes="40,41,42,43,44">
+                        <div class="product-image">
+                            <img src="images/products/Forest Emerald 2.jpeg" alt="الصياد فورست إميرالد" loading="lazy">
+                            <div class="product-quick-actions">
+                                <div class="quick-action-btn wishlist-btn" title="إضافة لقائمة الأمنيات">
+                                    <i class="far fa-heart"></i>
+                                </div>
+                                <div class="quick-action-btn compare-btn" title="إضافة للمقارنة">
+                                    <i class="fas fa-exchange-alt"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">الصياد فورست إميرالد</h3>
+                            <div class="product-price">
+                                <span class="current-price">649 ج.م</span>
+                                <span class="old-price">849 ج.م</span>
+                            </div>
+                            <div class="product-rating">
+                                <div class="rating-stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="far fa-star"></i>
+                                </div>
+                                <span class="rating-count">(103)</span>
+                            </div>
+                            <div class="product-actions">
+                                <button class="btn add-to-cart-btn add-to-cart" data-product="الصياد فورست إميرالد">أضف للسلة</button>
+                                <div class="view-360-btn" data-product="1">
+                                    <i class="fas fa-360-degrees"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="product-card" data-category="أحذية كرة القدم" data-color="red" data-sizes="40,41,42,43,44,45">
+                        <div class="product-image">
+                            <img src="images/products/Crimson Fade 2.jpeg" alt="الصياد كريمسون فايد" loading="lazy">
+                            <div class="product-badge">الأكثر مبيعًا</div>
+                            <div class="product-quick-actions">
+                                <div class="quick-action-btn wishlist-btn" title="إضافة لقائمة الأمنيات">
+                                    <i class="far fa-heart"></i>
+                                </div>
+                                <div class="quick-action-btn compare-btn" title="إضافة للمقارنة">
+                                    <i class="fas fa-exchange-alt"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">الصياد كريمسون فايد</h3>
+                            <div class="product-price">
+                                <span class="current-price">799 ج.م</span>
+                                <span class="old-price">999 ج.م</span>
+                            </div>
+                            <div class="product-rating">
+                                <div class="rating-stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <span class="rating-count">(189)</span>
+                            </div>
+                            <div class="product-actions">
+                                <button class="btn add-to-cart-btn add-to-cart" data-product="الصياد كريمسون فايد">أضف للسلة</button>
+                                <div class="view-360-btn" data-product="2">
+                                    <i class="fas fa-360-degrees"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="product-card" data-category="أحذية كرة السلة" data-color="blue" data-sizes="41,42,43,44,45">
+                        <div class="product-image">
+                            <img src="images/products/Deep Ocean 2.jpeg" alt="الصياد ديب أوشن" loading="lazy">
+                            <div class="product-quick-actions">
+                                <div class="quick-action-btn wishlist-btn" title="إضافة لقائمة الأمنيات">
+                                    <i class="far fa-heart"></i>
+                                </div>
+                                <div class="quick-action-btn compare-btn" title="إضافة للمقارنة">
+                                    <i class="fas fa-exchange-alt"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">الصياد ديب أوشن</h3>
+                            <div class="product-price">
+                                <span class="current-price">949 ج.م</span>
+                                <span class="old-price">1299 ج.م</span>
+                            </div>
+                            <div class="product-rating">
+                                <div class="rating-stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star-half-alt"></i>
+                                </div>
+                                <span class="rating-count">(142)</span>
+                            </div>
+                            <div class="product-actions">
+                                <button class="btn add-to-cart-btn add-to-cart" data-product="الصياد ديب أوشن">أضف للسلة</button>
+                                <div class="view-360-btn" data-product="3">
+                                    <i class="fas fa-360-degrees"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                </div>
+            </div>
+            
+            <!-- الترقيم -->
+            <div class="pagination">
+                <div class="page-item active">1</div>
+                <div class="page-item">2</div>
+                <div class="page-item">3</div>
+                <div class="page-item">4</div>
+                <div class="page-item">
+                    <i class="fas fa-chevron-left"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- مودال عرض 360 درجة -->
+    <div class="modal" id="product360Modal">
+        <div class="modal-content">
+            <div class="close-modal">
+                <i class="fas fa-times"></i>
+            </div>
+            <div class="product-360-view">
+                <img src="images/products/product 1.png" alt="عرض 360 درجة" id="view360Image">
+                <div class="view-controls">
+                    <div class="view-control" id="rotateLeft">
+                        <i class="fas fa-arrow-left"></i>
+                    </div>
+                    <div class="view-control" id="rotateRight">
+                        <i class="fas fa-arrow-right"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- إشعار إضافة المنتج للسلة -->
+    <div class="notification" id="cartNotification">
+        تمت إضافة المنتج إلى السلة بنجاح!
+    </div>
+
+    <!-- تحميل الهيدر والفوتر -->
+    <script src="js/header-footer-interactions.js"></script>
+    <script src="js/main.js"></script>
+    <script>
+        // سكريبت خاص بصفحة المنتجات
+        document.addEventListener('DOMContentLoaded', function() {
+            // === وظائف التابات ===
+            const filterTabs = document.querySelectorAll('.filter-tab');
+            const filterTabContents = document.querySelectorAll('.filter-tab-content');
+            
+            filterTabs.forEach(tab => {
+                tab.addEventListener('click', function() {
+                    const tabName = this.getAttribute('data-tab');
+                    
+                    // إزالة الحالة النشطة من جميع التابات
+                    filterTabs.forEach(t => {
+                        t.classList.remove('active');
+                        t.setAttribute('aria-selected', 'false');
+                    });
+                    filterTabContents.forEach(content => content.classList.remove('active'));
+                    
+                    // تفعيل التاب المحدد
+                    this.classList.add('active');
+                    this.setAttribute('aria-selected', 'true');
+                    document.querySelector(`[data-content="${tabName}"]`).classList.add('active');
+                });
+            });
+            
+            // تبديل حالة فلاتر التصفية
+            const filterTitles = document.querySelectorAll('.filter-group-title');
+            filterTitles.forEach(title => {
+                title.addEventListener('click', function() {
+                    const options = this.nextElementSibling;
+                    options.style.display = options.style.display === 'none' ? 'flex' : 'none';
+                    this.querySelector('i').classList.toggle('fa-chevron-up');
+                    this.querySelector('i').classList.toggle('fa-chevron-down');
+                });
+            });
+            
+            // اختيار اللون
+            const colorOptions = document.querySelectorAll('.color-option');
+            colorOptions.forEach(option => {
+                option.addEventListener('click', function() {
+                    // إذا كان اللون محدداً بالفعل، قم بإلغاء التحديد
+                    if (this.classList.contains('active')) {
+                        this.classList.remove('active');
+                    } else {
+                        // إزالة التحديد من جميع الألوان واختيار اللون الحالي
+                        colorOptions.forEach(opt => opt.classList.remove('active'));
+                        this.classList.add('active');
+                    }
+                });
+            });
+            
+            // سلايدر نطاق السعر
+            const priceRange = document.getElementById('priceRange');
+            const minPrice = document.getElementById('minPrice');
+            const maxPrice = document.getElementById('maxPrice');
+            
+            priceRange.addEventListener('input', function() {
+                maxPrice.value = this.value;
+            });
+            
+            minPrice.addEventListener('input', function() {
+                if (parseInt(this.value) > parseInt(maxPrice.value)) {
+                    this.value = maxPrice.value;
+                }
+            });
+            
+            maxPrice.addEventListener('input', function() {
+                if (parseInt(this.value) < parseInt(minPrice.value)) {
+                    this.value = minPrice.value;
+                }
+                priceRange.value = this.value;
+            });
+            
+            // عرض 360 درجة
+            const view360Btns = document.querySelectorAll('.view-360-btn');
+            const modal = document.getElementById('product360Modal');
+            const closeModal = document.querySelector('.close-modal');
+            const view360Image = document.getElementById('view360Image');
+            
+            view360Btns.forEach(btn => {
+                btn.addEventListener('click', function() {
+                    const productId = this.getAttribute('data-product');
+                    // استخدام المسارات الصحيحة
+                    const imageExtensions = ['png', 'jpg', 'jpeg'];
+                    let imagePath = `images/products/product ${productId}.png`;
+                    view360Image.src = imagePath;
+                    modal.style.display = 'flex';
+                });
+            });
+            
+            closeModal.addEventListener('click', function() {
+                modal.style.display = 'none';
+            });
+            
+            window.addEventListener('click', function(event) {
+                if (event.target === modal) {
+                    modal.style.display = 'none';
+                }
+            });
+            
+            // التحكم في عرض 360 درجة
+            const rotateLeft = document.getElementById('rotateLeft');
+            const rotateRight = document.getElementById('rotateRight');
+            let currentAngle = 0;
+            
+            rotateLeft.addEventListener('click', function() {
+                currentAngle -= 45;
+                view360Image.style.transform = `rotateY(${currentAngle}deg)`;
+            });
+            
+            rotateRight.addEventListener('click', function() {
+                currentAngle += 45;
+                view360Image.style.transform = `rotateY(${currentAngle}deg)`;
+            });
+            
+            // --- وظائف التصفية ---
+            const applyFilterBtn = document.getElementById('applyFiltersBtn');
+            const resetFilterBtn = document.getElementById('resetFiltersBtn');
+            const productCards = document.querySelectorAll('.product-card');
+            const categoryCheckboxes = document.querySelectorAll('.category-filter');
+            
+            // تطبيق الفلاتر (مع خيار إخفاء الإشعار)
+            function applyFilters(showNotif = false) {
+                const selectedCategories = [];
+                const selectedSizes = [];
+                const selectedRatings = [];
+                const selectedSpecials = [];
+                let minPriceValue = parseInt(minPrice.value);
+                let maxPriceValue = parseInt(maxPrice.value);
+                
+                // الحصول على اللون المختار
+                const activeColor = document.querySelector('.color-option.active');
+                const selectedColor = activeColor ? activeColor.getAttribute('data-color') : null;
+                
+                // جمع الفئات المختارة
+                const categoryFilters = document.querySelectorAll('.category-filter');
+                let showAllCategories = false;
+                categoryFilters.forEach(checkbox => {
+                    const labelText = checkbox.parentElement.textContent.trim();
+                    if (checkbox.checked) {
+                        if (labelText === 'الكل') {
+                            showAllCategories = true;
+                        } else {
+                            selectedCategories.push(labelText);
+                        }
+                    }
+                });
+                
+                // جمع المقاسات المختارة
+                const sizeFilters = document.querySelectorAll('.size-filter');
+                sizeFilters.forEach(checkbox => {
+                    if (checkbox.checked) {
+                        selectedSizes.push(checkbox.parentElement.textContent.trim());
+                    }
+                });
+                
+                // جمع التقييمات المختارة
+                const ratingFilters = document.querySelectorAll('.rating-filter');
+                ratingFilters.forEach(checkbox => {
+                    if (checkbox.checked) {
+                        selectedRatings.push(parseInt(checkbox.getAttribute('data-rating')));
+                    }
+                });
+                
+                // جمع العروض الخاصة المختارة
+                const specialFilters = document.querySelectorAll('.special-filter');
+                specialFilters.forEach(checkbox => {
+                    if (checkbox.checked) {
+                        selectedSpecials.push(checkbox.getAttribute('data-special'));
+                    }
+                });
+                
+                // الحصول على طريقة الترتيب
+                const sortOption = document.querySelector('input[name="sort"]:checked');
+                const sortValue = sortOption ? sortOption.value : 'newest';
+                
+                // تطبيق الفلاتر على المنتجات
+                let visibleProducts = [];
+                productCards.forEach(card => {
+                    const price = parseInt(card.querySelector('.current-price').textContent.replace(/[^\d]/g, ''));
+                    const productCategory = card.getAttribute('data-category');
+                    const productColor = card.getAttribute('data-color');
+                    const productSizes = card.getAttribute('data-sizes') ? card.getAttribute('data-sizes').split(',') : [];
+                    
+                    // حساب التقييم
+                    const fullStars = card.querySelectorAll('.rating-stars .fa-star:not(.fa-star-half-alt)').length;
+                    const halfStars = card.querySelectorAll('.rating-stars .fa-star-half-alt').length;
+                    const rating = fullStars + (halfStars * 0.5);
+                    
+                    // الحصول على badge للعروض الخاصة
+                    const badge = card.querySelector('.product-badge');
+                    const badgeText = badge ? badge.textContent.trim() : '';
+                    
+                    let shouldShow = true;
+                    
+                    // فلتر السعر
+                    if (price < minPriceValue || price > maxPriceValue) {
+                        shouldShow = false;
+                    }
+                    
+                    // فلتر الفئة
+                    if (!showAllCategories && selectedCategories.length > 0) {
+                        if (!selectedCategories.includes(productCategory)) {
+                            shouldShow = false;
+                        }
+                    }
+                    
+                    // فلتر اللون
+                    if (selectedColor && productColor !== selectedColor) {
+                        shouldShow = false;
+                    }
+                    
+                    // فلتر المقاس
+                    if (selectedSizes.length > 0) {
+                        const hasMatchingSize = selectedSizes.some(size => productSizes.includes(size));
+                        if (!hasMatchingSize) {
+                            shouldShow = false;
+                        }
+                    }
+                    
+                    // فلتر التقييم
+                    if (selectedRatings.length > 0) {
+                        const meetsRating = selectedRatings.some(minRating => rating >= minRating);
+                        if (!meetsRating) {
+                            shouldShow = false;
+                        }
+                    }
+                    
+                    // فلتر العروض الخاصة
+                    if (selectedSpecials.length > 0) {
+                        let meetsSpecial = false;
+                        selectedSpecials.forEach(special => {
+                            if (special === 'new' && badgeText.includes('جديد')) meetsSpecial = true;
+                            if (special === 'sale' && (badgeText.includes('خصم') || badgeText.includes('عرض'))) meetsSpecial = true;
+                            if (special === 'bestseller' && badgeText.includes('مبيعًا')) meetsSpecial = true;
+                            if (special === 'limited' && badgeText.includes('محدود')) meetsSpecial = true;
+                        });
+                        if (!meetsSpecial) {
+                            shouldShow = false;
+                        }
+                    }
+                    
+                    // عرض/إخفاء المنتج
+                    if (shouldShow) {
+                        card.style.display = 'block';
+                        visibleProducts.push({ card, price, rating });
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+                
+                // ترتيب المنتجات المرئية
+                if (visibleProducts.length > 0) {
+                    const productsGrid = document.querySelector('.products-grid');
+                    visibleProducts.sort((a, b) => {
+                        switch(sortValue) {
+                            case 'price-low':
+                                return a.price - b.price;
+                            case 'price-high':
+                                return b.price - a.price;
+                            case 'popular':
+                                return b.rating - a.rating;
+                            default: // newest
+                                return 0;
+                        }
+                    });
+                    
+                    // إعادة ترتيب DOM
+                    visibleProducts.forEach(({card}) => {
+                        productsGrid.appendChild(card);
+                        card.style.animation = 'fadeIn 0.5s ease';
+                    });
+                }
+                
+                // عرض عدد المنتجات المتاحة
+                updateProductCount(visibleProducts.length);
+                
+                if (showNotif) {
+                    showNotification(`تم العثور على ${visibleProducts.length} منتج!`);
+                }
+            }
+            
+            // تحديث عدد المنتجات
+            function updateProductCount(count) {
+                const existingCount = document.querySelector('.product-count');
+                const productsGrid = document.querySelector('.products-grid');
+                
+                if (existingCount) {
+                    existingCount.textContent = `عرض ${count} من ${productCards.length} منتج`;
+                }
+                
+                // إضافة/إزالة رسالة "لا توجد منتجات"
+                let noProductsMsg = document.querySelector('.no-products-message');
+                
+                if (count === 0) {
+                    if (!noProductsMsg) {
+                        noProductsMsg = document.createElement('div');
+                        noProductsMsg.className = 'no-products-message';
+                        noProductsMsg.innerHTML = `
+                            <div style="text-align: center; padding: 60px 20px; color: var(--text-secondary);">
+                                <i class="fas fa-search" style="font-size: 4rem; color: var(--accent-color); margin-bottom: 20px;"></i>
+                                <h3 style="color: var(--text-primary); margin-bottom: 10px;">لا توجد منتجات تطابق الفلتر</h3>
+                                <p>جرب تغيير معايير البحث أو إعادة ضبط الفلاتر</p>
+                                <button class="btn" onclick="document.getElementById('resetFiltersBtn').click()" style="margin-top: 20px;">
+                                    <i class="fas fa-redo"></i> إعادة ضبط الفلاتر
+                                </button>
+                            </div>
+                        `;
+                        productsGrid.parentElement.insertBefore(noProductsMsg, productsGrid.nextSibling);
+                    }
+                    noProductsMsg.style.display = 'block';
+                } else {
+                    if (noProductsMsg) {
+                        noProductsMsg.style.display = 'none';
+                    }
+                }
+            }
+            
+            // إعادة ضبط الفلاتر
+            function resetFilters() {
+                // إعادة ضبط فلاتر الفئات
+                categoryCheckboxes.forEach(checkbox => {
+                    if (checkbox.parentElement.textContent.trim() === 'الكل') {
+                        checkbox.checked = true;
+                    } else {
+                        checkbox.checked = false;
+                    }
+                });
+                
+                // إعادة ضبط فلاتر المقاسات
+                const sizeFilters = document.querySelectorAll('.size-filter');
+                sizeFilters.forEach(checkbox => {
+                    checkbox.checked = false;
+                });
+                
+                // إعادة ضبط فلاتر التقييم
+                const ratingFilters = document.querySelectorAll('.rating-filter');
+                ratingFilters.forEach(checkbox => {
+                    checkbox.checked = false;
+                });
+                
+                // إعادة ضبط فلاتر العروض الخاصة
+                const specialFilters = document.querySelectorAll('.special-filter');
+                specialFilters.forEach(checkbox => {
+                    checkbox.checked = false;
+                });
+                
+                // إعادة ضبط خيار التوفر
+                const availabilityFilters = document.querySelectorAll('.availability-filter');
+                availabilityFilters.forEach(checkbox => {
+                    if (checkbox.getAttribute('data-availability') === 'all') {
+                        checkbox.checked = true;
+                    } else {
+                        checkbox.checked = false;
+                    }
+                });
+                
+                // إعادة ضبط الترتيب
+                const sortOptions = document.querySelectorAll('input[name="sort"]');
+                sortOptions.forEach(radio => {
+                    if (radio.value === 'newest') {
+                        radio.checked = true;
+                    } else {
+                        radio.checked = false;
+                    }
+                });
+                
+                // إعادة ضبط اللون
+                colorOptions.forEach(opt => opt.classList.remove('active'));
+                // لا تختار أي لون افتراضياً
+                
+                // إعادة ضبط السعر
+                minPrice.value = 300;
+                maxPrice.value = 1500;
+                priceRange.value = 1500;
+                
+                // إظهار جميع المنتجات
+                productCards.forEach(card => {
+                    card.style.display = 'block';
+                    card.style.animation = 'fadeIn 0.5s ease';
+                });
+                
+                updateProductCount(productCards.length);
+                showNotification('تم إعادة ضبط الفلاتر!');
+            }
+            
+            // ✨ تطبيق الفلاتر تلقائياً عند التغيير
+            
+            // عند تغيير checkboxes
+            categoryCheckboxes.forEach(checkbox => {
+                checkbox.addEventListener('change', function() {
+                    const labelText = this.parentElement.textContent.trim();
+                    const allCategoryFilters = document.querySelectorAll('.category-filter');
+                    
+                    // إذا تم اختيار "الكل"، إلغاء تحديد الباقي
+                    if (labelText === 'الكل' && this.checked) {
+                        allCategoryFilters.forEach(cb => {
+                            if (cb !== this) {
+                                cb.checked = false;
+                            }
+                        });
+                    } else if (labelText !== 'الكل' && this.checked) {
+                        // إذا تم اختيار فئة معينة، إلغاء "الكل"
+                        allCategoryFilters[0].checked = false;
+                    }
+                    
+                    // التحقق من عدم وجود أي خيار محدد
+                    const anyChecked = Array.from(allCategoryFilters).some(cb => cb.checked);
+                    if (!anyChecked) {
+                        allCategoryFilters[0].checked = true; // تفعيل "الكل" افتراضياً
+                    }
+                    
+                    applyFilters(true);
+                });
+            });
+            
+            // عند تغيير المقاسات
+            const sizeCheckboxes = document.querySelectorAll('.size-filter');
+            sizeCheckboxes.forEach(checkbox => {
+                checkbox.addEventListener('change', function() {
+                    applyFilters(true);
+                });
+            });
+            
+            // عند تغيير التقييمات
+            const ratingCheckboxes = document.querySelectorAll('.rating-filter');
+            ratingCheckboxes.forEach(checkbox => {
+                checkbox.addEventListener('change', function() {
+                    applyFilters(true);
+                });
+            });
+            
+            // عند تغيير العروض الخاصة
+            const specialCheckboxes = document.querySelectorAll('.special-filter');
+            specialCheckboxes.forEach(checkbox => {
+                checkbox.addEventListener('change', function() {
+                    applyFilters(true);
+                });
+            });
+            
+            // عند تغيير خيارات الترتيب
+            const sortRadios = document.querySelectorAll('input[name="sort"]');
+            sortRadios.forEach(radio => {
+                radio.addEventListener('change', function() {
+                    applyFilters(true);
+                });
+            });
+            
+            // عند تغيير اللون
+            colorOptions.forEach(option => {
+                const originalClickHandler = option.onclick;
+                option.addEventListener('click', function() {
+                    setTimeout(() => applyFilters(true), 100);
+                });
+            });
+            
+            // عند تغيير نطاق السعر (slider)
+            priceRange.addEventListener('input', function() {
+                applyFilters(false);
+            });
+            
+            // عند تغيير الحد الأدنى للسعر
+            minPrice.addEventListener('change', function() {
+                applyFilters(true);
+            });
+            
+            // عند تغيير الحد الأقصى للسعر
+            maxPrice.addEventListener('change', function() {
+                applyFilters(true);
+            });
+            
+            // ربط الأزرار (للاستخدام اليدوي إذا لزم الأمر)
+            applyFilterBtn.addEventListener('click', () => applyFilters(true));
+            resetFilterBtn.addEventListener('click', resetFilters);
+            
+            // --- وظائف الترقيم ---
+            const pageItems = document.querySelectorAll('.page-item');
+            let currentPage = 1;
+            const productsPerPage = 8;
+            
+            function showPage(pageNum) {
+                // الحصول على المنتجات المرئية فقط (بعد تطبيق الفلاتر)
+                const visibleProducts = Array.from(productCards).filter(card => {
+                    return card.style.display !== 'none';
+                });
+                
+                const startIndex = (pageNum - 1) * productsPerPage;
+                const endIndex = startIndex + productsPerPage;
+                
+                // إخفاء جميع المنتجات أولاً
+                visibleProducts.forEach(card => card.style.display = 'none');
+                
+                // عرض المنتجات في الصفحة الحالية
+                visibleProducts.slice(startIndex, endIndex).forEach(card => {
+                    card.style.display = 'block';
+                    card.style.animation = 'fadeIn 0.5s ease';
+                });
+                
+                // تحديث عرض أزرار الترقيم
+                const totalPages = Math.ceil(visibleProducts.length / productsPerPage);
+                pageItems.forEach((item, idx) => {
+                    if (!item.querySelector('i')) { // ليس زر السهم
+                        const pageNumber = parseInt(item.textContent);
+                        item.style.display = pageNumber <= totalPages ? 'flex' : 'none';
+                    }
+                });
+                
+                // إخفاء زر السهم إذا كنا في الصفحة الأخيرة
+                const arrowBtn = document.querySelector('.page-item i')?.parentElement;
+                if (arrowBtn) {
+                    arrowBtn.style.display = currentPage < totalPages ? 'flex' : 'none';
+                }
+                
+                // التمرير للأعلى
+                window.scrollTo({
+                    top: document.querySelector('.shop-section').offsetTop - 100,
+                    behavior: 'smooth'
+                });
+            }
+            
+            // معالجة النقر على الصفحات
+            pageItems.forEach((item, index) => {
+                item.addEventListener('click', function() {
+                    // تجاهل زر السهم
+                    if (this.querySelector('i')) {
+                        const visibleProducts = Array.from(productCards).filter(card => card.style.display !== 'none');
+                        const totalPages = Math.ceil(visibleProducts.length / productsPerPage);
+                        if (currentPage < totalPages) {
+                            currentPage++;
+                            showPage(currentPage);
+                            pageItems.forEach(page => page.classList.remove('active'));
+                            if (pageItems[currentPage - 1]) {
+                                pageItems[currentPage - 1].classList.add('active');
+                            }
+                        }
+                        return;
+                    }
+                    
+                    const pageNum = parseInt(this.textContent);
+                    if (!isNaN(pageNum)) {
+                        currentPage = pageNum;
+                        showPage(pageNum);
+                        pageItems.forEach(page => page.classList.remove('active'));
+                        this.classList.add('active');
+                    }
+                });
+            });
+            
+            // عرض جميع المنتجات عند التحميل (بدون pagination)
+            // showPage(1) - معطل للسماح للفلاتر بالتحكم
+            
+            // وظيفة الإشعارات
+            function showNotification(message) {
+                const notification = document.getElementById('cartNotification');
+                notification.textContent = message;
+                notification.style.display = 'block';
+                notification.style.animation = 'slideInRight 0.3s ease';
+                
+                setTimeout(() => {
+                    notification.style.animation = 'slideOutRight 0.3s ease';
+                    setTimeout(() => {
+                        notification.style.display = 'none';
+                    }, 300);
+                }, 2000);
+            }
+            
+            // شريط التقدم عند التمرير
+            const scrollProgress = document.createElement('div');
+            scrollProgress.className = 'scroll-progress';
+            document.body.appendChild(scrollProgress);
+            
+            window.addEventListener('scroll', () => {
+                const windowHeight = window.innerHeight;
+                const documentHeight = document.documentElement.scrollHeight;
+                const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+                const scrollPercent = (scrollTop / (documentHeight - windowHeight)) * 100;
+                scrollProgress.style.width = scrollPercent + '%';
+                
+                // إظهار زر العودة للأعلى
+                const backToTop = document.querySelector('.back-to-top');
+                if (scrollTop > 300) {
+                    backToTop.classList.add('visible');
+                } else {
+                    backToTop.classList.remove('visible');
+                }
+            });
+            
+            // وظيفة زر العودة للأعلى
+            const backToTop = document.querySelector('.back-to-top');
+            if (backToTop) {
+                backToTop.addEventListener('click', () => {
+                    window.scrollTo({
+                        top: 0,
+                        behavior: 'smooth'
+                    });
+                });
+            }
+        });
+    </script>
+    
+    <!-- الفوتر الموحد -->
+<footer role="contentinfo" aria-label="معلومات الفوتر" class="footer">
+    <!-- قسم المعلومات الرئيسية -->
+    <div class="footer-main">
+        <div class="container">
+            <div class="footer-container">
+                <!-- معلومات الشركة -->
+                <div class="footer-about">
+                    <a href="index.html" class="footer-logo" aria-label="الصفحة الرئيسية">
+                        <img src="images/logos/logo.png" alt="شعار الصياد" width="40" height="40" loading="lazy">
+                        <span>الصياد</span>
+                    </a>
+                    <p class="footer-desc">علامة مصرية رائدة في صناعة الأحذية الرياضية العصرية بجودة عالمية وأسعار مناسبة.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="فيسبوك"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+                        <a href="#" aria-label="إنستجرام"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+                        <a href="#" aria-label="تويتر"><i class="fab fa-twitter" aria-hidden="true"></i></a>
+                        <a href="#" aria-label="تيك توك"><i class="fab fa-tiktok" aria-hidden="true"></i></a>
+                    </div>
+                </div>
+                
+                <!-- روابط سريعة -->
+                <div class="footer-links-section">
+                    <h3 class="footer-title">روابط سريعة</h3>
+                    <ul class="footer-links">
+                        <li><a href="shop.html">تسوق الآن</a></li>
+                        <li><a href="about.html">من نحن</a></li>
+                        <li><a href="try-at-home.html">جرّب بنفسك</a></li>
+                        <li><a href="community.html">مجتمع الصياد</a></li>
+                    </ul>
+                </div>
+                
+                <!-- خدمة العملاء -->
+                <div class="footer-links-section">
+                    <h3 class="footer-title">خدمة العملاء</h3>
+                    <ul class="footer-links">
+                        <li><a href="contact.html">تواصل معنا</a></li>
+                        <li><a href="tracking.html">تتبع طلبك</a></li>
+                        <li><a href="privacy.html">سياسة الخصوصية</a></li>
+                        <li><a href="terms.html">الشروط والأحكام</a></li>
+                    </ul>
+                </div>
+                
+                <!-- معلومات الاتصال -->
+                <div class="footer-contact">
+                    <h3 class="footer-title">تواصل معنا</h3>
+                    <ul class="contact-info">
+                        <li>
+                            <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+                            المنصورة، مصر
+                        </li>
+                        <li>
+                            <i class="fas fa-phone" aria-hidden="true"></i>
+                            <a href="tel:+201017298001">01017298001</a>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope" aria-hidden="true"></i>
+                            <a href="mailto:amirabdallah999@gmail.com">amirabdallah999@gmail.com</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- الجزء السفلي من الفوتر -->
+    <div class="footer-bottom">
+        <div class="container">
+            <div class="footer-bottom-content">
+                <p class="copyright">&copy; 2025 امير الصياد للأحذية الرياضية. جميع الحقوق محفوظة.</p>
+                <div class="payment-methods-footer">
+                    <span>طرق الدفع المتاحة:</span>
+                    <div class="payment-icons">
+                        <i class="fab fa-cc-visa" aria-hidden="true" title="Visa"></i>
+                        <i class="fab fa-cc-mastercard" aria-hidden="true" title="Mastercard"></i>
+                        <i class="fas fa-money-bill-wave" aria-hidden="true" title="الدفع عند الاستلام"></i>
+                        <i class="fas fa-mobile-alt" aria-hidden="true" title="فودافون كاش"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<!-- زر العودة للأعلى -->
+<button id="back-to-top" class="back-to-top" aria-label="العودة إلى أعلى الصفحة">
+    <i class="fas fa-chevron-up" aria-hidden="true"></i>
+</button>
+    
+    <!-- تحميل المكونات -->
+    <script src="js/header-footer-interactions.js"></script>
+</body>
+</html>

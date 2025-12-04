@@ -1,0 +1,2422 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="إتمام عملية الشراء من متجر الصياد للأحذية الرياضية. أدخل بيانات الشحن واختر طريقة الدفع المناسبة لإكمال طلبك بسهولة وأمان.">
+    <meta name="keywords" content="إتمام الشراء, الدفع, الشحن, الصياد, أحذية رياضية, فودافون كاش, الدفع عند الاستلام">
+    <meta name="author" content="الصياد للأحذية الرياضية">
+    <meta name="robots" content="noindex, nofollow"> <!-- لا نريد فهرسة صفحة الدفع -->
+    <meta name="theme-color" content="#FF6600">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="إتمام الشراء - الصياد للأحذية الرياضية">
+    <meta property="og:description" content="إتمام عملية الشراء من متجر الصياد للأحذية الرياضية بسهولة وأمان">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="images/logos/logo.png">
+    <meta property="og:locale" content="ar_EG">
+    
+    <!-- Preconnect & Preload for Performance -->
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="images/logos/logo.png">
+    <link rel="apple-touch-icon" href="images/logos/logo.png">
+    
+    <title>إتمام الشراء - الصياد للأحذية الرياضية</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/header-footer.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <style>
+        /* تنسيقات خاصة بصفحة إتمام الشراء */
+        /* متغيرات الألوان المتناسقة مع بقية الصفحات */
+        :root {
+            --primary-color: #333333;
+            --primary-color-dark: #222222;
+            --accent-color: #FF6600;
+            --accent-color-dark: #E65C00;
+            --text-color: #FFFFFF;
+            --text-light: rgba(255, 255, 255, 0.7);
+            --light-gray: rgba(255, 255, 255, 0.1);
+            --light-bg: rgba(255, 255, 255, 0.05);
+            --border-color: rgba(255, 255, 255, 0.2);
+            --success-color: #4CAF50;
+            --danger-color: #F44336;
+            --warning-color: #FFC107;
+            --info-color: #2196F3;
+            --shadow-sm: 0 2px 5px rgba(0, 0, 0, 0.1);
+            --shadow-md: 0 5px 15px rgba(0, 0, 0, 0.15);
+            --shadow-lg: 0 10px 25px rgba(0, 0, 0, 0.2);
+            --border-radius-sm: 3px;
+            --border-radius: 5px;
+            --border-radius-lg: 10px;
+            --transition-speed: 0.3s;
+        }
+        
+        /* تنسيق علامة الحقل المطلوب */
+        .required-mark {
+            color: #FF5252;
+            margin-right: 3px;
+            font-weight: bold;
+        }
+        
+        /* تنسيق وصف القسم */
+        /* تنسيق الجسم */
+        body {
+            background-color: #121212;
+        }
+        
+        /* تنسيق وصف القسم */
+        .section-description {
+            color: rgba(255, 255, 255, 0.7);
+            margin-bottom: 20px;
+            font-size: 0.95rem;
+            line-height: 1.5;
+        }
+        .checkout-header {
+            background: linear-gradient(135deg, rgba(26, 26, 26, 0.9), rgba(255, 100, 0, 0.7)), url('images/products/product 4.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            padding: 70px 0;
+            text-align: center;
+            color: white;
+            margin-top: 0;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .checkout-header::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255, 100, 0, 0.1) 0%, transparent 70%);
+            animation: pulse 15s infinite;
+        }
+        
+        @keyframes pulse {
+            0%, 100% { transform: scale(1) rotate(0deg); }
+            50% { transform: scale(1.1) rotate(180deg); }
+        }
+        
+        .checkout-title {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+            font-weight: 800;
+            position: relative;
+            z-index: 1;
+            text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.3);
+            animation: fadeInDown 1s ease;
+        }
+        
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .checkout-description {
+            max-width: 700px;
+            margin: 0 auto 20px;
+            font-size: 1.1rem;
+            line-height: 1.6;
+            position: relative;
+            z-index: 1;
+            animation: fadeInUp 1s ease 0.3s backwards;
+        }
+        
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .checkout-container {
+            padding: 50px 0;
+        }
+        
+        .checkout-content {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+        
+        .checkout-form {
+            flex: 1;
+            min-width: 300px;
+        }
+        
+        .checkout-summary {
+            width: 350px;
+            background-color: #1a1a1a;
+            border-radius: var(--border-radius-lg);
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+            padding: 30px;
+            align-self: flex-start;
+            position: sticky;
+            top: 100px;
+            transition: all var(--transition-speed);
+            border-top: 4px solid var(--accent-color);
+            animation: fadeInLeft 1s ease;
+            color: rgba(255, 255, 255, 0.9);
+        }
+        
+        .checkout-summary:hover {
+            box-shadow: var(--shadow-lg);
+        }
+        
+        @keyframes fadeInLeft {
+            from {
+                opacity: 0;
+                transform: translateX(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+        
+        .form-section {
+            background-color: #1a1a1a;
+            border-radius: var(--border-radius-lg);
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+            padding: 30px;
+            margin-bottom: 30px;
+            transition: all var(--transition-speed);
+            border-top: 4px solid var(--accent-color);
+            position: relative;
+            overflow: hidden;
+            color: rgba(255, 255, 255, 0.9);
+        }
+        
+        .form-section:hover {
+            box-shadow: var(--shadow-lg);
+            transform: translateY(-5px);
+        }
+        
+        .form-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 100px;
+            height: 100px;
+            background: radial-gradient(circle, rgba(0, 51, 102, 0.05) 0%, transparent 70%);
+            border-radius: 50%;
+            z-index: 0;
+        }
+        
+        .section-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+            padding-bottom: 15px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            display: flex;
+            align-items: center;
+            position: relative;
+            z-index: 1;
+            animation: fadeInRight 0.8s ease;
+            color: white;
+        }
+        
+        @keyframes fadeInRight {
+            from {
+                opacity: 0;
+                transform: translateX(-20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+        
+        .section-title i {
+            margin-left: 10px;
+            color: var(--accent-color);
+            text-shadow: 0 0 10px rgba(255, 102, 0, 0.3);
+        }
+        
+        .form-group {
+            margin-bottom: 20px;
+        }
+        
+        .form-label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: rgba(255, 255, 255, 0.9);
+        }
+        
+        .form-control {
+            width: 100%;
+            padding: 12px 15px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: var(--border-radius);
+            font-size: 1rem;
+            transition: all var(--transition-speed);
+            background-color: rgba(255, 255, 255, 0.1);
+            color: white;
+        }
+        
+        .form-control:focus {
+            border-color: var(--accent-color);
+            box-shadow: 0 0 0 3px rgba(255, 102, 0, 0.2);
+            outline: none;
+            background-color: rgba(255, 255, 255, 0.15);
+            transform: translateY(-2px);
+        }
+        
+        .form-control.is-invalid {
+            border-color: var(--danger-color);
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' fill='%23dc3545' viewBox='0 0 16 16'%3E%3Cpath d='M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0zM8 4a.905.905 0 0 0-.9.995l.35 3.507a.552.552 0 0 0 1.1 0l.35-3.507A.905.905 0 0 0 8 4zm.002 6a1 1 0 1 0 0 2 1 1 0 0 0 0-2z'/%3E%3C/svg%3E");
+            background-repeat: no-repeat;
+            background-position: left 15px center;
+            background-size: 16px 16px;
+            padding-left: 40px;
+        }
+        
+        .form-control.is-valid {
+            border-color: var(--success-color);
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' fill='%2328a745' viewBox='0 0 16 16'%3E%3Cpath d='M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0zm-3.97-3.03a.75.75 0 0 0-1.08.022L7.477 9.417 5.384 7.323a.75.75 0 0 0-1.06 1.06L6.97 11.03a.75.75 0 0 0 1.079-.02l3.992-4.99a.75.75 0 0 0-.01-1.05z'/%3E%3C/svg%3E");
+            background-repeat: no-repeat;
+            background-position: left 15px center;
+            background-size: 16px 16px;
+            padding-left: 40px;
+        }
+        
+        .form-row {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+        
+        .form-row .form-group {
+            flex: 1;
+            min-width: 200px;
+        }
+        
+        .payment-methods {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+        
+        .payment-method {
+            display: flex;
+            align-items: center;
+            padding: 15px;
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            border-radius: 5px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            background-color: rgba(255, 255, 255, 0.05);
+            margin-bottom: 15px;
+        }
+        
+        .payment-method.active {
+            border-color: var(--accent-color);
+            background-color: rgba(255, 102, 0, 0.15);
+            box-shadow: 0 0 15px rgba(255, 102, 0, 0.2);
+            transform: translateY(-3px);
+        }
+        
+        .payment-method input {
+            margin-left: 15px;
+        }
+        
+        .payment-method-logo {
+            height: 30px;
+            margin-right: 15px;
+        }
+        
+        .payment-method-title {
+            font-size: 1.1rem;
+            font-weight: 600;
+            margin: 0 0 5px;
+            color: white;
+        }
+        
+        .payment-method-description {
+            font-size: 0.9rem;
+            color: rgba(255, 255, 255, 0.7);
+            margin: 0;
+        }
+        
+        .vodafone-cash-details {
+            margin-top: 15px;
+            padding: 15px;
+            background-color: rgba(255, 255, 255, 0.08);
+            border-radius: 5px;
+            display: none;
+            border-right: 3px solid var(--accent-color);
+        }
+        
+        .vodafone-cash-details.active {
+            display: block;
+        }
+        
+        .summary-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+            padding-bottom: 15px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            position: relative;
+            color: white;
+        }
+        
+        .summary-title::after {
+            content: '';
+            position: absolute;
+            bottom: -1px;
+            right: 0;
+            width: 50px;
+            height: 3px;
+            background-color: var(--accent-color);
+        }
+        
+        .summary-products {
+            margin-bottom: 20px;
+            max-height: 300px;
+            overflow-y: auto;
+        }
+        
+        .summary-product {
+            display: flex;
+            margin-bottom: 15px;
+            padding-bottom: 15px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            transition: transform var(--transition-speed);
+        }
+        
+        .summary-product:hover {
+            transform: translateX(-5px);
+        }
+        
+        .summary-product-image {
+            width: 60px;
+            height: 60px;
+            object-fit: cover;
+            border-radius: 5px;
+            margin-left: 15px;
+        }
+        
+        .summary-product-details {
+            flex: 1;
+        }
+        
+        .summary-product-title {
+            font-size: 1rem;
+            font-weight: 600;
+            margin: 0 0 5px;
+            color: white;
+        }
+        
+        .summary-product-meta {
+            font-size: 0.85rem;
+            color: rgba(255, 255, 255, 0.7);
+            margin: 0;
+        }
+        
+        .summary-product-price {
+            font-weight: 600;
+            color: var(--accent-color);
+        }
+        
+        .summary-row {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 15px;
+            padding: 5px 0;
+            transition: all var(--transition-speed);
+            color: rgba(255, 255, 255, 0.8);
+        }
+        
+        .summary-row:hover {
+            background-color: rgba(255, 255, 255, 0.05);
+            padding-right: 5px;
+            padding-left: 5px;
+            border-radius: var(--border-radius-sm);
+        }
+        
+        /* تنسيقات كوبون الخصم */
+        .coupon-form {
+            margin: 20px 0;
+            padding-top: 15px;
+            border-top: 1px dashed rgba(255, 255, 255, 0.2);
+        }
+        
+        .coupon-input-group {
+            display: flex;
+        }
+        
+        .coupon-input-group .form-control {
+            border-top-left-radius: 0;
+            border-bottom-left-radius: 0;
+            flex: 1;
+        }
+        
+        .coupon-btn {
+            background-color: var(--accent-color);
+            color: white;
+            border: none;
+            padding: 0 15px;
+            border-radius: 0 var(--border-radius) var(--border-radius) 0;
+            cursor: pointer;
+            transition: all var(--transition-speed);
+            font-weight: 600;
+        }
+        
+        .coupon-btn:hover {
+            background-color: var(--accent-color-dark);
+            transform: translateX(2px);
+        }
+        
+        .coupon-message {
+            font-size: 0.9rem;
+            margin-top: 5px;
+            min-height: 20px;
+        }
+        
+        .coupon-message.success {
+            color: #4CAF50;
+            text-shadow: 0 0 5px rgba(76, 175, 80, 0.5);
+        }
+        
+        .coupon-message.error {
+            color: #FF5252;
+            text-shadow: 0 0 5px rgba(255, 82, 82, 0.5);
+        }
+        
+        /* تنسيقات مسار التنقل */
+        .breadcrumb-nav {
+            margin-top: 20px;
+        }
+        
+        .breadcrumb {
+            display: flex;
+            flex-wrap: wrap;
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            font-size: 0.9rem;
+        }
+        
+        .breadcrumb li {
+            display: flex;
+            align-items: center;
+            color: rgba(255, 255, 255, 0.8);
+        }
+        
+        .breadcrumb li:not(:last-child)::after {
+            content: '/';
+            margin: 0 10px;
+            color: rgba(255, 255, 255, 0.6);
+        }
+        
+        .breadcrumb a {
+            color: rgba(255, 255, 255, 0.9);
+            text-decoration: none;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+        
+        .breadcrumb a::after {
+            content: '';
+            position: absolute;
+            bottom: -2px;
+            right: 0;
+            width: 0;
+            height: 1px;
+            background-color: white;
+            transition: width 0.3s ease;
+        }
+        
+        .breadcrumb a:hover::after {
+            width: 100%;
+        }
+        
+        .breadcrumb a:hover {
+            color: white;
+            text-shadow: 0 0 8px rgba(255, 255, 255, 0.5);
+        }
+        
+        /* تنسيقات قائمة الجوال */
+        .mobile-menu {
+            position: fixed;
+            top: 0;
+            right: -100%;
+            width: 85%;
+            max-width: 350px;
+            height: 100vh;
+            background-color: #1a1a1a;
+            z-index: 1000;
+            padding: 0;
+            box-shadow: -5px 0 20px rgba(0, 0, 0, 0.25);
+            transition: right 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            overflow-y: auto;
+            display: flex;
+            flex-direction: column;
+            color: rgba(255, 255, 255, 0.9);
+        }
+        
+        .mobile-menu.active {
+            right: 0;
+        }
+        
+        .mobile-menu-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 20px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            background: linear-gradient(135deg, #333333 0%, #222222 100%);
+        }
+        
+        .mobile-menu-header .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none;
+        }
+        
+        .mobile-menu-header .logo span {
+            color: white;
+            font-weight: 700;
+            font-size: 1.3rem;
+        }
+        
+        .close-menu {
+            background: none;
+            border: none;
+            color: white;
+            font-size: 1.5rem;
+            cursor: pointer;
+            width: 36px;
+            height: 36px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            transition: all 0.3s ease;
+        }
+        
+        .close-menu:hover {
+            background-color: rgba(255, 255, 255, 0.1);
+            transform: rotate(90deg);
+        }
+        
+        .mobile-nav-links {
+            list-style: none;
+            padding: 20px;
+            margin: 0;
+            flex-grow: 1;
+        }
+        
+        .mobile-nav-links li {
+            margin-bottom: 15px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            padding-bottom: 15px;
+        }
+        
+        .mobile-nav-links li:last-child {
+            border-bottom: none;
+        }
+        
+        .mobile-nav-links a {
+            color: rgba(255, 255, 255, 0.85);
+            text-decoration: none;
+            font-size: 1.1rem;
+            font-weight: 600;
+            display: block;
+            padding: 5px 0;
+            transition: all 0.3s ease;
+        }
+        
+        .mobile-nav-links a:hover {
+            color: var(--accent-color);
+            transform: translateX(-10px);
+        }
+        
+        .mobile-cart-item a {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            background-color: rgba(255, 255, 255, 0.1);
+            padding: 12px 15px;
+            border-radius: var(--border-radius);
+        }
+        
+        .mobile-cart-item a i {
+            color: var(--accent-color);
+            font-size: 1.2rem;
+        }
+        
+        .mobile-contact-info {
+            padding: 20px;
+            background-color: #222222;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+        
+        .mobile-contact-info a {
+            color: rgba(255, 255, 255, 0.8);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 0.95rem;
+            transition: all 0.3s ease;
+        }
+        
+        .mobile-contact-info a i {
+            color: var(--accent-color);
+            font-size: 1.1rem;
+            width: 20px;
+            text-align: center;
+        }
+        
+        .mobile-contact-info a:hover {
+            color: var(--accent-color);
+            transform: translateX(-5px);
+        }
+        
+        .mobile-social-links {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            padding: 20px;
+            background-color: #1a1a1a;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .mobile-social-links a {
+            width: 40px;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: rgba(255, 255, 255, 0.1);
+            color: rgba(255, 255, 255, 0.9);
+            border-radius: 50%;
+            transition: all 0.3s ease;
+        }
+        
+        .mobile-social-links a:hover {
+            background-color: var(--accent-color);
+            color: white;
+            transform: translateY(-5px);
+        }
+        
+        .mobile-menu-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.7);
+            z-index: 999;
+            opacity: 0;
+            visibility: hidden;
+            transition: opacity 0.4s ease;
+            backdrop-filter: blur(4px);
+        }
+        
+        .mobile-menu-overlay.active {
+            opacity: 1;
+            visibility: visible;
+        }
+        
+        .close-menu {
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            cursor: pointer;
+            color: var(--text-color);
+        }
+        
+        .mobile-nav-links {
+            list-style: none;
+            padding: 0;
+            margin: 50px 0 0 0;
+        }
+        
+        .mobile-nav-links li {
+            margin-bottom: 15px;
+        }
+        
+        .mobile-nav-links a {
+            display: block;
+            padding: 10px 0;
+            color: var(--text-color);
+            text-decoration: none;
+            font-size: 1.1rem;
+            border-bottom: 1px solid var(--light-gray);
+            transition: color 0.2s;
+        }
+        
+        .mobile-nav-links a:hover {
+            color: var(--primary-color);
+        }
+        
+        /* زر العودة للأعلى */
+        .back-to-top {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background-color: var(--accent-color);
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+            z-index: 99;
+            cursor: pointer;
+            border: none;
+        }
+        
+        .back-to-top.visible {
+            opacity: 1;
+            visibility: visible;
+        }
+        
+        .back-to-top:hover {
+            background-color: var(--accent-color-dark);
+            transform: translateY(-5px);
+        }
+        
+        /* ======================================
+           تنسيقات الفوتر المحسنة
+           ====================================== */
+        .footer {
+            position: relative;
+            margin-top: 80px;
+            overflow: hidden;
+        }
+        
+        /* قسم المعلومات الرئيسية */
+        .footer-main {
+            background: linear-gradient(180deg, #222222 0%, #1a1a1a 100%);
+            padding: 40px 0 25px;
+            border-top: 3px solid var(--accent-color);
+            position: relative;
+            color: rgba(255, 255, 255, 0.9);
+        }
+        
+        .footer-main::before {
+            content: '';
+            position: absolute;
+            top: -50px;
+            right: -50px;
+            width: 300px;
+            height: 300px;
+            background: radial-gradient(circle, rgba(255, 102, 0, 0.07) 0%, transparent 70%);
+            border-radius: 50%;
+            z-index: 0;
+        }
+        
+        .footer-main::after {
+            content: '';
+            position: absolute;
+            bottom: -50px;
+            left: -50px;
+            width: 250px;
+            height: 250px;
+            background: radial-gradient(circle, rgba(255, 102, 0, 0.05) 0%, transparent 70%);
+            border-radius: 50%;
+            z-index: 0;
+        }
+        
+        .footer-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 30px;
+            position: relative;
+            z-index: 1;
+        }
+        
+        /* معلومات الشركة */
+        .footer-about {
+            flex: 1.5;
+            min-width: 250px;
+        }
+        
+        .footer-links-section {
+            flex: 1;
+            min-width: 180px;
+        }
+        
+        .footer-contact {
+            flex: 1.2;
+            min-width: 220px;
+        }
+        
+        .footer-logo {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 1.5rem;
+            font-weight: 800;
+            text-decoration: none;
+            margin-bottom: 15px;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .footer-logo span {
+            background: linear-gradient(135deg, var(--primary-color), var(--accent-color));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            letter-spacing: 0.5px;
+        }
+        
+        .footer-logo img {
+            transition: transform 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+            filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.15));
+        }
+        
+        .footer-logo:hover {
+            transform: translateX(-5px);
+        }
+        
+        .footer-logo:hover img {
+            transform: rotate(10deg);
+        }
+        
+        .footer-logo:hover span {
+            letter-spacing: 1px;
+        }
+        
+        .footer-desc {
+            color: rgba(255, 255, 255, 0.7);
+            line-height: 1.6;
+            margin-bottom: 15px;
+            font-size: 0.9rem;
+            max-width: 350px;
+        }
+        
+        /* روابط التواصل الاجتماعي */
+        .footer .social-links {
+            display: flex;
+            gap: 12px;
+            margin-top: 20px;
+        }
+        
+        .footer .social-links a {
+            width: 40px;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: rgba(255, 255, 255, 0.1);
+            color: white;
+            border-radius: 50%;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+        }
+        
+        .footer .social-links a:hover {
+            background: linear-gradient(135deg, var(--accent-color), var(--accent-color-dark));
+            color: white;
+            transform: translateY(-5px) rotate(360deg);
+            box-shadow: 0 5px 15px rgba(255, 102, 0, 0.3);
+        }
+        
+        /* عناوين الأقسام */
+        .footer-title {
+            font-size: 1.1rem;
+            font-weight: 700;
+            margin-bottom: 15px;
+            color: white;
+            position: relative;
+            padding-bottom: 10px;
+        }
+        
+        .footer-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            right: 0;
+            width: 60px;
+            height: 3px;
+            background: linear-gradient(90deg, var(--accent-color), var(--accent-color-dark));
+            border-radius: 2px;
+            transition: width 0.3s ease;
+        }
+        
+        .footer-links-section:hover .footer-title::after {
+            width: 80px;
+        }
+        
+        /* قوائم الروابط */
+        .footer-links {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        
+        .footer-links li {
+            margin-bottom: 8px;
+            padding-right: 15px;
+            position: relative;
+        }
+        
+        .footer-links li::before {
+            content: '\f105';
+            font-family: 'Font Awesome 6 Free';
+            font-weight: 900;
+            position: absolute;
+            right: 0;
+            color: var(--accent-color);
+            font-size: 0.8rem;
+            opacity: 0;
+            transition: all 0.3s ease;
+        }
+        
+        .footer-links li:hover::before {
+            opacity: 1;
+            right: -5px;
+        }
+        
+        .footer-links a {
+            color: rgba(255, 255, 255, 0.7);
+            text-decoration: none;
+            transition: all 0.3s ease;
+            display: inline-block;
+            font-size: 0.85rem;
+        }
+        
+        .footer-links a:hover {
+            color: var(--accent-color);
+            transform: translateX(-10px);
+            font-weight: 500;
+        }
+        
+        /* معلومات الاتصال */
+        .contact-info {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        
+        .contact-info li {
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 0.85rem;
+            transition: all 0.3s ease;
+        }
+        
+        .contact-info li:hover {
+            transform: translateX(-5px);
+        }
+        
+        .contact-info li i {
+            margin-left: 12px;
+            color: var(--accent-color);
+            font-size: 1.1rem;
+            width: 25px;
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+        
+        .contact-info li:hover i {
+            transform: scale(1.2);
+        }
+        
+        .contact-info a {
+            color: rgba(255, 255, 255, 0.7);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+        
+        .contact-info a:hover {
+            color: var(--accent-color);
+        }
+        
+        /* الجزء السفلي من الفوتر */
+        .footer-bottom {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 15px 0;
+        }
+        
+        .footer-bottom-content {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+        }
+        
+        .copyright {
+            margin: 0;
+            color: rgba(255, 255, 255, 0.9);
+            font-size: 0.9rem;
+        }
+        
+        .payment-methods-footer {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 8px 15px;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: var(--border-radius);
+        }
+        
+        .payment-methods-footer span {
+            color: rgba(255, 255, 255, 0.9);
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+        
+        .payment-icons {
+            display: flex;
+            gap: 12px;
+        }
+        
+        .payment-icons i {
+            font-size: 1.5rem;
+            color: rgba(255, 255, 255, 0.8);
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+        
+        .payment-icons i:hover {
+            color: white;
+            transform: translateY(-3px);
+            text-shadow: 0 5px 15px rgba(255, 255, 255, 0.3);
+        }
+        
+        /* تنسيقات للشاشات الصغيرة */
+        @media (max-width: 768px) {
+            .footer-container {
+                flex-direction: column;
+                gap: 40px;
+            }
+            
+            .footer-bottom-content {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .footer-title::after {
+                right: 50%;
+                transform: translateX(50%);
+            }
+            
+            .footer-links li {
+                text-align: center;
+                padding-right: 0;
+            }
+            
+            .footer-links li::before {
+                display: none;
+            }
+            
+            .contact-info li {
+                justify-content: center;
+            }
+            
+            .footer .social-links {
+                justify-content: center;
+            }
+            
+            .footer-desc {
+                text-align: center;
+                max-width: 100%;
+            }
+            
+            .footer-logo {
+                justify-content: center;
+            }
+        }
+        .main-header {
+            position: fixed;
+            top: 0;
+            right: 0;
+            left: 0;
+            z-index: 1000;
+            background-color: #1a1a1a;
+            box-shadow: 0 3px 15px rgba(0, 0, 0, 0.15);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            width: 100%;
+        }
+        
+        /* شريط المعلومات العلوي */
+        .main-header .top-bar {
+            background: linear-gradient(135deg, var(--primary-color) 0%, #222 100%);
+            color: white;
+            padding: 6px 0;
+            font-size: 0.8rem;
+            border-bottom: 2px solid var(--accent-color);
+        }
+        
+        .main-header .top-bar .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .main-header .top-bar .contact-info {
+            display: flex;
+            gap: 20px;
+        }
+        
+        .main-header .top-bar a {
+            color: white;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+        
+        .main-header .top-bar a:hover {
+            color: var(--accent-color);
+            transform: translateY(-2px);
+        }
+        
+        .main-header .top-bar .social-links {
+            display: flex;
+            gap: 10px;
+        }
+        
+        .main-header .top-bar .social-links a {
+            width: 28px;
+            height: 28px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            background-color: rgba(255, 255, 255, 0.1);
+        }
+        
+        .main-header .top-bar .social-links a:hover {
+            background-color: var(--accent-color);
+            transform: translateY(-3px) rotate(360deg);
+        }
+        
+        /* شريط التنقل الرئيسي */
+        .main-header .main-nav {
+            padding: 12px 0;
+            background-color: #1a1a1a;
+        }
+        
+        .main-header .main-nav .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        /* الشعار */
+        .main-header .logo {
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+            color: var(--primary-color);
+            font-weight: 700;
+            font-size: 1.3rem;
+            transition: all 0.3s ease;
+            gap: 8px;
+        }
+        
+        .main-header .logo span {
+            background: linear-gradient(135deg, var(--primary-color), var(--accent-color));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            letter-spacing: 0.5px;
+        }
+        
+        .main-header .logo img {
+            transition: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+            filter: drop-shadow(0 3px 6px rgba(0, 0, 0, 0.15));
+            width: 40px;
+            height: 40px;
+        }
+        
+        .main-header .logo:hover img {
+            transform: scale(1.15) rotate(8deg);
+            filter: drop-shadow(0 4px 8px rgba(255, 102, 0, 0.3));
+        }
+        
+        .main-header .logo:hover span {
+            letter-spacing: 1px;
+        }
+        
+        /* روابط التنقل */
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 20px;
+            padding: 0;
+            margin: 0;
+        }
+        
+        .nav-link {
+            position: relative;
+            transition: all 0.3s ease;
+            color: rgba(255, 255, 255, 0.85);
+            font-weight: 600;
+            padding: 3px 0;
+            text-decoration: none;
+            display: inline-block;
+            font-size: 0.9rem;
+        }
+        
+        .nav-link:hover {
+            color: var(--accent-color);
+            text-shadow: 0 0 8px rgba(255, 102, 0, 0.5);
+        }
+        
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            right: 0;
+            width: 0;
+            height: 3px;
+            background: linear-gradient(90deg, var(--accent-color), var(--accent-color-dark));
+            transition: width 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            border-radius: 3px;
+        }
+        
+        .nav-link:hover::after {
+            width: 100%;
+        }
+        
+        /* أيقونات الإجراءات */
+        .nav-actions {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+        
+        .nav-actions a,
+        .nav-actions button {
+            color: rgba(255, 255, 255, 0.9);
+            font-size: 1.2rem;
+            transition: all 0.3s ease;
+            background: none;
+            border: none;
+            cursor: pointer;
+            position: relative;
+        }
+        
+        .nav-actions a:hover,
+        .nav-actions button:hover {
+            color: var(--accent-color);
+            transform: scale(1.15);
+        }
+        
+        .cart-icon {
+            position: relative;
+        }
+        
+        .cart-count {
+            position: absolute;
+            top: -8px;
+            right: -8px;
+            background: linear-gradient(135deg, var(--accent-color), var(--accent-color-dark));
+            color: white;
+            border-radius: 50%;
+            padding: 3px 7px;
+            font-size: 0.7rem;
+            font-weight: 700;
+            min-width: 20px;
+            text-align: center;
+            box-shadow: 0 2px 8px rgba(255, 102, 0, 0.4);
+            animation: pulse-badge 2s infinite;
+            text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+        }
+        
+        @keyframes pulse-badge {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+        }
+        
+        /* تنسيقات التأثيرات الحركية */
+        .animate-on-scroll {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+        
+        .animate-on-scroll.animate-in {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        .form-section:nth-child(1) {
+            transition-delay: 0.1s;
+        }
+        
+        .form-section:nth-child(2) {
+            transition-delay: 0.3s;
+        }
+        
+        .checkout-summary {
+            transition-delay: 0.5s;
+        }
+        
+        @media (max-width: 768px) {
+            .footer-container {
+                flex-direction: column;
+                gap: 40px;
+            }
+            
+            .footer-bottom {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+        
+        .summary-total {
+            font-weight: 700;
+            font-size: 1.2rem;
+            margin-top: 15px;
+            padding-top: 15px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: white;
+        }
+        
+        .place-order-btn {
+            display: block;
+            width: 100%;
+            padding: 15px;
+            background: linear-gradient(135deg, var(--accent-color), var(--accent-color-dark));
+            color: white;
+            border: none;
+            border-radius: var(--border-radius);
+            font-weight: 700;
+            font-size: 1.1rem;
+            cursor: pointer;
+            transition: all var(--transition-speed);
+            text-align: center;
+            margin-top: 20px;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(255, 102, 0, 0.3);
+        }
+        
+        .place-order-btn::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 0;
+            height: 0;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.3);
+            transform: translate(-50%, -50%);
+            transition: width 0.6s, height 0.6s;
+        }
+        
+        .place-order-btn:hover::before {
+            width: 300px;
+            height: 300px;
+        }
+        
+        .place-order-btn:hover {
+            background: linear-gradient(135deg, var(--accent-color-dark), var(--accent-color));
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(255, 102, 0, 0.4);
+        }
+        
+        .place-order-btn:disabled {
+            background-color: var(--light-gray);
+            color: var(--text-light);
+            cursor: not-allowed;
+            transform: none;
+        }
+        
+        @media (max-width: 768px) {
+            .checkout-content {
+                flex-direction: column;
+            }
+            
+            .checkout-summary {
+                width: 100%;
+                position: static;
+            }
+        }
+    </style>
+    
+    <!-- تنسيقات الإشعارات -->
+    <style>
+        .toast-container {
+            position: fixed;
+            top: 20px;
+            left: 20px;
+            z-index: 9999;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            filter: drop-shadow(0 5px 15px rgba(0, 0, 0, 0.3));
+        }
+        
+        .toast {
+            background-color: #1a1a1a;
+            border-radius: var(--border-radius);
+            padding: 15px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+            min-width: 300px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            animation: toast-in 0.3s ease-in-out forwards;
+            overflow: hidden;
+            border-right: 3px solid var(--accent-color);
+            color: white;
+        }
+        
+        .toast.success {
+            border-right-color: var(--success-color);
+        }
+        
+        .toast.error {
+            border-right-color: var(--danger-color);
+        }
+        
+        .toast.warning {
+            border-right-color: var(--warning-color);
+        }
+        
+        .toast.info {
+            border-right-color: var(--info-color);
+        }
+        
+        .toast-content {
+            display: flex;
+            align-items: center;
+        }
+        
+        .toast-icon {
+            margin-left: 15px;
+            font-size: 1.2rem;
+        }
+        
+        .toast.success .toast-icon {
+            color: var(--success-color);
+        }
+        
+        .toast.error .toast-icon {
+            color: var(--danger-color);
+        }
+        
+        .toast.warning .toast-icon {
+            color: var(--warning-color);
+        }
+        
+        .toast.info .toast-icon {
+            color: var(--info-color);
+        }
+        
+        .toast-close {
+            background: none;
+            border: none;
+            font-size: 1.2rem;
+            cursor: pointer;
+            color: #999;
+            transition: color var(--transition-speed);
+        }
+        
+        .toast-close:hover {
+            color: var(--text-color);
+        }
+        
+        @keyframes toast-in {
+            from { transform: translateY(-20px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+        
+        @keyframes toast-out {
+            from { transform: translateY(0); opacity: 1; }
+            to { transform: translateY(-20px); opacity: 0; }
+        }
+    </style>
+</head>
+<body>
+    <!-- الهيدر الموحد -->
+<header role="banner" class="main-header">
+    <!-- شريط المعلومات العلوي -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="contact-info">
+                <a href="tel:+201017298001" aria-label="اتصل بنا: 01017298001">
+                    <i class="fas fa-phone" aria-hidden="true"></i>
+                    01017298001
+                </a>
+                <a href="mailto:amirabdallah999@gmail.com" aria-label="راسلنا: amirabdallah999@gmail.com">
+                    <i class="fas fa-envelope" aria-hidden="true"></i>
+                    amirabdallah999@gmail.com
+                </a>
+            </div>
+            <div class="social-links">
+                <a href="#" aria-label="فيسبوك"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+                <a href="#" aria-label="إنستجرام"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+                <a href="#" aria-label="تويتر"><i class="fab fa-twitter" aria-hidden="true"></i></a>
+                <a href="#" aria-label="تيك توك"><i class="fab fa-tiktok" aria-hidden="true"></i></a>
+            </div>
+        </div>
+    </div>
+    
+    <!-- شريط التنقل الرئيسي -->
+    <nav class="main-nav" aria-label="القائمة الرئيسية">
+        <div class="container">
+            <a href="index.html" class="logo" aria-label="الصفحة الرئيسية">
+                <img src="images/logos/logo.png" alt="شعار الصياد للأحذية الرياضية" width="40" height="40" loading="eager">
+                <span>الصياد</span>
+            </a>
+            
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link" data-page="index">الرئيسية</a></li>
+                <li><a href="shop.html" class="nav-link" data-page="shop">المنتجات</a></li>
+                <li><a href="about.html" class="nav-link" data-page="about">عنّا</a></li>
+                <li><a href="try-at-home.html" class="nav-link" data-page="try">جرّب بنفسك</a></li>
+                <li><a href="community.html" class="nav-link" data-page="community">المجتمع</a></li>
+                <li><a href="contact.html" class="nav-link" data-page="contact">تواصل معنا</a></li>
+            </ul>
+            
+            <div class="nav-actions">
+                <a href="cart.html" class="cart-icon" aria-label="سلة التسوق">
+                    <i class="fas fa-shopping-cart" aria-hidden="true"></i>
+                    <span class="cart-count">0</span>
+                </a>
+                <button type="button" class="mobile-menu-toggle" aria-label="فتح القائمة" aria-expanded="false" aria-controls="mobile-menu">
+                    <i class="fas fa-bars" aria-hidden="true"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+</header>
+
+<!-- قائمة الجوال -->
+<div id="mobile-menu" class="mobile-menu" aria-hidden="true">
+    <div class="mobile-menu-header">
+        <a href="index.html" class="logo" aria-label="الصفحة الرئيسية">
+            <img src="images/logos/logo.png" alt="شعار الصياد" width="40" height="40">
+            <span>الصياد</span>
+        </a>
+        <button type="button" class="close-menu" aria-label="إغلاق القائمة">
+            <i class="fas fa-times" aria-hidden="true"></i>
+        </button>
+    </div>
+    <ul class="mobile-nav-links">
+        <li><a href="index.html" data-page="index">الرئيسية</a></li>
+        <li><a href="shop.html" data-page="shop">المنتجات</a></li>
+        <li><a href="about.html" data-page="about">عنّا</a></li>
+        <li><a href="try-at-home.html" data-page="try">جرّب بنفسك</a></li>
+        <li><a href="community.html" data-page="community">المجتمع</a></li>
+        <li><a href="contact.html" data-page="contact">تواصل معنا</a></li>
+        <li><a href="cart.html" data-page="cart">سلة التسوق</a></li>
+    </ul>
+    <div class="mobile-contact-info">
+        <a href="tel:+201017298001"><i class="fas fa-phone"></i> 01017298001</a>
+        <a href="mailto:amirabdallah999@gmail.com"><i class="fas fa-envelope"></i> amirabdallah999@gmail.com</a>
+    </div>
+    <div class="mobile-social-links">
+        <a href="#" aria-label="فيسبوك"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" aria-label="إنستجرام"><i class="fab fa-instagram"></i></a>
+        <a href="#" aria-label="تويتر"><i class="fab fa-twitter"></i></a>
+        <a href="#" aria-label="تيك توك"><i class="fab fa-tiktok"></i></a>
+    </div>
+</div>
+
+<!-- Overlay للقائمة المحمولة -->
+<div class="mobile-menu-overlay"></div>
+
+    <!-- رأس صفحة إتمام الشراء -->
+    <section class="checkout-header" aria-labelledby="checkout-title">
+        <div class="container">
+            <h1 class="checkout-title" id="checkout-title">إتمام الشراء</h1>
+            <p class="checkout-description">أدخل بياناتك وطريقة الدفع المفضلة لإتمام عملية الشراء</p>
+            <nav aria-label="مسار التنقل" class="breadcrumb-nav">
+                <ol class="breadcrumb">
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="cart.html">عربة التسوق</a></li>
+                    <li aria-current="page">إتمام الشراء</li>
+                </ol>
+            </nav>
+        </div>
+    </section>
+
+    <!-- محتوى صفحة إتمام الشراء -->
+    <section class="checkout-container">
+        <div class="container">
+            <div class="checkout-content">
+                <div class="checkout-form">
+                    <!-- بيانات الشحن -->
+                    <div class="form-section">
+                        <h3 class="section-title" id="shipping-details-title"><i class="fas fa-map-marker-alt" aria-hidden="true"></i> بيانات الشحن</h3>
+                        <p class="section-description">أدخل بياناتك الشخصية وعنوان الشحن لإتمام عملية الشراء</p>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label class="form-label" for="firstName">الاسم الأول <span class="required-mark" aria-hidden="true">*</span></label>
+                                <input type="text" class="form-control" id="firstName" name="firstName" placeholder="أدخل الاسم الأول" required minlength="2" aria-required="true" aria-describedby="firstName-error">
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label" for="lastName">الاسم الأخير <span class="required-mark" aria-hidden="true">*</span></label>
+                                <input type="text" class="form-control" id="lastName" name="lastName" placeholder="أدخل الاسم الأخير" required minlength="2" aria-required="true" aria-describedby="lastName-error">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="phone">رقم الهاتف <span class="required-mark" aria-hidden="true">*</span></label>
+                            <input type="tel" class="form-control" id="phone" name="phone" placeholder="أدخل رقم الهاتف" required pattern="01[0125][0-9]{8}" aria-required="true" aria-describedby="phone-error">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="email">البريد الإلكتروني <span class="required-mark" aria-hidden="true">*</span></label>
+                            <input type="email" class="form-control" id="email" name="email" placeholder="أدخل البريد الإلكتروني" required aria-required="true" aria-describedby="email-error">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="address">العنوان <span class="required-mark" aria-hidden="true">*</span></label>
+                            <input type="text" class="form-control" id="address" name="address" placeholder="أدخل العنوان بالتفصيل" required minlength="5" aria-required="true" aria-describedby="address-error">
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label class="form-label" for="city">المدينة <span class="required-mark" aria-hidden="true">*</span></label>
+                                <input type="text" class="form-control" id="city" name="city" placeholder="أدخل المدينة" required aria-required="true" aria-describedby="city-error">
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label" for="governorate">المحافظة <span class="required-mark" aria-hidden="true">*</span></label>
+                                <select class="form-control" id="governorate" name="governorate" required aria-required="true" aria-describedby="governorate-error">
+                                    <option value="">اختر المحافظة</option>
+                                    <option value="القاهرة">القاهرة</option>
+                                    <option value="الجيزة">الجيزة</option>
+                                    <option value="الإسكندرية">الإسكندرية</option>
+                                    <option value="المنصورة">المنصورة</option>
+                                    <option value="أسيوط">أسيوط</option>
+                                    <option value="طنطا">طنطا</option>
+                                    <option value="المنيا">المنيا</option>
+                                    <option value="سوهاج">سوهاج</option>
+                                    <option value="الزقازيق">الزقازيق</option>
+                                    <option value="بورسعيد">بورسعيد</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="notes">ملاحظات إضافية (اختياري)</label>
+                            <textarea class="form-control" id="notes" name="notes" rows="4" placeholder="أي تعليمات خاصة بالتوصيل" aria-describedby="notes-error"></textarea>
+                        </div>
+                    </div>
+
+                    <!-- طرق الدفع -->
+                    <div class="form-section">
+                        <h3 class="section-title" id="payment-methods-title"><i class="fas fa-credit-card" aria-hidden="true"></i> طريقة الدفع</h3>
+                        <p class="section-description">اختر طريقة الدفع المناسبة لك</p>
+                        <div class="payment-methods">
+                            <label class="payment-method active" id="vodafone-cash-method">
+                                <input type="radio" name="payment_method" value="vodafone_cash" checked>
+                                <div>
+                                    <h4 class="payment-method-title">فودافون كاش</h4>
+                                    <p class="payment-method-description">ادفع باستخدام محفظة فودافون كاش الخاصة بك</p>
+                                </div>
+                                <img src="images/icons/vodafone cash.jpg" alt="فودافون كاش" class="payment-method-logo" loading="lazy">
+                            </label>
+                            
+                            <div class="vodafone-cash-details active" id="vodafone-cash-details">
+                                <p>لإتمام الدفع عن طريق فودافون كاش، اتبع الخطوات التالية:</p>
+                                <ol style="margin-top: 10px; padding-right: 20px;">
+                                    <li>قم بتحويل المبلغ المطلوب (<span id="payment-amount">0</span>) إلى رقم فودافون كاش: <strong>01017298001</strong></li>
+                                    <li>أدخل رقم المحفظة الذي قمت بالتحويل منه في الحقل أدناه</li>
+                                    <li>سيتم التحقق من عملية الدفع وتأكيد طلبك</li>
+                                </ol>
+                                <div class="form-group" style="margin-top: 15px;">
+                                    <label class="form-label" for="vodafone-wallet">رقم محفظة فودافون كاش الخاص بك <span class="required-mark" aria-hidden="true">*</span></label>
+                                    <input type="tel" class="form-control" id="vodafone-wallet" name="vodafone-wallet" placeholder="أدخل رقم المحفظة" required pattern="01[0125][0-9]{8}" aria-required="true" aria-describedby="vodafone-wallet-error">
+                                </div>
+                            </div>
+                            
+                            <label class="payment-method" id="cash-on-delivery-method">
+                                <input type="radio" name="payment_method" value="cash_on_delivery">
+                                <div>
+                                    <h4 class="payment-method-title">الدفع عند الاستلام</h4>
+                                    <p class="payment-method-description">ادفع نقداً عند استلام المنتجات</p>
+                                </div>
+                                <i class="fas fa-money-bill-wave payment-method-logo" style="font-size: 24px; color: #28a745;"></i>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ملخص الطلب -->
+                <div class="checkout-summary" aria-labelledby="summary-title">
+                    <h3 class="summary-title" id="summary-title">ملخص الطلب</h3>
+                    <div class="summary-products" id="summary-products">
+                        <!-- سيتم إضافة المنتجات هنا ديناميكياً -->
+                    </div>
+                    <div class="summary-row">
+                        <span>إجمالي المنتجات:</span>
+                        <span id="subtotal">0 ج.م</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>الشحن:</span>
+                        <span id="shipping">0 ج.م</span>
+                    </div>
+                    <div class="coupon-form">
+                        <div class="form-group">
+                            <label for="coupon-code" class="form-label">كود الخصم</label>
+                            <div class="coupon-input-group">
+                                <input type="text" id="coupon-code" class="form-control" placeholder="أدخل كود الخصم" aria-label="كود الخصم">
+                                <button type="button" id="apply-coupon" class="coupon-btn" aria-label="تطبيق الخصم">تطبيق</button>
+                            </div>
+                            <div id="coupon-message" class="coupon-message"></div>
+                        </div>
+                    </div>
+                    <div class="summary-row">
+                        <span>الخصم:</span>
+                        <span id="discount">0 ج.م</span>
+                    </div>
+                    <div class="summary-row summary-total">
+                        <span>الإجمالي:</span>
+                        <span id="total">0 ج.م</span>
+                    </div>
+                    <button class="place-order-btn" id="place-order-btn" aria-label="تأكيد الطلب وإتمام عملية الشراء">تأكيد الطلب</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- حاوية الإشعارات -->
+    <div class="toast-container" id="toast-container"></div>
+    
+    
+    <script src="js/header-footer-interactions.js"></script>
+    <script src="js/main.js"></script>
+    <script>
+        // تحميل بيانات السلة من التخزين المحلي
+        function loadCart() {
+            const cartItems = JSON.parse(localStorage.getItem('cart')) || [];
+            updateCartCount(cartItems);
+            displayCheckoutItems(cartItems);
+            updateOrderSummary(cartItems);
+        }
+
+        // تحديث عدد العناصر في السلة
+        function updateCartCount(cartItems) {
+            const cartCount = document.querySelector('.cart-count');
+            if (cartCount) {
+                cartCount.textContent = cartItems.reduce((total, item) => total + item.quantity, 0);
+            }
+        }
+
+        // عرض عناصر السلة في صفحة الدفع
+        function displayCheckoutItems(cartItems) {
+            const summaryProducts = document.getElementById('summary-products');
+            summaryProducts.innerHTML = '';
+
+            if (cartItems.length === 0) {
+                summaryProducts.innerHTML = '<p>لا توجد منتجات في السلة</p>';
+                document.getElementById('place-order-btn').disabled = true;
+                return;
+            }
+
+            cartItems.forEach(item => {
+                const productElement = document.createElement('div');
+                productElement.className = 'summary-product';
+                productElement.innerHTML = `
+                    <img src="${item.image}" alt="${item.name}" class="summary-product-image">
+                    <div class="summary-product-details">
+                        <h4 class="summary-product-title">${item.name}</h4>
+                        <p class="summary-product-meta">اللون: ${item.color || 'غير محدد'} | المقاس: ${item.size || 'غير محدد'} | الكمية: ${item.quantity}</p>
+                    </div>
+                    <div class="summary-product-price">${item.price * item.quantity} ج.م</div>
+                `;
+                summaryProducts.appendChild(productElement);
+            });
+        }
+
+        // تحديث ملخص الطلب
+        let appliedCoupon = null;
+        const availableCoupons = [
+            { code: 'WELCOME10', discount: 0.1, minOrder: 500, maxDiscount: 200 },
+            { code: 'SUMMER25', discount: 0.25, minOrder: 1000, maxDiscount: 500 },
+            { code: 'FREESHIP', discount: 50, minOrder: 300, type: 'shipping' }
+        ];
+        
+        function updateOrderSummary(cartItems) {
+            const subtotal = cartItems.reduce((total, item) => total + (item.price * item.quantity), 0);
+            let shipping = subtotal > 0 ? 50 : 0;
+            let discount = 0;
+            
+            // تطبيق الخصم إذا كان هناك كوبون مطبق
+            if (appliedCoupon) {
+                if (appliedCoupon.type === 'shipping' && subtotal >= appliedCoupon.minOrder) {
+                    shipping = Math.max(0, shipping - appliedCoupon.discount);
+                } else if (subtotal >= appliedCoupon.minOrder) {
+                    // تطبيق الخصم النسبي مع مراعاة الحد الأقصى
+                    discount = Math.min(subtotal * appliedCoupon.discount, appliedCoupon.maxDiscount);
+                }
+            } else if (subtotal > 2000) {
+                // خصم افتراضي للطلبات الكبيرة
+                discount = 150;
+            }
+            
+            const total = subtotal + shipping - discount;
+
+            document.getElementById('subtotal').textContent = subtotal + ' ج.م';
+            document.getElementById('shipping').textContent = shipping + ' ج.م';
+            document.getElementById('discount').textContent = discount > 0 ? '-' + discount + ' ج.م' : '0 ج.م';
+            document.getElementById('total').textContent = total + ' ج.م';
+            document.getElementById('payment-amount').textContent = total + ' ج.م';
+            
+            return { subtotal, shipping, discount, total };
+        }
+        
+        // وظيفة للتحقق من كود الخصم وتطبيقه
+        function applyCoupon(code) {
+            const couponMessageElement = document.getElementById('coupon-message');
+            const coupon = availableCoupons.find(c => c.code === code.toUpperCase());
+            
+            if (!coupon) {
+                couponMessageElement.textContent = 'كود الخصم غير صحيح';
+                couponMessageElement.className = 'coupon-message error';
+                return false;
+            }
+            
+            const cartItems = JSON.parse(localStorage.getItem('cart')) || [];
+            const subtotal = cartItems.reduce((total, item) => total + (item.price * item.quantity), 0);
+            
+            if (subtotal < coupon.minOrder) {
+                couponMessageElement.textContent = `الحد الأدنى للطلب هو ${coupon.minOrder} ج.م`;
+                couponMessageElement.className = 'coupon-message error';
+                return false;
+            }
+            
+            appliedCoupon = coupon;
+            updateOrderSummary(cartItems);
+            
+            let message = '';
+            if (coupon.type === 'shipping') {
+                message = 'تم تطبيق خصم الشحن المجاني!';
+            } else {
+                const discountPercent = coupon.discount * 100;
+                message = `تم تطبيق خصم ${discountPercent}%!`;
+            }
+            
+            couponMessageElement.textContent = message;
+            couponMessageElement.className = 'coupon-message success';
+            return true;
+        }
+
+        // تبديل طرق الدفع
+        function setupPaymentMethods() {
+            const paymentMethods = document.querySelectorAll('.payment-method');
+            const vodafoneDetails = document.querySelector('.vodafone-cash-details');
+            
+            paymentMethods.forEach(method => {
+                method.addEventListener('click', function() {
+                    // إزالة الفئة النشطة من جميع طرق الدفع
+                    paymentMethods.forEach(m => m.classList.remove('active'));
+                    // إضافة الفئة النشطة للطريقة المحددة
+                    this.classList.add('active');
+                    
+                    // إظهار أو إخفاء تفاصيل فودافون كاش
+                    if (this.querySelector('input').value === 'vodafone_cash') {
+                        vodafoneDetails.classList.add('active');
+                        document.getElementById('vodafone-wallet').required = true;
+                    } else {
+                        vodafoneDetails.classList.remove('active');
+                        document.getElementById('vodafone-wallet').required = false;
+                    }
+                });
+            });
+        }
+
+        // التحقق من صحة النموذج
+        function validateForm() {
+            let isValid = true;
+            const errorMessages = {
+                required: 'هذا الحقل مطلوب',
+                email: 'يرجى إدخال بريد إلكتروني صحيح',
+                phone: 'يرجى إدخال رقم هاتف صحيح (11 رقم)',
+                minLength: 'يجب أن يحتوي على الأقل على {min} حرف',
+                select: 'يرجى اختيار قيمة'                
+            };
+            
+            // وظيفة للتحقق من صحة الحقل
+            function validateField(field, rules) {
+                const value = field.value.trim();
+                let fieldIsValid = true;
+                let errorMessage = '';
+                
+                // إزالة الفئات السابقة
+                field.classList.remove('is-invalid', 'is-valid');
+                
+                // التحقق من الحقل المطلوب
+                if (rules.required && value === '') {
+                    fieldIsValid = false;
+                    errorMessage = errorMessages.required;
+                }
+                // التحقق من الحد الأدنى للطول
+                else if (rules.minLength && value.length < rules.minLength) {
+                    fieldIsValid = false;
+                    errorMessage = errorMessages.minLength.replace('{min}', rules.minLength);
+                }
+                // التحقق من صحة البريد الإلكتروني
+                else if (rules.email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value)) {
+                    fieldIsValid = false;
+                    errorMessage = errorMessages.email;
+                }
+                // التحقق من صحة رقم الهاتف
+                else if (rules.phone && !/^01[0125][0-9]{8}$/.test(value)) {
+                    fieldIsValid = false;
+                    errorMessage = errorMessages.phone;
+                }
+                // التحقق من اختيار قائمة منسدلة
+                else if (rules.select && value === '') {
+                    fieldIsValid = false;
+                    errorMessage = errorMessages.select;
+                }
+                
+                // إظهار رسالة الخطأ أو النجاح
+                const feedbackElement = field.nextElementSibling;
+                if (feedbackElement && feedbackElement.classList.contains('invalid-feedback')) {
+                    feedbackElement.textContent = errorMessage;
+                    feedbackElement.style.display = fieldIsValid ? 'none' : 'block';
+                }
+                
+                // إضافة فئة التحقق
+                if (value !== '') {
+                    field.classList.add(fieldIsValid ? 'is-valid' : 'is-invalid');
+                }
+                
+                return fieldIsValid;
+            }
+            
+            // التحقق من جميع الحقول
+            const firstNameValid = validateField(document.getElementById('firstName'), { required: true, minLength: 2 });
+            const lastNameValid = validateField(document.getElementById('lastName'), { required: true, minLength: 2 });
+            const phoneValid = validateField(document.getElementById('phone'), { required: true, phone: true });
+            const emailValid = validateField(document.getElementById('email'), { required: true, email: true });
+            const addressValid = validateField(document.getElementById('address'), { required: true, minLength: 5 });
+            const cityValid = validateField(document.getElementById('city'), { required: true });
+            const governorateValid = validateField(document.getElementById('governorate'), { required: true, select: true });
+            
+            // التحقق من طريقة الدفع
+            const paymentMethod = document.querySelector('input[name="payment_method"]:checked').value;
+            let vodafoneWalletValid = true;
+            
+            if (paymentMethod === 'vodafone_cash') {
+                const vodafoneWallet = document.getElementById('vodafone-wallet');
+                vodafoneWalletValid = validateField(vodafoneWallet, { required: true, phone: true });
+            }
+            
+            // التحقق من صحة جميع الحقول
+            isValid = firstNameValid && lastNameValid && phoneValid && emailValid && addressValid && cityValid && governorateValid && vodafoneWalletValid;
+            
+            // التمرير إلى أول حقل به خطأ
+            if (!isValid) {
+                const invalidField = document.querySelector('.is-invalid');
+                if (invalidField) {
+                    invalidField.focus();
+                    invalidField.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                }
+            }
+            
+            return isValid;
+        }
+        
+        // معالجة تأكيد الطلب
+        function setupOrderConfirmation() {
+            const placeOrderBtn = document.getElementById('place-order-btn');
+            const form = document.querySelector('.checkout-form');
+            
+            // إضافة عناصر رسائل الخطأ
+            const formControls = form.querySelectorAll('.form-control');
+            formControls.forEach(control => {
+                const feedbackDiv = document.createElement('div');
+                feedbackDiv.className = 'invalid-feedback';
+                feedbackDiv.style.display = 'none';
+                feedbackDiv.style.color = 'var(--danger-color)';
+                feedbackDiv.style.fontSize = '0.875rem';
+                feedbackDiv.style.marginTop = '5px';
+                control.insertAdjacentElement('afterend', feedbackDiv);
+            });
+            
+            // إضافة مستمعات الأحداث للتحقق المباشر
+            formControls.forEach(control => {
+                control.addEventListener('blur', function() {
+                    const fieldRules = {
+                        required: control.hasAttribute('required'),
+                        minLength: control.getAttribute('minlength') ? parseInt(control.getAttribute('minlength')) : null,
+                        email: control.type === 'email',
+                        phone: control.id === 'phone' || control.id === 'vodafone-wallet',
+                        select: control.tagName === 'SELECT'
+                    };
+                    
+                    if (control.value.trim() !== '') {
+                        validateField(control, fieldRules);
+                    }
+                });
+            });
+            
+            placeOrderBtn.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                // التحقق من وجود منتجات في السلة
+                const cartItems = JSON.parse(localStorage.getItem('cart')) || [];
+                if (cartItems.length === 0) {
+                    showToast('لا يمكن إتمام الطلب. السلة فارغة!', 'error');
+                    return;
+                }
+                
+                // التحقق من صحة النموذج
+                if (!validateForm()) {
+                    showToast('يرجى التحقق من جميع الحقول المطلوبة', 'error');
+                    return;
+                }
+                
+                // إنشاء كائن الطلب
+                const order = {
+                    customer: {
+                        firstName,
+                        lastName,
+                        phone,
+                        email,
+                        address,
+                        city,
+                        governorate,
+                        notes
+                    },
+                    items: cartItems,
+                    payment: {
+                        method: paymentMethod,
+                        vodafoneWallet: paymentMethod === 'vodafone_cash' ? document.getElementById('vodafone-wallet').value : null
+                    },
+                    summary: {
+                        subtotal: cartItems.reduce((total, item) => total + (item.price * item.quantity), 0),
+                        shipping: 50,
+                        discount: cartItems.reduce((total, item) => total + (item.price * item.quantity), 0) > 2000 ? 150 : 0,
+                        total: cartItems.reduce((total, item) => total + (item.price * item.quantity), 0) + 50 - (cartItems.reduce((total, item) => total + (item.price * item.quantity), 0) > 2000 ? 150 : 0)
+                    },
+                    date: new Date().toISOString()
+                };
+                
+                // حفظ الطلب في التخزين المحلي
+                localStorage.setItem('currentOrder', JSON.stringify(order));
+                
+                // مسح السلة
+                localStorage.removeItem('cart');
+                
+                // الانتقال إلى صفحة الشكر
+                window.location.href = 'thank-you.html';
+            });
+        }
+
+        // وظيفة إظهار الإشعارات
+        function showToast(message, type = 'info') {
+            const toastContainer = document.getElementById('toast-container');
+            
+            // إنشاء عنصر الإشعار
+            const toast = document.createElement('div');
+            toast.className = `toast ${type}`;
+            
+            // تحديد أيقونة الإشعار حسب النوع
+            let icon;
+            switch(type) {
+                case 'success':
+                    icon = 'fa-check-circle';
+                    break;
+                case 'error':
+                    icon = 'fa-exclamation-circle';
+                    break;
+                case 'warning':
+                    icon = 'fa-exclamation-triangle';
+                    break;
+                default:
+                    icon = 'fa-info-circle';
+            }
+            
+            // إنشاء محتوى الإشعار
+            toast.innerHTML = `
+                <div class="toast-content">
+                    <i class="fas ${icon} toast-icon"></i>
+                    <span>${message}</span>
+                </div>
+                <button class="toast-close">&times;</button>
+            `;
+            
+            // إضافة الإشعار إلى الحاوية
+            toastContainer.appendChild(toast);
+            
+            // إضافة مستمع حدث لزر الإغلاق
+            const closeButton = toast.querySelector('.toast-close');
+            closeButton.addEventListener('click', function() {
+                closeToast(toast);
+            });
+            
+            // إغلاق الإشعار تلقائيًا بعد 5 ثوانٍ
+            setTimeout(() => {
+                closeToast(toast);
+            }, 5000);
+        }
+        
+        // وظيفة إغلاق الإشعار
+        function closeToast(toast) {
+            toast.style.animation = 'toast-out 0.3s ease-in-out forwards';
+            setTimeout(() => {
+                toast.remove();
+            }, 300);
+        }
+        
+        // إعداد كوبون الخصم
+        function setupCouponCode() {
+            const applyButton = document.getElementById('apply-coupon');
+            const couponInput = document.getElementById('coupon-code');
+            
+            applyButton.addEventListener('click', function() {
+                const code = couponInput.value.trim();
+                if (code) {
+                    applyCoupon(code);
+                }
+            });
+            
+            couponInput.addEventListener('keypress', function(e) {
+                if (e.key === 'Enter') {
+                    e.preventDefault();
+                    const code = couponInput.value.trim();
+                    if (code) {
+                        applyCoupon(code);
+                    }
+                }
+            });
+        }
+        
+        // تفعيل زر العودة للأعلى
+        function setupBackToTop() {
+            const backToTopButton = document.getElementById('back-to-top');
+            
+            // إظهار أو إخفاء الزر بناءً على موقع التمرير
+            window.addEventListener('scroll', function() {
+                if (window.pageYOffset > 300) {
+                    backToTopButton.classList.add('visible');
+                } else {
+                    backToTopButton.classList.remove('visible');
+                }
+            });
+            
+            // التمرير إلى أعلى الصفحة عند النقر
+            backToTopButton.addEventListener('click', function() {
+                window.scrollTo({
+                    top: 0,
+                    behavior: 'smooth'
+                });
+            });
+        }
+        
+        // تفعيل القائمة المتنقلة
+        function setupMobileMenu() {
+            const mobileMenuToggle = document.querySelector('.mobile-menu-toggle');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const closeMenu = document.querySelector('.close-menu');
+            const overlay = document.createElement('div');
+            
+            // إضافة الطبقة الشفافة
+            overlay.className = 'mobile-menu-overlay';
+            document.body.appendChild(overlay);
+            
+            // فتح القائمة
+            mobileMenuToggle.addEventListener('click', function() {
+                mobileMenu.classList.add('active');
+                overlay.classList.add('active');
+                document.body.style.overflow = 'hidden';
+                mobileMenuToggle.setAttribute('aria-expanded', 'true');
+                mobileMenu.setAttribute('aria-hidden', 'false');
+            });
+            
+            // إغلاق القائمة
+            function closeMobileMenu() {
+                mobileMenu.classList.remove('active');
+                overlay.classList.remove('active');
+                document.body.style.overflow = '';
+                mobileMenuToggle.setAttribute('aria-expanded', 'false');
+                mobileMenu.setAttribute('aria-hidden', 'true');
+            }
+            
+            closeMenu.addEventListener('click', closeMobileMenu);
+            overlay.addEventListener('click', closeMobileMenu);
+            
+            // تحديث عدد المنتجات في السلة في القائمة المتنقلة
+            const cartCount = document.getElementById('cart-count');
+            const mobileCartCount = document.querySelector('.mobile-cart-count');
+            
+            if (cartCount && mobileCartCount) {
+                const observer = new MutationObserver(function(mutations) {
+                    mutations.forEach(function(mutation) {
+                        if (mutation.type === 'childList') {
+                            mobileCartCount.textContent = cartCount.textContent;
+                        }
+                    });
+                });
+                
+                observer.observe(cartCount, { childList: true });
+            }
+        }
+        
+        // تأثيرات حركية للعناصر عند التمرير
+        function setupScrollAnimations() {
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -100px 0px'
+            };
+            
+            const observer = new IntersectionObserver(function(entries) {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('animate-in');
+                    }
+                });
+            }, observerOptions);
+            
+            // إضافة فئة animate-on-scroll للعناصر التي نريد تحريكها
+            document.querySelectorAll('.form-section, .checkout-summary, .section-title').forEach(element => {
+                element.classList.add('animate-on-scroll');
+            });
+            
+            // تطبيق التأثيرات على العناصر
+            document.querySelectorAll('.animate-on-scroll').forEach(element => {
+                observer.observe(element);
+            });
+        }
+        
+        // تنفيذ الوظائف عند تحميل الصفحة
+        document.addEventListener('DOMContentLoaded', function() {
+            loadCart();
+            setupPaymentMethods();
+            setupOrderConfirmation();
+            setupCouponCode();
+            setupMobileMenu();
+            setupBackToTop();
+            setupScrollAnimations();
+            
+            // إضافة رسالة ترحيبية بعد تحميل الصفحة
+            setTimeout(() => {
+                showToast('مرحباً بك في صفحة إتمام الشراء! جرب كود الخصم WELCOME10 للحصول على خصم 10%', 'info');
+            }, 1500);
+        });
+    </script>
+    <!-- الفوتر الموحد -->
+<footer role="contentinfo" aria-label="معلومات الفوتر" class="footer">
+    <!-- قسم المعلومات الرئيسية -->
+    <div class="footer-main">
+        <div class="container">
+            <div class="footer-container">
+                <!-- معلومات الشركة -->
+                <div class="footer-about">
+                    <a href="index.html" class="footer-logo" aria-label="الصفحة الرئيسية">
+                        <img src="images/logos/logo.png" alt="شعار الصياد" width="40" height="40" loading="lazy">
+                        <span>الصياد</span>
+                    </a>
+                    <p class="footer-desc">علامة مصرية رائدة في صناعة الأحذية الرياضية العصرية بجودة عالمية وأسعار مناسبة.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="فيسبوك"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+                        <a href="#" aria-label="إنستجرام"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+                        <a href="#" aria-label="تويتر"><i class="fab fa-twitter" aria-hidden="true"></i></a>
+                        <a href="#" aria-label="تيك توك"><i class="fab fa-tiktok" aria-hidden="true"></i></a>
+                    </div>
+                </div>
+                
+                <!-- روابط سريعة -->
+                <div class="footer-links-section">
+                    <h3 class="footer-title">روابط سريعة</h3>
+                    <ul class="footer-links">
+                        <li><a href="shop.html">تسوق الآن</a></li>
+                        <li><a href="about.html">من نحن</a></li>
+                        <li><a href="try-at-home.html">جرّب بنفسك</a></li>
+                        <li><a href="community.html">مجتمع الصياد</a></li>
+                    </ul>
+                </div>
+                
+                <!-- خدمة العملاء -->
+                <div class="footer-links-section">
+                    <h3 class="footer-title">خدمة العملاء</h3>
+                    <ul class="footer-links">
+                        <li><a href="contact.html">تواصل معنا</a></li>
+                        <li><a href="tracking.html">تتبع طلبك</a></li>
+                        <li><a href="privacy.html">سياسة الخصوصية</a></li>
+                        <li><a href="terms.html">الشروط والأحكام</a></li>
+                    </ul>
+                </div>
+                
+                <!-- معلومات الاتصال -->
+                <div class="footer-contact">
+                    <h3 class="footer-title">تواصل معنا</h3>
+                    <ul class="contact-info">
+                        <li>
+                            <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+                            المنصورة، مصر
+                        </li>
+                        <li>
+                            <i class="fas fa-phone" aria-hidden="true"></i>
+                            <a href="tel:+201017298001">01017298001</a>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope" aria-hidden="true"></i>
+                            <a href="mailto:amirabdallah999@gmail.com">amirabdallah999@gmail.com</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- الجزء السفلي من الفوتر -->
+    <div class="footer-bottom">
+        <div class="container">
+            <div class="footer-bottom-content">
+                <p class="copyright">&copy; 2025 امير الصياد للأحذية الرياضية. جميع الحقوق محفوظة.</p>
+                <div class="payment-methods-footer">
+                    <span>طرق الدفع المتاحة:</span>
+                    <div class="payment-icons">
+                        <i class="fab fa-cc-visa" aria-hidden="true" title="Visa"></i>
+                        <i class="fab fa-cc-mastercard" aria-hidden="true" title="Mastercard"></i>
+                        <i class="fas fa-money-bill-wave" aria-hidden="true" title="الدفع عند الاستلام"></i>
+                        <i class="fas fa-mobile-alt" aria-hidden="true" title="فودافون كاش"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<!-- زر العودة للأعلى -->
+<button id="back-to-top" class="back-to-top" aria-label="العودة إلى أعلى الصفحة">
+    <i class="fas fa-chevron-up" aria-hidden="true"></i>
+</button>
+    
+    <!-- تحميل المكونات -->
+    <script src="js/header-footer-interactions.js"></script>
+</body>
+</html>
